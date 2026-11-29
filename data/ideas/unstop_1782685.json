@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-11-29T10:50:04.706796+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "polish"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1782685",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A real-time analysis tool that scrapes and visualizes common problem sets across divisions to predict cutoff ranks for SPC '27 finals.",
+      "problem_statement": "Shaastra Programming Contest 2027 Online Prelims common problem selection criteria for finals across divisions.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "CodeChef Division Common Leaderboard Visualizer",
+      "track": "",
+      "why_it_could_win": "Directly targets the competitive programming workflow of SPC '27 participants by providing instant analytics on common problem difficulty and cutoffs, mirroring how hard algorithmic engineering wins hackathons."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1353074073"
+      ],
+      "pitch": "An automated execution profiler that flags Time Limit Exceeded (TLE) risks in competitive programming solutions by running heavy test cases through AST analysis.",
+      "problem_statement": "Shaastra Programming Contest 2027 competitive programming challenges focusing on algorithms, data structures, and problem-solving.",
+      "stack": [
+        "C++",
+        "Python",
+        "Docker",
+        "WebAssembly"
+      ],
+      "title": "Algorithmic Complexity Visualizer and Profiler",
+      "track": "",
+      "why_it_could_win": "Addresses the exact pain point of CP participants during rated contests on CodeChef by detecting inefficient $O(N^2)$ bottlenecks before submission."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [],
+      "pitch": "A platform that aggregates past IIT Madras Shaastra and ICPC preliminary problems into custom timed mock contests with automated test case generation.",
+      "problem_statement": "Shaastra Programming Contest 2027 algorithmic skills, complex coding puzzles, and competitive programming showdown.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "title": "CP Virtual Contest Simulator",
+      "track": "",
+      "why_it_could_win": "Leverages domain specificity for IIT Madras's premier contest, giving participants a realistic training ground matching the exact format of the prelims."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "An interactive solver and visual debugger for complex graph theory and dynamic programming transition DAGs commonly found in advanced division problems.",
+      "problem_statement": "Shaastra Programming Contest 2027 division-based problem sets involving complex data structures and algorithms.",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "Streamlit",
+        "Cytoscape.js"
+      ],
+      "title": "Graph Algorithm DAG Dependency Solver",
+      "track": "",
+      "why_it_could_win": "Built on genuine hard engineering principles derived from winning DAG and graph algorithm projects, directly aiding participants in untangling hard division problems."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1325616578"
+      ],
+      "pitch": "A stress-testing utility that automatically compares a contestant's optimized solution against a naive brute-force script to find edge-case failures.",
+      "problem_statement": "Shaastra Programming Contest 2027 competitive coding contest based on algorithms, data structures, and problem-solving.",
+      "stack": [
+        "Python",
+        "Rust",
+        "Click"
+      ],
+      "title": "Automated CP Testcase Fuzzing Engine",
+      "track": "",
+      "why_it_could_win": "Provides an indispensable tool for competitive programmers to eliminate WA (Wrong Answer) verdicts during high-stakes rated contests like the SPC '27 prelims."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-11-29T10:50:13.032932+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1832178",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1282252864",
+        "github:1181028879"
+      ],
+      "pitch": "An autonomous multi-agent code auditing system that runs pre-deployment security and architectural checks using BPMN orchestration.",
+      "problem_statement": "Agentic AI track: need for autonomous development and validation workflows.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Inkloom AI credits"
+      ],
+      "title": "AgenticCodeReviewer",
+      "track": "Agentic AI",
+      "why_it_could_win": "Aligns directly with the Agentic AI track and implements a human-in-the-loop workflow similar to winning enterprise automation architectures."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A training-free, self-improving semantic router using kNN over exemplar indexes and LLM-judge writebacks to optimize token spend.",
+      "problem_statement": "Agentic AI track: optimizing inference efficiency for production AI agents.",
+      "stack": [
+        "Python",
+        "Qwen",
+        "Superlinked",
+        "Adaption AI credits"
+      ],
+      "title": "SemanticRouteLLM",
+      "track": "Agentic AI",
+      "why_it_could_win": "Directly targets cost reduction and routing intelligence which resonates heavily with technical AI judges."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated engineering team lifecycle intelligence platform that captures tribal knowledge before engineers leave.",
+      "problem_statement": "Full-Stack Product Engineering track: engineering productivity and knowledge retention tooling.",
+      "stack": [
+        "Python",
+        "Chroma",
+        "FastAPI",
+        "React"
+      ],
+      "title": "DevKnowledgeGraph",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Targets a severe pain point felt directly by engineering managers and technical evaluators."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An interactive data profiling and automated EDA web app with real-time data integrity ratings and carding consistency checks.",
+      "problem_statement": "Full-Stack Product Engineering track: building robust developer-facing data utilities.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "OpenAI OSS"
+      ],
+      "title": "DataVeritasProfiler",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Combines slick full-stack frontend engineering with rigorous data diagnostics, appealing to judges looking for polished production readiness."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1169394966"
+      ],
+      "pitch": "An educational agentic software development playground that auto-generates micro-bounties and verifies contributor pull requests using LLM swarms.",
+      "problem_statement": "Agentic AI track: spearheading education and automation for the new age of software development.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "Inkloom AI credits"
+      ],
+      "title": "AgenticBountyForge",
+      "track": "Agentic AI",
+      "why_it_could_win": "Blends agentic workflows with developer education, creating a high-impact narrative for judges assessing real-world viability."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

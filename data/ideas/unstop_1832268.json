@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-11-29T10:50:17.777070+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unique-data"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1832268",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1274691349",
+        "github:1004582948"
+      ],
+      "pitch": "A software-defined radio telemetry parser and binary anomaly detector built specifically for analyzing amateur satellite downlinks and reversing custom telemetry frames.",
+      "problem_statement": "Reverse Engineering and Binary Exploitation challenges in space-themed CTFs",
+      "stack": [
+        "Python",
+        "GNU Radio",
+        "FastAPI",
+        "React"
+      ],
+      "title": "OrbitalSDR-Inspector",
+      "track": "Reverse Engineering",
+      "why_it_could_win": "Leverages deep systems engineering and binary analysis patterns seen in hardware hackathon wins, directly addressing the Reverse Engineering track of a space CTF."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1196410850",
+        "github:1208011447"
+      ],
+      "pitch": "An AI-agent security pipeline using Model Context Protocol to analyze ground station command logs and flag unauthorized privilege escalations or forged satellite telemetry packets.",
+      "problem_statement": "Web Exploitation and Mission Control security challenges",
+      "stack": [
+        "TypeScript",
+        "ai-agents",
+        "FastAPI",
+        "LangGraph"
+      ],
+      "title": "AstroSentry-MCP",
+      "track": "Web Exploitation",
+      "why_it_could_win": "Combines multi-agent tool-calling architectures with rigorous security checks, mirroring the winning recipe of recent AI security hackathon entries."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1196410850",
+        "github:1004582948"
+      ],
+      "pitch": "An automated intelligence-gathering tool that correlates public TLE satellite orbits, ground station radio frequencies, and exposed mission control API endpoints to map space asset vulnerabilities.",
+      "problem_statement": "OSINT and Miscellaneous satellite security challenges",
+      "stack": [
+        "Python",
+        "BeautifulSoup",
+        "PostgreSQL",
+        "Leaflet.js"
+      ],
+      "title": "ConstellationOSINT",
+      "track": "OSINT",
+      "why_it_could_win": "Utilizes a dedicated data-scraping pipeline tailored for hard-to-acquire space domain awareness data, aligning with unique dataset winning strategies."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:783172279"
+      ],
+      "pitch": "A cryptographic weakness detector and solver workbench designed to analyze compromised spacecraft key exchanges, weak random number generators, and RSA implementations in satellite hardware.",
+      "problem_statement": "Cryptography challenges in space-themed CTFs",
+      "stack": [
+        "Python",
+        "SageMath",
+        "Flask",
+        "TailwindCSS"
+      ],
+      "title": "OrbitalCryptoAudit",
+      "track": "Cryptography",
+      "why_it_could_win": "Directly tackles advanced mathematical and cryptographic challenge solving, appealing to judges looking for hardcore computer science implementation."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "A binary exploitation analysis wrapper tailored for inspecting stripped ARM and MIPS firmware binaries typically deployed on embedded satellite flight computers.",
+      "problem_statement": "Binary Exploitation (Pwn) challenges",
+      "stack": [
+        "C",
+        "Python",
+        "GDB",
+        "Electron"
+      ],
+      "title": "SatPwn-Debugger",
+      "track": "Binary Exploitation (Pwn)",
+      "why_it_could_win": "Provides a practical, highly technical debugging interface that saves competitors hours during time-constrained CTF environments."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
