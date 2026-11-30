@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-11-30T12:04:13.357788+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "devtools",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1834785",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An AI-powered NOC assistant that ingests simulated outage logs, automatically parses incident tickets, runs Python diagnostics, and generates a verified technical remediation report.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Claude",
+        "Docker",
+        "Containerlab"
+      ],
+      "title": "NOC-Agent: Autonomous Network Incident Responder",
+      "track": "Networkverse Noc Simulation Hackathon",
+      "why_it_could_win": "Directly targets the core hackathon challenge of NOC simulation and incident ticket analysis, leveraging proven autonomous response patterns to impress judges."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:985196561"
+      ],
+      "pitch": "A real-time log ingestion and anomaly detection dashboard tailored for simulated corporate networks using Python and Grafana.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Next.js",
+        "Grafana",
+        "Nginx",
+        "Gemini"
+      ],
+      "title": "LogLens: Automated NGINX and Syslog Anomaly Dashboard",
+      "track": "Networkverse Noc Simulation Hackathon",
+      "why_it_could_win": "Combines network log analysis with live Grafana dashboards, directly matching the workshop tools and judging criteria for effective telemetry."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A CLI and web utility that ingests PCAP exports from Wireshark, profiles traffic anomalies, flags security risks, and outputs structured Markdown incident reports.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Wireshark CLI",
+        "Pandas"
+      ],
+      "title": "PacketPulse: Wireshark Pcap Automated Profiler",
+      "track": "Networkverse Noc Simulation Hackathon",
+      "why_it_could_win": "Solves the tedious manual effort of network traffic analysis, providing an instant working tool that judges can test immediately with sample PCAPs."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A Python automation framework that rapidly provisions multi-router topology topologies in Containerlab and validates connectivity automatically.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Containerlab",
+        "Cisco Packet Tracer APIs",
+        "Git"
+      ],
+      "title": "ContainerNet Automator",
+      "track": "Networkverse Noc Simulation Hackathon",
+      "why_it_could_win": "Showcases deep technical competence with Containerlab and Python automation, which are explicitly highlighted in the event's industry skills curriculum."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An automated auditing tool that reads network configuration files from GitHub, checks for security drift, and drafts a complete root-cause analysis report.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "GitHub API",
+        "FastAPI",
+        "OpenAI OSS"
+      ],
+      "title": "NOC-Audit: Network Compliance & Incident Post-Mortem",
+      "track": "Networkverse Noc Simulation Hackathon",
+      "why_it_could_win": "Bridges infrastructure-as-code and technical reporting, delivering the exact deliverables required during the hackathon's final incident submission phase."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

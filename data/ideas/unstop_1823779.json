@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-11-30T12:04:08.636862+00:00",
+  "grounding": {
+    "domains": [
+      "healthtech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1823779",
+  "ideas": [
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:1170846981",
+        "github:1185527998"
+      ],
+      "pitch": "A localized clinical-grade health triage and rPPG vital sensing web app supporting English and Tamil for rural and semi-urban health camps.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "OpenCV",
+        "TailwindCSS",
+        "Gemini API"
+      ],
+      "title": "Mediscan-Tamil",
+      "track": "",
+      "why_it_could_win": "Leverages proven patterns from past HealthTech hackathon wins like mediscan-ai and SAGACITY by offering a live working demo with multi-language local relevance, which appeals strongly to judges at regional Indian hackathons."
+    },
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:1353074073"
+      ],
+      "pitch": "A multi-agent system that audits hospital insurance pre-authorization rejections for systemic bias against underprivileged patient demographics.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "Streamlit",
+        "Gemini API"
+      ],
+      "title": "ClaimShield AI",
+      "track": "",
+      "why_it_could_win": "Adapts the exact architecture of a multi-agent Google hackathon winner to the healthcare insurance domain, bringing a high degree of technical difficulty that stands out in a short 8-hour sprint."
+    },
+    {
+      "build_hours": 6,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered patient onboarding and trust-building widget for dental and prosthodontic clinics that automates treatment explanations and patient acquisition.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Prisma",
+        "PostgreSQL",
+        "OpenAI API"
+      ],
+      "title": "SmileTrust Engine",
+      "track": "",
+      "why_it_could_win": "Directly modeled after a 1st prize winner in a 12-hour health sprint; judges love solutions that combine clinical utility with a clear path to commercial adoption."
+    },
+    {
+      "build_hours": 6,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "An XGBoost-powered patient readmission prediction dashboard that uses SHAP values to explain clinical risk factors to attending physicians in real time.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "XGBoost",
+        "Scikit-Learn",
+        "SHAP"
+      ],
+      "title": "ReadmitGuard Clinical",
+      "track": "",
+      "why_it_could_win": "Combines predictive machine learning with clinical explainability (SHAP), matching the exact profile of a 1st place hackathon winner that demonstrated strong quantitative rigor."
+    },
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:621808955"
+      ],
+      "pitch": "A dynamic emergency matching portal for organ donation management that optimizes logistics and donor-recipient compatibility during critical golden hours.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js",
+        "TailwindCSS"
+      ],
+      "title": "OrganLink Network",
+      "track": "",
+      "why_it_could_win": "Builds on a proven winning MERN-stack concept with refined urgency-based algorithms, hitting the high-impact social value criteria that hackathon judges value most."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
