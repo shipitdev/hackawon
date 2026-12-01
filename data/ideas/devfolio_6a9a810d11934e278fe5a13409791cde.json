@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-01T19:45:06.909383+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "devfolio:6a9a810d11934e278fe5a13409791cde",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1341712439",
+        "github:1296916648"
+      ],
+      "pitch": "An edge-computed anomaly detection system running on local hardware to monitor heavy machinery vibration and temperature without cloud dependency.",
+      "problem_statement": "Explore the intersection of hardware, artificial intelligence and real-world problem-solving through connected devices and embedded systems.",
+      "stack": [
+        "Python",
+        "TensorFlow Lite",
+        "Arduino",
+        "ESP32",
+        "MQTT"
+      ],
+      "title": "EdgeGuard AI: Offline Anomaly Detector for Industrial IoT",
+      "track": "Hardware and AI Embedded Systems",
+      "why_it_could_win": "Leverages the unusual physical build pattern and mirrors the success of offline hardware monitoring seen in winning entries like the Qualcomm Snapdragon Multiverse Hackathon runner-up."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1010199928"
+      ],
+      "pitch": "A robotic sorting bin using computer vision on a microcontroller to automatically classify and segregate recyclable waste at the point of disposal.",
+      "problem_statement": "Create solutions that interact with the real world, moving beyond screens into tangible automated machines.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Raspberry Pi",
+        "Servo Motors",
+        "PyTorch"
+      ],
+      "title": "BinBot: Real-Time Edge Vision Waste Sorter",
+      "track": "Robotics and AI",
+      "why_it_could_win": "Directly replicates the proven winning architecture of the TechnoMorph Hackathon garbage classifier with a fully functional live physical demo."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1100461811",
+        "github:1461274664"
+      ],
+      "pitch": "An embodied AI robotic arm that takes natural language voice instructions, plans the multi-step task sequence locally, and executes precise physical drawings.",
+      "problem_statement": "Combine hardware, software and intelligence to create machines that extend beyond the screen.",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "Python",
+        "ROS2",
+        "Stepper Motors"
+      ],
+      "title": "Voice2Arm: LLM-Driven Robotic Articulation",
+      "track": "Robotics and Embedded Systems",
+      "why_it_could_win": "Combines natural language command execution with a physical actuator build, matching the exact winning formula of the Robotics Collective Hackathon."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [],
+      "pitch": "A small rover equipped with multi-spectral sensors and local ML inferencing to map soil moisture and nitrogen levels across agricultural fields offline.",
+      "problem_statement": "Build technology that extends beyond the screen and solves real-world problems through intelligent machines.",
+      "stack": [
+        "Python",
+        "Arduino",
+        "ESP32-CAM",
+        "Soil Sensors",
+        "LoRa"
+      ],
+      "title": "AgriSense: Autonomous Soil Health Rover",
+      "track": "IoT and Robotics",
+      "why_it_could_win": "Hardware hackathon judges heavily favor field-testable agricultural hardware prototypes that solve immediate localized economic challenges."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "A localized hardware node combining low-cost particulate sensors with an embedded neural network to autonomously trigger indoor air filtration adjustments in real time.",
+      "problem_statement": "Experiment with technology by combining hardware, software and intelligence to create something that actually makes a difference.",
+      "stack": [
+        "C++",
+        "ESP8266",
+        "Python",
+        "FastAPI",
+        "PM2.5 Sensors"
+      ],
+      "title": "AeroGuard: Edge-Based Air Quality Intervention Node",
+      "track": "IoT and AI",
+      "why_it_could_win": "Features a working end-to-end physical prototype with immediate real-world utility, satisfying judges who look for live-demonstrable impact."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

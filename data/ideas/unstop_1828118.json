@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-01T19:45:16.231808+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "ai-ml",
+      "agritech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unusual-hardware",
+      "working-demo",
+      "sponsor-tech",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1828118",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1101795832",
+        "github:1341712439"
+      ],
+      "pitch": "An IoT and n8n workflow automation platform that triggers autonomous Raspberry Pi rover patrols when soil moisture and pest computer-vision anomalies cross critical thresholds.",
+      "problem_statement": "IoT – Internet of Things: Smart Cities, Automation, Smart Agriculture, Connected Devices and more.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "n8n",
+        "Raspberry Pi",
+        "React"
+      ],
+      "title": "n8n-Powered Automated Agribot Dispatcher",
+      "track": "IoT – Internet of Things",
+      "why_it_could_win": "Directly leverages the collaboration with n8n as a key integration engine and builds on the winning smart-polyhouse-ai-monitor pattern with a live-working automation workflow demo."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1341712439",
+        "github:1340275018"
+      ],
+      "pitch": "A multi-agent LLM system running on local edge telemetry that monitors factory floor camera feeds and sensor streams to prevent safety violations in real time.",
+      "problem_statement": "AI/ML – Artificial Intelligence & Machine Learning: Generative AI, Predictive Analytics, Computer Vision and Intelligent Automation.",
+      "stack": [
+        "TypeScript",
+        "Gemini API",
+        "LangGraph",
+        "TimescaleDB",
+        "FastAPI"
+      ],
+      "title": "Agentic IoT Industrial Safety Guardian",
+      "track": "AI/ML – Artificial Intelligence & Machine Learning",
+      "why_it_could_win": "Combines multi-agent diagnostic logic (proven at SEAL Hackathon) with hard industrial safety compliance use cases that judges love to see."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1101795832"
+      ],
+      "pitch": "An educational platform that uses multimodal AI to analyze student engagement via webcam micro-expressions and dynamically generates personalized remedial learning paths.",
+      "problem_statement": "EdTech – Future of Education: AI Tutors, Gamified Learning, Smart Education Platforms and Personalised Learning.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "title": "Adaptive AI Tutor with Local Edge Telemetry",
+      "track": "EdTech – Future of Education",
+      "why_it_could_win": "Moves past generic chat wrappers by incorporating real-time computer vision feedback loops for student focus tracking during problem solving."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1140260754"
+      ],
+      "pitch": "A biomedical IoT telemetry dashboard that ingests simulated remote patient sensor data and triggers low-latency anomaly alerts via edge computing pipelines.",
+      "problem_statement": "HealthTech – Technology for Better Healthcare: Digital Healthcare, Remote Patient Monitoring, Health Analytics and Medical Innovation.",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "MQTT",
+        "React",
+        "TimescaleDB"
+      ],
+      "title": "Post-Op VitalSync Edge Monitor",
+      "track": "HealthTech – Technology for Better Healthcare",
+      "why_it_could_win": "Replicates the winning HardHack biomedical IoT approach by showcasing secure telemetry and edge-computed predictive alerts."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [],
+      "pitch": "A space data analytics tool that parses public TLE satellite catalogs to visualize conjunction risks and predict close approaches using regression models.",
+      "problem_statement": "SpaceTech – Beyond Earth: Satellite Technology, Space Data Analytics, Earth Observation and Autonomous Space Systems.",
+      "stack": [
+        "Python",
+        "Cesium.js",
+        "Pandas",
+        "FastAPI",
+        "TypeScript"
+      ],
+      "title": "Orbital Debris Tracking and Trajectory Predictor",
+      "track": "SpaceTech – Beyond Earth",
+      "why_it_could_win": "Taps into the rare SpaceTech track with a visually stunning 3D Cesium.js globe interface displaying real orbital mechanics calculations."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

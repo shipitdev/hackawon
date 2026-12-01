@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-01T19:45:29.358614+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "judge-pain",
+      "working-demo",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1836060",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A command-line tool that parses Java source files, checks method complexity, and validates strict IO formats against competitive programming constraints.",
+      "problem_statement": "JAVA CODING CHALLENGE: 5 programming questions in Java with strict input/output formats and automated test cases.",
+      "stack": [
+        "Java",
+        "Maven",
+        "Picocli"
+      ],
+      "title": "JavaCodeFlow CLI",
+      "track": "",
+      "why_it_could_win": "Targets a pain familiar to developers and judges evaluating hundreds of plain Java submissions under tight time constraints."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1193031299"
+      ],
+      "pitch": "An automated unit test generator that reads a Java problem statement and scaffolds JUnit test suites covering edge cases and sample IO.",
+      "problem_statement": "JAVA CODING CHALLENGE: Write clean, simple, and logically correct Java programs that satisfy sample and hidden test cases.",
+      "stack": [
+        "Java",
+        "JUnit",
+        "JavaParser"
+      ],
+      "title": "TestGenie Java",
+      "track": "",
+      "why_it_could_win": "Focuses on robust testing methodology which is critical for passing hidden test cases in timed coding assessments."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:946065610"
+      ],
+      "pitch": "A local developer assistant that indexes Java standard libraries and helps quickly resolve compilation errors and syntax edge cases.",
+      "problem_statement": "JAVA CODING CHALLENGE: Check your program for compilation errors before submitting within the 120min duration.",
+      "stack": [
+        "Java",
+        "Ollama",
+        "LangChain4j"
+      ],
+      "title": "JavaDoc AI Assistant",
+      "track": "",
+      "why_it_could_win": "Solves time-pressure bottlenecks by providing instant, localized syntax corrections without breaking rules against external help."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1325616578"
+      ],
+      "pitch": "A lightweight static analysis tool that inspects compiled Java bytecode to detect performance anti-patterns and memory overhead.",
+      "problem_statement": "JAVA CODING CHALLENGE: Write clean, simple, and logically correct Java programs using appropriate classes and main methods.",
+      "stack": [
+        "Java",
+        "ASM",
+        "Gradle"
+      ],
+      "title": "Bytecode Analyzer for Java",
+      "track": "",
+      "why_it_could_win": "Demonstrates genuinely hard engineering by operating at the JVM bytecode level rather than just source text analysis."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A secure, isolated execution sandbox tailored for running and timing multiple Java solutions against strict resource constraints.",
+      "problem_statement": "JAVA CODING CHALLENGE: Duration: 120min, try to solve all 5 questions within the allotted time.",
+      "stack": [
+        "Java",
+        "Docker",
+        "Spring Boot"
+      ],
+      "title": "CodeTimer Java Sandbox",
+      "track": "",
+      "why_it_could_win": "Emphasises a real, working, demonstrable product that mimics platform grading environments like Unstop."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
