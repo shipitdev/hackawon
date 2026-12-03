@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-03T00:53:42.194235+00:00",
+  "grounding": {
+    "domains": [
+      "data",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1834806",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An automated data profiling and integrity validation tool tailored specifically for rapid ingestion of uncleaned datathon challenge datasets.",
+      "problem_statement": "Data cleaning accuracy and data transformation challenges presented during the live datathon missions.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "FastAPI"
+      ],
+      "title": "DataVeritas-Live: Automated EDA and Integrity Engine for Datathon Missions",
+      "track": "",
+      "why_it_could_win": "Directly targets the judging parameters of data cleaning accuracy and automated EDA, saving precious minutes during multi-mission sprints."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "A rapid computer vision pipeline for processing image-based mission datasets with automated anomaly detection and visual reporting.",
+      "problem_statement": "Computer vision and deep learning tasks provided in the multi-mission datathon challenges.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "Flask"
+      ],
+      "title": "VisionInspect: CV-Driven Quality Assessment Pipeline",
+      "track": "",
+      "why_it_could_win": "Addresses specialized ML/CV judging parameters which many standard datathon teams will struggle to implement quickly."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1026027777"
+      ],
+      "pitch": "An agentic pipeline that ingests clean mission data, runs automated statistical analysis, and generates interactive dashboard visualizations instantly.",
+      "problem_statement": "Dashboard visualization and quality of insights evaluation criteria for the live leaderboard.",
+      "stack": [
+        "Python",
+        "Tableau REST API",
+        "Streamlit",
+        "OpenAI API"
+      ],
+      "title": "MetricMind: Automated Insight-to-Dashboard Generator",
+      "track": "",
+      "why_it_could_win": "Leverages the winning pattern of a fully functional live demo that directly satisfies the dashboard visualization and analytical creativity criteria."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "A diagnostic tool built to evaluate machine learning submissions for hidden data biases, stability, and predictive consistency.",
+      "problem_statement": "Problem-solving and consistency, alongside machine learning model evaluation parameters.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Scikit-learn",
+        "Next.js"
+      ],
+      "title": "FairCheck-ML: Bias and Performance Audit Suite for Datathon Models",
+      "track": "",
+      "why_it_could_win": "Provides judges with rigorous validation metrics, appealing to analytical creativity and deep ML evaluation standards."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:985196561"
+      ],
+      "pitch": "A high-performance log ingestion and monitoring dashboard designed to detect anomalies across complex operational datasets.",
+      "problem_statement": "Real-world challenge datasets involving time-series or sequential transformation tasks.",
+      "stack": [
+        "TypeScript",
+        "FastAPI",
+        "Next.js",
+        "Python"
+      ],
+      "title": "LogAnomalizer: Real-Time Stream Log Analysis and Anomaly Detector",
+      "track": "",
+      "why_it_could_win": "Modeled after a proven hackathon winner with heavy emphasis on real-time anomaly detection and clean dashboard UI."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

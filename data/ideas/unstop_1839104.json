@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-03T00:54:18.687779+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unusual-hardware",
+      "working-demo",
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1839104",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1141364034",
+        "github:1341712439"
+      ],
+      "pitch": "An autonomous ESP32-based agricultural monitoring pod that detects early fungal outbreaks via multi-spectral analog sensors and deploys targeted local interventions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "ESP32",
+        "TensorFlow Lite",
+        "MQTT",
+        "React"
+      ],
+      "title": "AgriSensor IoT Closed-Loop Crop Disease Control",
+      "track": "AI and IoT",
+      "why_it_could_win": "Aligns directly with UN Sustainable Development Goals (SDGs) regarding zero hunger and sustainable agriculture, combining physical hardware with real-time edge intelligence similar to winning IoT projects."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1010199928",
+        "github:1259981732"
+      ],
+      "pitch": "A compact autonomous rover that navigates campus spaces, identifies recyclables using edge computer vision, and automatically sorts waste into appropriate bins.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Arduino",
+        "Raspberry Pi",
+        "PyTorch"
+      ],
+      "title": "CampusWaste Vision: AI Garbage Classifier & Sorting Rover",
+      "track": "Robotics and AI",
+      "why_it_could_win": "Leverages an unusual physical build and live hardware demonstration, standing out sharply in an academic hackathon room dominated by standard software web apps."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "An IoT flow-monitoring pipeline that uses Generative AI and time-series anomaly detection to identify hidden water pipeline leaks across institutional campuses in real-time.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "Gemini API",
+        "TimescaleDB",
+        "ESP32"
+      ],
+      "title": "Generative AI Campus Water Audit and Leak Detector",
+      "track": "Generative AI and IoT",
+      "why_it_could_win": "Directly targets UN SDG 6 (Clean Water and Sanitation) while using multi-agent diagnostic workflows that impress academic judges looking for practical institutional impact."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1340275018"
+      ],
+      "pitch": "A lightweight edge-AI application running on local hardware that monitors live CCTV feeds for missing personal protective equipment and triggers instant alerts.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "YOLOv8",
+        "Node.js",
+        "WebSockets"
+      ],
+      "title": "EdgeSafe: Industrial Safety Violation Detection System",
+      "track": "AI and Machine Learning",
+      "why_it_could_win": "Replicates a proven hackathon-winning architecture focused on real-world industrial safety, appealing heavily to academic evaluators prioritizing social and safety impact."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1140260754"
+      ],
+      "pitch": "A secure biomedical IoT wearable prototype that monitors critical post-operative vital signs at the edge, offering reliable telemetry and predictive risk alerts even with intermittent connectivity.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "MQTT",
+        "ESP32",
+        "Python"
+      ],
+      "title": "BioTele: Post-Operative Patient Monitoring Edge IoT",
+      "track": "Emerging Technologies",
+      "why_it_could_win": "Addresses UN SDG 3 (Good Health and Well-being) with complex edge-computing engineering that scores exceptionally well in interdisciplinary health technology tracks."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-03T00:53:38.161418+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1833609",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1155558847"
+      ],
+      "pitch": "An Agentic AI system that continuously monitors global shipping and weather APIs, reasons about cascading supply chain risks, and autonomously executes mitigation strategies via ERP tools.",
+      "problem_statement": "Real-World Challenges Across Multiple Industry Domains",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "PostgreSQL",
+        "React"
+      ],
+      "title": "SupplyAgent: Autonomous Multi-Tier Supply Chain Disruptions Resolver",
+      "track": "",
+      "why_it_could_win": "Directly hits the hackathon theme of building Agentic AI that acts by combining reasoning, planning, and tool-use, scoring high on technical feasibility and real-world industrial impact."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An agentic remote-monitoring platform that uses satellite imagery and regulatory text vectors to plan inspections, detect zoning violations autonomously, and generate compliance reports.",
+      "problem_statement": "Real-World Challenges Across Multiple Industry Domains",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "SentinelHub API",
+        "OpenAI Assistants API",
+        "Leaflet.js"
+      ],
+      "title": "GridGuardian: Autonomous Industrial Land & Compliance Agent",
+      "track": "",
+      "why_it_could_win": "Leverages the proven winning pattern of GeoNex-ATLAS by combining computer vision with actionable automated workflows that solve heavy industrial compliance problems."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "An agentic system that ingests messy hospital bills and clinical notes, verifies policy clauses using vector memory, and executes multi-step validation to approve or reject insurance claims.",
+      "problem_statement": "Real-World Challenges Across Multiple Industry Domains",
+      "stack": [
+        "Python",
+        "CrewAI",
+        "ChromaDB",
+        "FastAPI",
+        "Next.js"
+      ],
+      "title": "MedClaim-Agent: Autonomous Healthcare Insurance Adjudication System",
+      "track": "",
+      "why_it_could_win": "Solves an economically painful enterprise workflow problem using explicit context, memory, and multi-step validation—directly aligning with the core evaluation criteria of the Genisys hackathon."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1194555365"
+      ],
+      "pitch": "A real-time agentic orchestrator that monitors city traffic sensor streams, reasons about congestion bottlenecks, and dynamically reprograms traffic light APIs and dispatches emergency services.",
+      "problem_statement": "Real-World Challenges Across Multiple Industry Domains",
+      "stack": [
+        "Python",
+        "LangChain",
+        "NetworkX",
+        "WebSockets",
+        "TailwindCSS"
+      ],
+      "title": "GridFlow: Autonomous Smart City Traffic & Emergency Routing Agent",
+      "track": "",
+      "why_it_could_win": "Demonstrates advanced multi-step execution, real-time tool calling, and high-impact social utility that immediately captures the attention of an expert technical jury."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1183964401"
+      ],
+      "pitch": "An agentic system that ingests Solidity smart contracts, performs deep reasoning to identify security flaws, writes fuzzing tests, and autonomously deploys fixed versions to testnets.",
+      "problem_statement": "Real-World Challenges Across Multiple Industry Domains",
+      "stack": [
+        "Python",
+        "Foundry",
+        "LlamaIndex",
+        "OpenAI API",
+        "TypeScript"
+      ],
+      "title": "AuditAgent: Autonomous Smart Contract Vulnerability Patching & Testing",
+      "track": "",
+      "why_it_could_win": "Features genuinely hard engineering in code synthesis and verification, appealing directly to developer-focused judges looking for deep technical implementation over simple wrappers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

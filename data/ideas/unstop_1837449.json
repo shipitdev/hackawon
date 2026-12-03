@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-03T00:54:04.909710+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1837449",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1423023064",
+        "github:1325616578"
+      ],
+      "pitch": "A parametric OpenSCAD tool that generates print-in-place snap-fit mechanical enclosures with integrated living hinges, optimized for low-tolerance consumer 3D printers.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "OpenSCAD",
+        "Python",
+        "FreeCAD Python API"
+      ],
+      "title": "Snap-Fit Assembly Topography Generator",
+      "track": "3D Modeling & CAD Engineering",
+      "why_it_could_win": "Focuses heavily on Design-for-Manufacturing (DfAM) principles, appealing directly to judges evaluating advanced CAD engineering and practical 3D printing optimization."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1325616578"
+      ],
+      "pitch": "A lightweight Python post-processing script that injects custom gyroid and hierarchical Voronoi lattice structures directly into exported G-code to minimize print time while maximizing structural rigidity.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "NumPy",
+        "Trimesh",
+        "G-code"
+      ],
+      "title": "Slicer-Aware Organic Lattice Infill",
+      "track": "Slicing Optimization & DfAM",
+      "why_it_could_win": "Leverages complex algorithmic generation and slicing optimization, mimicking the deep technical execution seen in winning engineering projects."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A modular system of parametric CAD components designed to nest tightly inside a standard 220x220mm build volume with zero support material required.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Fusion 360",
+        "Python",
+        "PrusaSlicer CLI"
+      ],
+      "title": "Zero-Waste Multi-Part Interlocking Puzzle Kit",
+      "track": "Design-for-Manufacturing",
+      "why_it_could_win": "Solves a universal pain point for 3D printing enthusiasts—excessive support waste and print failure rates—making it immediately relatable to judges."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "An interactive web-based parametric CAD generator that instantly exports printable involute gearboxes and planetary gear systems based on user torque and ratio inputs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Three.js",
+        "OpenJSCAD",
+        "TailwindCSS"
+      ],
+      "title": "Parametric Gear Train & Planetary Reducer",
+      "track": "CAD Engineering",
+      "why_it_could_win": "Delivers a fully interactive, working web demo of complex mechanical engineering mathematics, fulfilling the winning pattern of a flawless live demonstration."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "A lightweight browser tool that analyzes exported STL geometry for overhanging walls and high thermal concentration zones, generating color-coded overhang heatmaps before slicing.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "WebGL",
+        "Three.js",
+        "Python"
+      ],
+      "title": "Print-Time Thermal Stress Visualizer",
+      "track": "Additive Manufacturing Software",
+      "why_it_could_win": "Provides software-level tooling that bridges the gap between CAD design and reliable additive manufacturing without requiring a physical printer on hand."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

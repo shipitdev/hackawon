@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-03T00:53:46.433101+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1836653",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A Python-based network automation agent that ingests containerlab topology data, detects routing anomalies, and auto-generates remediation scripts.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Containerlab",
+        "FastAPI",
+        "GitHub"
+      ],
+      "title": "NOC-AutoPilot",
+      "track": "",
+      "why_it_could_win": "Directly targets the core skills of the Networkverse NOC Simulation by automating the exact incident response and root-cause analysis tasks judges are looking for."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A real-time network traffic analysis and telemetry visualization dashboard integrating Wireshark packet captures with automated Grafana alerting rules.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Grafana",
+        "Wireshark",
+        "Cisco Packet Tracer"
+      ],
+      "title": "PacketPulse Grafana NOC Suite",
+      "track": "",
+      "why_it_could_win": "Solves the live network monitoring challenge with a polished, fully functioning dashboard that demonstrates immediate operational value to judges."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An AI-assisted incident ticket triage and root-cause analysis reporting tool that ingests simulated company network outage logs and generates professional technical reports.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "GitHub"
+      ],
+      "title": "IncidentCopilot NOC",
+      "track": "",
+      "why_it_could_win": "Employs an agentic workflow to solve incident management and documentation, matching the exact deliverables required on Day 2 of the hackathon."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An offline emergency disaster communication bridge simulator that tests network resiliency, packet loss, and automatic rerouting across simulated mesh topologies.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Containerlab",
+        "Cisco Packet Tracer"
+      ],
+      "title": "MeshNOC Bridge",
+      "track": "",
+      "why_it_could_win": "Brings hard networking engineering and fault-tolerance concepts to the table, impressing judges with a technically difficult distributed network simulation."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:965357458"
+      ],
+      "pitch": "An open-source telemetry and governance platform that monitors simulated enterprise network packets for security policy violations and generates audit logs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Go",
+        "Python",
+        "Wireshark",
+        "Grafana"
+      ],
+      "title": "SecFlow Network Telemetry & Guard",
+      "track": "",
+      "why_it_could_win": "Leverages the winning pattern of ethical telemetry platforms while tying directly into network traffic analysis and security operations center workflows."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

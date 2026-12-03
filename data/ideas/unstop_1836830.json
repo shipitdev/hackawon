@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-03T00:53:56.037202+00:00",
+  "grounding": {
+    "domains": [
+      "sustainability",
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1836830",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:356385160"
+      ],
+      "pitch": "A queue management and dynamic slot recommendation system for campus EV charging stations that balances grid load and estimated waiting times.",
+      "problem_statement": "Smart EV charging : Develop a system that recommends charging slots based on demand, availability and estimated waiting time.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "SQLite"
+      ],
+      "title": "VoltQueue: Distributed Smart EV Charging Scheduler",
+      "track": "",
+      "why_it_could_win": "Addresses the exact suggested problem statement using a lightweight algorithmic approach that can be demoed live with simulated car arrivals rather than just static slides."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-backed telemetry dashboard tracking real-time cell voltage, temperature spikes, and anomaly warnings for EV battery packs.",
+      "problem_statement": "Battery health monitoring : Design an IoT-based dashboard to monitor battery temperature, voltage, charging status and abnormal conditions using simulated or sensor-generated data.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Node.js",
+        "MQTT",
+        "TailwindCSS"
+      ],
+      "title": "CellGuard: IoT Battery Health & Thermal Dashboard",
+      "track": "",
+      "why_it_could_win": "Incorporates a physical microcontroller component (ESP32/sensors) which naturally stands out in a room full of standard web applications, aligning with the hardware-friendly ethos of the EV Club."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:693288105"
+      ],
+      "pitch": "A computer vision and simulation model that estimates real-time intersection vehicle density via video streams and dynamically adjusts traffic light timing.",
+      "problem_statement": "Intelligent traffic management : Develop a model that estimates traffic density and suggests adaptive signal timing or congestion-reduction strategies.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Flask",
+        "Pygame"
+      ],
+      "title": "AeroSignal: Adaptive Traffic Density Estimator",
+      "track": "",
+      "why_it_could_win": "Combines practical computer vision with a visual simulation dashboard, allowing judges to immediately see the before-and-after impact of adaptive timing."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "An intelligent route planning web application that calculates optimal paths for electric vehicles factoring in topography, real-time traffic, and en-route charging station battery top-ups.",
+      "problem_statement": "AI-based route planning : Build a route planner that considers travel distance, traffic, charging station availability and EV battery range.",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "Leaflet.js",
+        "Django"
+      ],
+      "title": "RangeRoute: EV-Specific Multi-Constraint Router",
+      "track": "",
+      "why_it_could_win": "Solves a major real-world anxiety for EV adoption with a deterministic constraint solver that yields a clean, highly interactive map visualization."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:853494172"
+      ],
+      "pitch": "A localized tracking and station availability portal for campus electric micro-mobility vehicles, using low-power IoT telemetry to track live battery levels and location.",
+      "problem_statement": "Campus smart mobility : Propose a system for internal campus mobility, such as smart electric shuttles or bike-sharing, focusing on tracking, availability, or station management.",
+      "stack": [
+        "Python",
+        "Django",
+        "HTML",
+        "Leaflet.js"
+      ],
+      "title": "CampusE-Ride: IoT Smart Shuttle & Bike-Share Hub",
+      "track": "",
+      "why_it_could_win": "Tailored directly to the AIT campus setting, making the problem context immediately relatable and practical for the organizing student societies and faculty judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

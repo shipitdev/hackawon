@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-03T00:53:28.607340+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "unique-data",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1782683",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A layered defense-in-depth security harness designed specifically to evaluate and isolate agentic AI tools against prompt injection and unauthorized tool calls.",
+      "problem_statement": "Web Exploitation / General CTF Defense",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Docker"
+      ],
+      "title": "Agentic Sandbox Hardening Suite",
+      "track": "Web Exploitation",
+      "why_it_could_win": "Leverages the winning approach from the BitGN Personal Agent Challenge by implementing defense-in-depth and prompt-injection hardening, appealing directly to security-minded judges."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1188682384"
+      ],
+      "pitch": "A privacy-preserving challenge flag verification system using Noir circuits to allow teams to prove they captured a flag without revealing the flag string or salt.",
+      "problem_statement": "Cryptography / Binary Exploitation",
+      "stack": [
+        "TypeScript",
+        "Noir-lang",
+        "Rust"
+      ],
+      "title": "Zero-Knowledge Credential Masker",
+      "track": "Cryptography",
+      "why_it_could_win": "Adopted the cryptographic ZK-circuit patterns seen in the Synthesis Hackathon winner, demonstrating advanced applied cryptography suitable for a collegiate CTF audience."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1196410850"
+      ],
+      "pitch": "An automated multi-agent reconnaissance pipeline that aggregates public digital footprints, scrapes regional registries, and flags metadata anomalies for CTF challenges.",
+      "problem_statement": "OSINT",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph"
+      ],
+      "title": "OSINT Automated Footprinting Pipeline",
+      "track": "OSINT",
+      "why_it_could_win": "Uses a multi-agent modular pipeline concept proven effective at Techbible Hack, ensuring high automation and reliable data gathering during time-constrained events."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An emergency ad-hoc mesh communication toolkit utilizing ESP32 and BLE to simulate data exfiltration over air-gapped networks during security simulations.",
+      "problem_statement": "Forensics / Reverse Engineering",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Python"
+      ],
+      "title": "Mesh-Relay Offline Flag Exfiltration Sim",
+      "track": "Forensics",
+      "why_it_could_win": "Brings physical embedded systems and offline mesh networking (a 2nd place winner at Nepal Police Hackathon) into a forensic scenario, impressing judges with hardware integration."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A graph intelligence platform to analyze suspicious smart contract interactions and trace illicit fund flows for Capture The Flag blockchain challenges.",
+      "problem_statement": "Web Exploitation / Cryptography",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LightGBM"
+      ],
+      "title": "Explainable AML Risk Detector for CTF Wallets",
+      "track": "Web Exploitation",
+      "why_it_could_win": "Employs graph intelligence and explainable risk analysis techniques from the DIGITIMES AI Innovation Hackathon winner to provide deep analytical depth."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
