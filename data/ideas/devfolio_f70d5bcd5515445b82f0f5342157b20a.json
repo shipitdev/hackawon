@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-04T03:28:04.297570+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "devfolio:f70d5bcd5515445b82f0f5342157b20a",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "A secure, peer-to-peer collaboration workspace designed specifically for teams navigating multi-stage cryptic puzzle hunts and ARG-style CTFs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "WebSockets",
+        "TailwindCSS"
+      ],
+      "title": "CicadaOS: Decentralized ARG Clue Aggregator & Collaborative Decoder",
+      "track": "",
+      "why_it_could_win": "Aligns with the ARG-style format of CTF CICADA 2026 by solving the chaotic real-time coordination problem teams face when parsing cipher trails across 30 levels."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated browser-based investigator that runs frequency analysis, LSB extraction, and metadata correlation on digital artifacts for puzzle solvers.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "OpenCV",
+        "React"
+      ],
+      "title": "StegnoScope: AI-Assisted Steganography and Metadata Forensics Tool",
+      "track": "",
+      "why_it_could_win": "Directly targets the digital investigation and cryptography skills required by Cicada's 30 levels, giving players an edge on hidden clues."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1188682384"
+      ],
+      "pitch": "A trustless platform where ARG organizers or players can prove they solved a specific level cipher without revealing the underlying plaintext solution.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Noir",
+        "Base",
+        "React"
+      ],
+      "title": "CipherVault: Zero-Knowledge Proof Clue Verification Portal",
+      "track": "",
+      "why_it_could_win": "Leverages advanced cryptographic validation principles, matching the mysterious Cicada 3301 aesthetic and security-centric themes."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A localized personal agent toolkit equipped with custom tools for web scraping hidden pages, decoding base64/rot13/morse, and mapping puzzle graphs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "Streamlit"
+      ],
+      "title": "AgentCicada: Autonomous LLM Investigator for Multi-Modal Cryptic Puzzles",
+      "track": "",
+      "why_it_could_win": "Applies defense-in-depth and advanced agentic tool calling to rapidly process unconventional clues across massive ARG runs."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "A specialized audio forensic utility that instantly converts MP3/WAV clues into visual spectrograms and parses hidden DTMF or audio-frequency shifts.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "NumPy",
+        "Matplotlib",
+        "Streamlit"
+      ],
+      "title": "AudioCipher: Spectrogram & Acoustic Frequency Decoder",
+      "track": "",
+      "why_it_could_win": "Provides hard technical engineering utility for audio-based steganography challenges common in high-level mystery puzzles like Cicada 3301."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

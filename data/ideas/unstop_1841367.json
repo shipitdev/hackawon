@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-04T03:29:32.025518+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1841367",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1069255350",
+        "github:1004582948"
+      ],
+      "pitch": "An AI agent pipeline tailored for CTF web exploitation and cryptography challenges that rapidly generates proof-of-concept exploit scripts.",
+      "problem_statement": "Operation Blackout: Doomsday Protocol CTF - practical cybersecurity challenges testing technical knowledge and problem-solving abilities.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Docker",
+        "Pwntools"
+      ],
+      "title": "CTF Auto-Solver & Payload Generator Agent",
+      "track": "",
+      "why_it_could_win": "Leverages autonomous execution patterns seen in security-focused winning projects, delivering a practical toolkit for tackling rapid-fire daily CTF challenges."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1069255350"
+      ],
+      "pitch": "A unified platform for automated steganography detection, packet analysis, and memory dump parsing to fast-track forensic CTF questions.",
+      "problem_statement": "Operation Blackout: Doomsday Protocol CTF - practical cybersecurity challenges testing technical knowledge and problem-solving abilities.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Scapy",
+        "CyberChef API"
+      ],
+      "title": "StegoNet: Network Traffic & File Forensics Dashboard",
+      "track": "",
+      "why_it_could_win": "Solves a notoriously tedious domain in CTFs through high-performance visual dashboards and automated heuristic extraction."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1188682384"
+      ],
+      "pitch": "A utility suite optimized for rapid modular arithmetic solvers, custom cryptographic challenge decoders, and lattice-based crypto analysis.",
+      "problem_statement": "Operation Blackout: Doomsday Protocol CTF - practical cybersecurity challenges testing technical knowledge and problem-solving abilities.",
+      "stack": [
+        "Python",
+        "SageMath",
+        "Rust"
+      ],
+      "title": "CryptoVault: Zero-Knowledge Hash Cracker & Proof Toolkit",
+      "track": "",
+      "why_it_could_win": "Directly tackles the heavy math and cryptographic domains that stump most individual CTF participants during month-long ladders."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "An intelligent binary analysis assistant that correlates Ghidra/IDA outputs with known vulnerability patterns to accelerate binary exploitation challenges.",
+      "problem_statement": "Operation Blackout: Doomsday Protocol CTF - practical cybersecurity challenges testing technical knowledge and problem-solving abilities.",
+      "stack": [
+        "Python",
+        "C++",
+        "Ghidra API"
+      ],
+      "title": "BinaryGuard: Automated Reverse Engineering and Decompiler Companion",
+      "track": "",
+      "why_it_could_win": "Focuses on genuine systems-level engineering difficulty, offering a massive edge for solving deep binary analysis flags quickly."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "An automated note-taking companion that records terminal commands, saves flag states, and auto-compiles clean markdown writeups as challenges are solved.",
+      "problem_statement": "Operation Blackout: Doomsday Protocol CTF - practical cybersecurity challenges testing technical knowledge and problem-solving abilities.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Electron",
+        "SQLite"
+      ],
+      "title": "CTF-Tracker & Writeup Generator",
+      "track": "",
+      "why_it_could_win": "Addresses the logistical pain point of documenting solutions across a month-long individual competition with dozens of practice challenges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

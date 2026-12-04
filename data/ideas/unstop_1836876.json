@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-04T03:28:34.954455+00:00",
+  "grounding": {
+    "domains": [
+      "sustainability",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "working-demo",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1836876",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:923146379"
+      ],
+      "pitch": "Detect illegal energy tapping and meter tampering by modeling transformer-to-consumer distribution networks as spatial graphs using smart meter time-series data.",
+      "problem_statement": "power theft detection",
+      "stack": [
+        "Python",
+        "PyTorch Geometric",
+        "FastAPI",
+        "React",
+        "PostgreSQL"
+      ],
+      "title": "GridGuardian: Power Theft Detection via Graph Neural Networks",
+      "track": "",
+      "why_it_could_win": "Addresses a massive economic pain point for state electricity boards with direct measurable financial savings, aligning perfectly with government priorities."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1079913400",
+        "github:1227086460"
+      ],
+      "pitch": "Real-time health monitoring and remaining useful life estimation of power distribution transformers using thermal imaging telemetry and Isolation Forest anomaly detection.",
+      "problem_statement": "transformer maintenance",
+      "stack": [
+        "Python",
+        "Three.js",
+        "Scikit-learn",
+        "Node.js",
+        "InfluxDB"
+      ],
+      "title": "VoltTwin: 3D Digital Twin for Substation Transformer Maintenance",
+      "track": "",
+      "why_it_could_win": "Combines predictive maintenance with a visually engaging 3D dashboard, similar to winning campus energy digital twin architectures."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:927292639",
+        "github:1075630497"
+      ],
+      "pitch": "Instantaneous rooftop solar capacity and payback period calculator using satellite imagery segmentation and localized tariff structures.",
+      "problem_statement": "rooftop solar adoption",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "GeoPandas",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "SolarizeOdisha: Rooftop PV Potential & Feasibility Estimator",
+      "track": "",
+      "why_it_could_win": "Directly supports state clean energy adoption goals with an intuitive consumer-facing application that judges can test live with their own addresses."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:923146379"
+      ],
+      "pitch": "Short-term load forecasting model using meteorological data and historical smart meter feeds to optimize peak-load management for Odisha's discoms.",
+      "problem_statement": "demand forecasting",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "Pandas",
+        "Streamlit",
+        "Plotly"
+      ],
+      "title": "LoadCast: Substation-Level Energy Demand Forecasting",
+      "track": "",
+      "why_it_could_win": "Replicates a proven winning time-series machine learning pipeline from university energy hackathons, backed by robust validation metrics."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [],
+      "pitch": "NLP-powered ticket classification and automated routing system for power outage complaints and billing disputes across vernacular input channels.",
+      "problem_statement": "consumer grievance systems",
+      "stack": [
+        "Python",
+        "Hugging Face Transformers",
+        "FastAPI",
+        "Next.js",
+        "SQLite"
+      ],
+      "title": "GridVoice: Automated Consumer Grievance & Outage Triage System",
+      "track": "",
+      "why_it_could_win": "Solves an administrative bottleneck for public-facing energy departments by streamlining grievance resolution speed and tracking."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

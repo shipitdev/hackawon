@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-04T03:28:55.952286+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1839918",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1329458499"
+      ],
+      "pitch": "An autonomous multi-agent system that reviews pull requests, writes missing unit tests using Adaption AI and Inkloom AI credits, and automatically applies fixes for lint or test failures before human review.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Next.js",
+        "FastAPI",
+        "LangGraph",
+        "Python",
+        "GitHub API"
+      ],
+      "title": "AgentFlow-CI",
+      "track": "Agentic AI",
+      "why_it_could_win": "Targets the Full-Stack Product Engineering and Agentic AI tracks directly by automating a painful developer bottleneck, following the pattern of winning developer-tool platforms like devflow."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1170846981",
+        "github:933310408"
+      ],
+      "pitch": "An agentic logistics coordinator for rural Indian healthcare facilities that autonomously reroutes critical medical supplies and vaccines based on real-time weather and road condition feeds.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "CrewAI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "MedRoute-Agent",
+      "track": "Agentic AI",
+      "why_it_could_win": "Combines the Agentic AI track with high social impact, echoing the health-awareness utility seen in SAGACITY and crisis management agents."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:950564513"
+      ],
+      "pitch": "A real-time collaborative documentation and architectural diagramming tool featuring an embedded AI copilot that automatically generates interactive sequence diagrams from markdown text.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "PostgreSQL",
+        "Socket.io"
+      ],
+      "title": "DocuStream Full-Stack Workspace",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Fits the Full-Stack Product Engineering track by showcasing clean architecture, WebSockets for real-time state sync, and immediately useful productivity features for hackathon judges."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1329458499",
+        "github:1181028879"
+      ],
+      "pitch": "An agentic database guardian that monitors production query logs, flags unindexed slow queries, and autonomously drafts migration scripts with rollback safeguards.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangChain",
+        "PostgreSQL",
+        "FastAPI",
+        "React"
+      ],
+      "title": "SQL-Sentinel Agent",
+      "track": "Agentic AI",
+      "why_it_could_win": "Appeals directly to technical judges by solving a universal backend engineering pain point with autonomous agent workflows."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:950564513"
+      ],
+      "pitch": "A full-stack technical recruitment platform where AI agents conduct preliminary live coding and system design interviews, generating structured evaluation rubrics for hiring managers.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Next.js",
+        "Node.js",
+        "OpenAI API",
+        "Prisma",
+        "TailwindCSS"
+      ],
+      "title": "InterVue AI Portal",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Bridges both hackathon tracks (Agentic AI and Full-Stack Product Engineering) by pairing complex autonomous orchestration with a polished, production-ready frontend interface."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

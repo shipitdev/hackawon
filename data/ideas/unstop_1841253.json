@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-04T03:29:22.292037+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1841253",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1226951926",
+        "github:855084718"
+      ],
+      "pitch": "An AI agent specifically tailored for open-source maintainers in the Code Social ecosystem that auto-labels incoming PRs, runs security checks, and drafts friendly review feedback.",
+      "problem_statement": "Winter of Code Social contributors pick open GitHub issues and submit pull requests, increasing the review load on project maintainers.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "GitHub Actions",
+        "LangChain"
+      ],
+      "title": "OpenSourcePRTriage",
+      "track": "",
+      "why_it_could_win": "Targets a pain point familiar to the project maintainers and mentors running the program by directly reducing their manual PR backlog."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A smart recommendation portal that maps open-source project issues from the 100+ participating repos to contributor tech stacks and skill levels.",
+      "problem_statement": "Contributors pick open GitHub issues from 100+ participating projects, which can be overwhelming to filter through manually.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "title": "WOCSMatch",
+      "track": "",
+      "why_it_could_win": "Solves the onboarding friction for the 1,500+ participants trying to find the right issue to work on during the three-month period."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "A documentation generator agent that converts closed GitHub issues and merged PR diffs into clean, updated project documentation automatically.",
+      "problem_statement": "Contributions include code, tests, and documentation, but maintaining up-to-date documentation across fast-moving open-source repositories is tedious.",
+      "stack": [
+        "Python",
+        "OpenAI API",
+        "FastAPI"
+      ],
+      "title": "IssueDocWriter",
+      "track": "",
+      "why_it_could_win": "Addresses documentation overhead, which is a core metric of success in community-run open-source programs."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:685337788"
+      ],
+      "pitch": "A real-time analytics dashboard tracking contributor velocity, PR merge rates, and issue resolution times across the participating WOCS repositories.",
+      "problem_statement": "Winter of Code Social tracks hundreds of contributors and PRs over a three-month coding period without a centralized community pulse tracker.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "TailwindCSS",
+        "GitHub GraphQL API"
+      ],
+      "title": "RepoHealthDashboard",
+      "track": "",
+      "why_it_could_win": "Provides event organizers and mentors with instant visibility into community engagement and project momentum."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:938030912"
+      ],
+      "pitch": "An automated testing agent that inspects incoming pull requests, identifies missing unit test coverage, and scaffolds test templates for contributors.",
+      "problem_statement": "Contributions include code, tests and documentation, but beginner contributors often struggle to write comprehensive test suites.",
+      "stack": [
+        "Python",
+        "Pytest",
+        "GitHub Actions"
+      ],
+      "title": "TestCoverageBot",
+      "track": "",
+      "why_it_could_win": "Helps first-time and experienced developers alike meet rigorous open-source testing standards effortlessly."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

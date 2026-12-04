@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-04T03:29:05.332376+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "technical-depth",
+      "working-demo",
+      "unique-data"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1840412",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "A campus helpdesk agent that answers student queries using official college circulars with strict hallucination guardrails and mandatory source citation tracking.",
+      "problem_statement": "Campus Helpdesk Agent: Answers student questions from college circulars and rules, with sources.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "ChromaDB",
+        "OpenAI API"
+      ],
+      "title": "CampusHelp Guard: Verifiable RAG Helpdesk",
+      "track": "",
+      "why_it_could_win": "Directly targets the core hackathon mandate of data, evals, and optimization by establishing a rigorous evaluation dataset for citation accuracy and source attribution."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [],
+      "pitch": "An exam prep coaching agent tailored for TNPSC and GATE aspirants featuring evaluation metrics for pedagogical correctness and regional language (Tamil) support.",
+      "problem_statement": "Exam Prep Tutor Agent: Coaches a student for TNPSC, GATE or campus placement tests.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "HuggingFace Transformers",
+        "LlamaIndex"
+      ],
+      "title": "TNPSC & GATE Multilingual Eval Tutor",
+      "track": "Best Tamil/Indic-language agent",
+      "why_it_could_win": "Explicitly targets the special hackathon prize for the best Tamil/Indic-language agent while demonstrating rigorous prompt optimization and before-and-after evaluation scores."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A placement assistant agent that maps resumes against job descriptions, using structured rubrics and automated scoring loops to evaluate matching accuracy.",
+      "problem_statement": "Placement Assistant Agent: Matches a resume to job description.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "Pandas",
+        "Streamlit"
+      ],
+      "title": "PlacementMatch Metric: Automated Resume Alignment Agent",
+      "track": "",
+      "why_it_could_win": "Focuses on deterministic output validation and scoring metrics, making it easy to build a clean test suite and prove improvement through optimization."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [],
+      "pitch": "A campus helpdesk agent repurposed to process student welfare and accessibility grievances, automatically routing issues to authorities with verified audit trails.",
+      "problem_statement": "Campus Helpdesk Agent: Answers student questions from college circulars and rules, with sources.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "OpenAI API"
+      ],
+      "title": "CivicCampus: Social Impact Grievance Agent",
+      "track": "Best social-impact agent",
+      "why_it_could_win": "Targets the special hackathon prize for the best social-impact agent by solving a real institutional equity and transparency problem with measured response metrics."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "An interactive placement prep tutor that evaluates technical interview responses against custom benchmark sets, measuring student improvement across multi-turn sessions.",
+      "problem_statement": "Exam Prep Tutor Agent: Coaches a student for TNPSC, GATE or campus placement tests.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "LangChain",
+        "Scikit-Learn"
+      ],
+      "title": "AptitudeEval Agent: Rigorous Placement Coach",
+      "track": "",
+      "why_it_could_win": "Leans heavily into the evaluation-first philosophy of the hackathon by building a distinct benchmark test suite and displaying clear before-and-after scoring dashboards."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
