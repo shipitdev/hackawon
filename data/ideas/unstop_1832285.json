@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-05T11:03:01.274677+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1832285",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "An end-to-end patient readmission prediction and clinical explanation tool leveraging XGBoost and SHAP values.",
+      "problem_statement": "Predictive analytics challenge focusing on healthcare data modeling and deployable machine-learning solutions.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Streamlit"
+      ],
+      "title": "ClinicalShield Readmission Predictor",
+      "track": "",
+      "why_it_could_win": "Directly applies high-performing tabular ML with clinical explainability, mirroring past hackathon-winning architectures that scored high on practical deployment metrics."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "A solo-friendly platform for detecting, explaining, and mitigating bias in machine learning models during the data lifecycle.",
+      "problem_statement": "Industry-grade challenge in AI product development focusing on model fairness and ethical AI guidelines.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "ai-fairness"
+      ],
+      "title": "FairLens ML Auditor",
+      "track": "",
+      "why_it_could_win": "Addresses the explicit event requirement that AI tools must be used within ethical guidelines by providing automated bias-detection audits."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An interactive data profiling and integrity rating tool featuring automated exploratory data analysis and OpenAI-powered semantic querying.",
+      "problem_statement": "Analyzing real-world datasets and experiencing the complete lifecycle of AI product development.",
+      "stack": [
+        "Python",
+        "OpenAI API",
+        "Pandas",
+        "Streamlit"
+      ],
+      "title": "DataVeritas AutoEDA & Profiler",
+      "track": "",
+      "why_it_could_win": "Delivers immediate utility for raw dataset analysis, a core requirement of IIT Roorkee's data-focused competition structure."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1079913400"
+      ],
+      "pitch": "A digital twin platform utilizing React and predictive analytics to visualize battery health metrics and forecast degradation cycles.",
+      "problem_statement": "Predictive analytics and real-world dataset evaluation challenge.",
+      "stack": [
+        "JavaScript",
+        "React",
+        "Vite",
+        "REST APIs"
+      ],
+      "title": "VoltTwin Battery Intelligence",
+      "track": "",
+      "why_it_could_win": "Combines robust time-series data visualization with an industrial IoT use case, which appeals strongly to technical juries looking for deployable applications."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An AI-powered satellite imagery monitoring platform designed to audit industrial land compliance and change detection automatically.",
+      "problem_statement": "Computer vision and real-world dataset processing challenge under the AI/ML innovation track.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "PyTorch",
+        "OpenCV"
+      ],
+      "title": "GeoNex Satellite Land Monitor",
+      "track": "",
+      "why_it_could_win": "Solves a complex spatial problem using computer vision, hitting the hard engineering criteria that distinguishes top-tier hackathon winners."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-05T11:02:26.521065+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1746233",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1275874285",
+        "github:1241231621"
+      ],
+      "pitch": "An offline-first, multi-modal diagnostic triage assistant built for rural Delhi clinics with low-bandwidth internet.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools, patie",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "TailwindCSS",
+        "Gemini API",
+        "SQLite"
+      ],
+      "title": "ArogyaSync AI",
+      "track": "HealthTech",
+      "why_it_could_win": "Aligns directly with the HealthTech track while solving a concrete local deployment problem in India, ensuring judges see immediate practical impact rather than generic AI wrappers."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "A localized low-latency telemedicine and patient vitals streaming platform designed for remote monitoring of elderly patients.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools, patie",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "WebRTC",
+        "Socket.io"
+      ],
+      "title": "TelePulse Delhi",
+      "track": "HealthTech",
+      "why_it_could_win": "Features a live functional WebRTC streaming component that demonstrates a working product during the live evaluation, satisfying the demo-that-actually-worked winning pattern."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "A culturally contextualized peer-support and sentiment tracking mental health platform specifically tailored for college students in Delhi.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools, patie",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Next.js",
+        "TailwindCSS",
+        "PostgreSQL"
+      ],
+      "title": "MindMosaic Delhi",
+      "track": "HealthTech",
+      "why_it_could_win": "Targets the mental health sub-theme of the HealthTech track with a hyper-localized angle for Delhi students, making the problem space extremely relevant to the judging panel."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1155558847"
+      ],
+      "pitch": "An AI-powered emergency blood and organ routing optimization engine for multi-hospital networks across Delhi NCR.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools, patie",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "NetworkX",
+        "Leaflet.js",
+        "FastAPI"
+      ],
+      "title": "MedLogistics AI",
+      "track": "HealthTech",
+      "why_it_could_win": "Involves genuine algorithmic routing challenges and graph intelligence, addressing the hard engineering pattern seen in past hackathon winners."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A computer-vision and RAG-based authenticity verification pipeline for traditional herbal medicine ingredients and formulations.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools, patie",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "LangChain",
+        "ChromaDB",
+        "OpenCV"
+      ],
+      "title": "AyurVerify",
+      "track": "HealthTech",
+      "why_it_could_win": "Combines RAG with visual inspection to solve a real supply chain trust issue relevant to Indian healthcare markets, scoring high on innovation and technical implementation."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

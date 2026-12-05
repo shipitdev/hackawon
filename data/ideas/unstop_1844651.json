@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-05T11:03:50.835731+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1844651",
+  "ideas": [
+    {
+      "build_hours": 9,
+      "inspired_by": [],
+      "pitch": "An enterprise-grade distributed logging and tracing dashboard designed for fintech microservices, enabling real-time bottleneck detection under high transaction loads.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "React",
+        "TailwindCSS",
+        "Redis"
+      ],
+      "title": "PaytmLogix",
+      "track": "",
+      "why_it_could_win": "Since Paytm is the venue partner and the jury comprises senior fintech engineers, building a tool that directly addresses high-throughput system monitoring and latency debugging will instantly resonate with their daily production pain points."
+    },
+    {
+      "build_hours": 8,
+      "inspired_by": [
+        "github:1296916648",
+        "github:938030912"
+      ],
+      "pitch": "An offline-first AI code review agent that runs locally on developer machines to catch security vulnerabilities and anti-patterns before pull requests are raised.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "TypeScript"
+      ],
+      "title": "SprintRev",
+      "track": "",
+      "why_it_could_win": "Combines local AI model execution with a developer-first toolchain, matching the technical depth of winning developer productivity tools while targeting an audience of software professionals."
+    },
+    {
+      "build_hours": 9,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An engineering team knowledge intelligence platform that automatically indexes legacy codebase structures and internal documentation to generate interactive onboarding paths for new hires.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ChromaDB",
+        "React"
+      ],
+      "title": "OnboardFlow",
+      "track": "",
+      "why_it_could_win": "Directly targets the hiring and engineering onboarding themes of WorkElate by solving knowledge retention and ramp-up time for software developers."
+    },
+    {
+      "build_hours": 8,
+      "inspired_by": [],
+      "pitch": "A rapid microservice stub generator and contract testing tool that automatically mocks REST and gRPC endpoints based on OpenAPI specifications for frontend and backend integration.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Express",
+        "React",
+        "OpenAPI"
+      ],
+      "title": "APIContractor",
+      "track": "",
+      "why_it_could_win": "Appeals directly to both frontend and backend engineers in the room by solving the friction of waiting on dependent team services during development sprints."
+    },
+    {
+      "build_hours": 9,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An autonomous data governance watchdog that monitors database schemas for breaking changes and missing data lineage links, triggering automated validation PRs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "PostgreSQL",
+        "FastAPI"
+      ],
+      "title": "DataGuard Agent",
+      "track": "",
+      "why_it_could_win": "Showcases advanced agentic architecture solving real data reliability issues, aligning with winning patterns from automated incident response hacks."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

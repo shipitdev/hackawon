@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-05T11:02:09.077350+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1745935",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered real-time bed tracking and smart triage routing system for state-wide West Bengal hospitals.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "Python",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "title": "ArogyaNet: Decentralized Emergency Triage & Bed Availability Engine",
+      "track": "HealthTech",
+      "why_it_could_win": "Addresses a critical local infrastructure problem in West Bengal by leveraging live load-balancing and predictive capacity scoring, directly matching judge priorities for real-world impact."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "A voice-to-structured-EHR pipeline tailored for Bengali and Hindi dialects to bridge rural doctor-patient communication gaps.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare",
+      "stack": [
+        "React",
+        "Node.js",
+        "OpenAI Whisper API",
+        "MongoDB",
+        "Express"
+      ],
+      "title": "MedSutra: Regional Language Clinical Transcription & EHR Summarizer",
+      "track": "HealthTech",
+      "why_it_could_win": "Features localized speech-to-text integration catering directly to the regional demographic context of West Bengal, making the presentation highly relevant to local judges."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An edge-ready retinal scan analyzer that uses lightweight CNN models to detect early-stage diabetic retinopathy in low-resource clinics.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Flask",
+        "React Native",
+        "OpenCV"
+      ],
+      "title": "AyurVision: Computer Vision Screening for Diabetic Retinopathy",
+      "track": "HealthTech",
+      "why_it_could_win": "Combines advanced computer vision with a strong clinical utility angle, showcasing genuine technical implementation and high-impact diagnostic accessibility."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based temperature and GPS monitoring system to prevent vaccine spoilage during rural transport across West Bengal districts.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MQTT",
+        "Node.js",
+        "React"
+      ],
+      "title": "SwasthyaSupply: IoT Cold-Chain Vaccine & Medicine Monitored Logistics",
+      "track": "HealthTech",
+      "why_it_could_win": "Incorporates a physical hardware component (ESP32 sensors) that instantly stands out in a room full of standard web applications, echoing proven physical build success patterns."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A multi-agent RAG workflow designed to help local pharmacists cross-reference symptoms safely against regional drug inventories.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "Next.js",
+        "Supabase",
+        "TailwindCSS"
+      ],
+      "title": "NiramayaAI: Multi-Agent Clinical Decision Support for Rural Pharmacies",
+      "track": "HealthTech",
+      "why_it_could_win": "Utilizes sophisticated agentic orchestration to handle complex multi-step medical queries rather than acting as a simple wrapper chatbot."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

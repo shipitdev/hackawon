@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-05T11:02:20.552912+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1746232",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "A low-bandwidth telemedicine platform tailored for rural Telangana clinics, featuring automated voice-to-text symptom parsing in Telugu and offline-first queue synchronization.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "Next.js",
+        "TailwindCSS",
+        "PostgreSQL",
+        "WebRTC",
+        "OpenAI Whisper API"
+      ],
+      "title": "ArogyaNet: Offline-First Rural Telemedicine & Triaging",
+      "track": "HealthTech",
+      "why_it_could_win": "Targeting the HealthTech track with a localized, language-specific angle directly addresses the state-level demographic of Telangana judges looking for rural impact."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1241231621",
+        "github:1275874285"
+      ],
+      "pitch": "An AI-powered patient intake and triage engine designed to route non-emergency patients to primary health centers, reducing overcrowding in major government hospitals in Hyderabad.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API",
+        "Prisma"
+      ],
+      "title": "Telangana AI Health Navigator",
+      "track": "HealthTech",
+      "why_it_could_win": "Leverages proven AI conversational triage patterns combined with public health routing logic, providing immediate, demonstrable utility during live judging."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A lightweight cryptographic audit trail for transferring prescription and lab diagnostic records between local pharmacies and regional diagnostic labs across Telangana.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "Node.js",
+        "Express",
+        "React",
+        "SQLite",
+        "CryptoJS"
+      ],
+      "title": "MedChain: Secure Prescription & Diagnostic Record Transfer",
+      "track": "HealthTech",
+      "why_it_could_win": "Incorporates hard engineering elements like verifiable audit trails which appeal strongly to technical judges looking beyond standard CRUD wrappers."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1155558847"
+      ],
+      "pitch": "An edge-computed diagnostic assistant that processes fundus camera smartphone attachments to provide instantaneous preliminary screening for diabetic retinopathy in remote camps.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "TensorFlow Lite",
+        "React Native"
+      ],
+      "title": "AyurVision: Smartphone-Based Diabetic Retinopathy Screening",
+      "track": "HealthTech",
+      "why_it_could_win": "Tackles a high-impact diagnostic use case with a working prototype interface and pre-trained computer vision classification model."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "An assistant for Accredited Social Health Activist (ASHA) workers that instantly translates maternal and child health guidelines and logs patient visits in Telugu and Hindi.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "LangChain",
+        "FAISS",
+        "HuggingFace Transformers"
+      ],
+      "title": "Sanjeevani AI: Multilingual Clinical Assistant for Community Health Workers",
+      "track": "HealthTech",
+      "why_it_could_win": "Directly empowers frontline health workers in Telangana, demonstrating clear local relevance and exceptional social impact appeal."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

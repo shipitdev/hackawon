@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-05T11:03:47.012018+00:00",
+  "grounding": {
+    "domains": [
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unique-data",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1843777",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "A lightweight 1.5B parameter Small Language Model fine-tuned specifically on arXiv astrophysics abstracts and astronomical catalogs to answer complex celestial queries locally.",
+      "problem_statement": "Build an Astronomy Small Language Model (SLM)",
+      "stack": [
+        "Python",
+        "Hugging Face Transformers",
+        "PEFT",
+        "Unsloth",
+        "Streamlit"
+      ],
+      "title": "AstroLLama-Light: Fine-Tuning a Domain-Specific Small Language Model for Astronomy QA",
+      "track": "",
+      "why_it_could_win": "Directly targets a specific niche track using proven fine-tuning pipelines and metacognition evaluation patterns from top-tier winning projects."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1228328106",
+        "github:1011077693"
+      ],
+      "pitch": "An advanced machine learning pipeline using XGBoost and deep feature extraction on light curve data to classify exoplanet transits and variable stars with transparent clinical-style feature attributions.",
+      "problem_statement": "Machine Learning Model to Find Exoplanets or Variable Stars",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "Lightkurve",
+        "SHAP",
+        "FastAPI"
+      ],
+      "title": "ExoNet-XGB: Exoplanet Transit Detection with SHAP Explainability",
+      "track": "",
+      "why_it_could_win": "Combines hard quantitative data modeling with interpretability tools like SHAP, mirroring successful predictive hackathon entries."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1434989874"
+      ],
+      "pitch": "An AI-powered image processing pipeline designed to automatically calibrate raw astrophotography frames, remove satellite trails, and perform flat-field correction using deep learning priors.",
+      "problem_statement": "AI for Astrophotography Post-Processing and Calibration (dataset Provided)",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "NumPy",
+        "Streamlit"
+      ],
+      "title": "DeepSkyCalibrate: Automated Astrophotography Stacking and Artifact Correction",
+      "track": "",
+      "why_it_could_win": "Leverages the provided dataset directly and solves a computationally challenging visual engineering problem that judges appreciate."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1434989874"
+      ],
+      "pitch": "An open-source software and low-cost camera interface that turns a manual Dobsonian telescope into a plate-solving GoTo tracking system using smartphone sensors and Raspberry Pi.",
+      "problem_statement": "Low-Cost Automated Dobsonian Telescope",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Astropy",
+        "Raspberry Pi",
+        "Flask"
+      ],
+      "title": "DobsonBot: Low-Cost Computer Vision GoTo Upgrade for Dobsonian Telescopes",
+      "track": "",
+      "why_it_could_win": "Addresses a hardware-accessibility problem with clever software engineering and real-world utility, appealing to astronomy enthusiasts and judges alike."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1329458499",
+        "github:1171690684"
+      ],
+      "pitch": "An open data discovery platform that ingests raw FITS files from public archives, automatically profiles stellar spectra, and maintains a data lineage graph for multi-wavelength observations.",
+      "problem_statement": "Open Innovation in Astronomy",
+      "stack": [
+        "Python",
+        "Astropy",
+        "NetworkX",
+        "DataHub SDK",
+        "Streamlit"
+      ],
+      "title": "SpectraGraph: Automated Open-Data Discovery and Lineage for Astronomical Surveys",
+      "track": "",
+      "why_it_could_win": "Applies advanced data engineering and automated profiling techniques seen in grand-prize winning data systems to astronomical repositories."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

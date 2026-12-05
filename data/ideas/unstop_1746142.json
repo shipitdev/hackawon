@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-05T11:02:16.642162+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1746142",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621",
+        "github:1275874285"
+      ],
+      "pitch": "An AI-powered edge telemedicine platform built for rural Haryana health sub-centres with poor connectivity, providing automated diagnostic triage and clinical summary generation.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "TailwindCSS",
+        "IndexedDB",
+        "Python",
+        "FastAPI"
+      ],
+      "title": "ArogyaSync AI: Offline-First Rural Telemedicine & Diagnostic Triage",
+      "track": "HealthTech",
+      "why_it_could_win": "Targeting the HealthTech track with a live-working offline PWA demo solves the critical rural healthcare access problem relevant to Haryana, satisfying judges looking for immediate real-world impact."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1213911408",
+        "github:1241231621"
+      ],
+      "pitch": "A localized mental health screening and peer-support platform providing early burnout detection in Haryanvi dialects and English using conversational AI analysis.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Gemini API",
+        "PostgreSQL"
+      ],
+      "title": "ManasSetu: Multilingual Mental Health Companion for Students",
+      "track": "HealthTech",
+      "why_it_could_win": "Focuses directly on the mental health subset of the HealthTech track with localized language support, highly appealing to state-level judges looking for culturally contextual student welfare tools."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1275874285"
+      ],
+      "pitch": "An OCR and NLP pipeline that converts handwritten doctor prescriptions in rural primary health centres into structured electronic health records and flags drug interactions.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "OpenCV",
+        "PyTesseract",
+        "React"
+      ],
+      "title": "NidanAI: Automated Symptom Checker & Prescription Digitizer for PHCs",
+      "track": "HealthTech",
+      "why_it_could_win": "Showcases a genuinely hard technical challenge—handwritten prescription OCR and medical entity extraction—giving it a high technical implementation score from judges."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1275874285",
+        "github:1155558847"
+      ],
+      "pitch": "A rapid screening web app that analyzes conjunctiva and nail bed images via smartphone cameras to estimate hemoglobin levels and recommend regional nutritional diets.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TensorFlow.js",
+        "TailwindCSS"
+      ],
+      "title": "AyurScan: Smartphone-Based Anemia & Nutritional Screening Tool",
+      "track": "HealthTech",
+      "why_it_could_win": "Combines non-invasive diagnostics with nutritional insights, hitting two core areas of the HealthTech track with a flashy, instantly demonstrable camera interface."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1087704265",
+        "github:1155558847"
+      ],
+      "pitch": "A real-time inventory matching and logistics dashboard for district blood banks that predicts shortages using historical usage patterns and coordinates emergency transit.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Leaflet.js",
+        "Node.js",
+        "MongoDB"
+      ],
+      "title": "JeevanRakt: Geospacial Blood Bank Inventory & Emergency Drone Dispatcher",
+      "track": "HealthTech",
+      "why_it_could_win": "Addresses operational efficiency in healthcare supply chains, providing a comprehensive system dashboard that scores high on overall impact and presentation."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

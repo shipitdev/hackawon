@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-05T11:02:54.495845+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "hardware",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unusual-hardware",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1829531",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1325616578",
+        "github:1259981732"
+      ],
+      "pitch": "A software-only inertial and magnetic anomaly navigation fallback system for GPS-denied environments.",
+      "problem_statement": "Navigation Without GPS: Build a navigation method that keeps working when satellite signals are jammed or spoofed, using public magnetic-field flight data.",
+      "stack": [
+        "Python",
+        "NumPy",
+        "SciPy",
+        "GeoPandas",
+        "OpenCV"
+      ],
+      "title": "MagNav-Lite",
+      "track": "Navigation Without GPS",
+      "why_it_could_win": "Directly targets the core track challenge with a hard mathematical approach rather than a standard wrapper, aligning with deep-tech IP creation."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1296916648",
+        "github:1066546613"
+      ],
+      "pitch": "An energy-efficient spiking neural network circuit simulator benchmarked against standard dense networks for low-power edge chips.",
+      "problem_statement": "Chips and Neuromorphic Hardware: Design a low-power circuit block with open-source chip tools, or an energy-efficient spiking model scored against a conventional one.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "BindsNet",
+        "Verilator"
+      ],
+      "title": "SpikeSim-Lite",
+      "track": "Chips and Neuromorphic Hardware",
+      "why_it_could_win": "Applies hardware-adjacent thinking and benchmarking, which appeals strongly to judges looking for novel deep-tech silicon IP and energy efficiency metrics."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1325616578"
+      ],
+      "pitch": "An automated surrogate model using differentiable programming to optimize doping profiles in optical silicon phase shifters.",
+      "problem_statement": "AI for Materials Discovery: Use AI to s",
+      "stack": [
+        "Python",
+        "JAX",
+        "Equinox",
+        "Matplotlib"
+      ],
+      "title": "Phase-Dope AI",
+      "track": "AI for Materials Discovery",
+      "why_it_could_win": "Replicates the mathematical rigor of physics-informed machine learning that wins grand prizes in deep tech challenges."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "A real-time anomaly detection script that flags GPS spoofing attacks by continuously cross-referencing local magnetic field vectors with World Magnetic Model baselines.",
+      "problem_statement": "Navigation Without GPS: Build a navigation method that keeps working when satellite signals are jammed or spoofed, using public magnetic-field flight data.",
+      "stack": [
+        "Python",
+        "Pandas",
+        "FastAPI"
+      ],
+      "title": "MagVerify",
+      "track": "Navigation Without GPS",
+      "why_it_could_win": "Focuses on the immediate security and defense applicability of spoofing detection, a critical priority for deep-tech evaluators."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1296916648",
+        "github:1334000568"
+      ],
+      "pitch": "A profiling suite that compares the latency and power consumption footprint of an open-source spiking neural network against a quantized conventional MLP.",
+      "problem_statement": "Chips and Neuromorphic Hardware: Design a low-power circuit block with open-source chip tools, or an energy-efficient spiking model scored against a conventional one.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "ONNX",
+        "Matplotlib"
+      ],
+      "title": "Neuromorphic Edge Bench",
+      "track": "Chips and Neuromorphic Hardware",
+      "why_it_could_win": "Provides concrete comparative metrics that judges can easily audit during a 36-hour proof-of-concept review."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

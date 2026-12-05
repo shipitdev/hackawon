@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-05T11:02:32.147029+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1798284",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A real-time collaborative code editor and strategy canvas built specifically for ICPC-style contests, allowing distributed teams to share problem breakdowns, test cases, and pointer states without latency.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "WebSockets",
+        "Monaco Editor"
+      ],
+      "title": "ICPC Team Sync Board",
+      "track": "",
+      "why_it_could_win": "Targeted directly at the ICPC-inspired competitive programming culture of AlgoUtsav, addressing the real coordination bottlenecks teams face during live contests."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1388327521"
+      ],
+      "pitch": "An automated testing harness that takes raw competitive programming solutions and visually steps through memory allocations and execution trees to highlight time-limit-exceeded (TLE) hotspots.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "D3.js"
+      ],
+      "title": "Algorithmic Complexity Visualizer",
+      "track": "",
+      "why_it_could_win": "Appeals directly to the analytical mindset of competitive programmers and event organizers from the Algorithmic and Programming Society."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A local-first CLI and web utility that helps competitive programmers manage, test, and inject pre-written algorithm templates (like Segment Trees and Dinic's Algorithm) with guaranteed syntax correctness.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Rust",
+        "Tauri"
+      ],
+      "title": "CP Template Manager and Snippet Generator",
+      "track": "",
+      "why_it_could_win": "Leverages the rule allowing pre-written team templates by turning snippet management into a streamlined, high-utility developer tool."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1388327521"
+      ],
+      "pitch": "A lightweight mock contest platform featuring automated custom testcase generators and stress-testing scripts to help teams practice multi-person submission strategies under time pressure.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Docker",
+        "Node.js",
+        "Redis"
+      ],
+      "title": "Virtual ICPC Judge Simulator",
+      "track": "",
+      "why_it_could_win": "Solves the preparation workflow for ICPC aspirants, demonstrating deep empathy for the exact format of AlgoUtsav."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "An AI-powered classification tool that analyzes competitive programming problem statements and suggests the optimal algorithmic paradigm, data structures, and known problem variants.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "FastAPI",
+        "TailwindCSS"
+      ],
+      "title": "Contest Submission Auto-Tagger",
+      "track": "",
+      "why_it_could_win": "Combines machine learning classification with competitive programming domain knowledge, matching the technical depth seen in winning hackathon projects."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

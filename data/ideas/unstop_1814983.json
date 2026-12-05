@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-05T11:02:37.415657+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "unusual-hardware",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1814983",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based carbon emission and air quality monitoring mesh for campus-wide mitigation, featuring real-time CO2 detection, GSM alerts, and automated airflow control.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Arduino",
+        "Python",
+        "React"
+      ],
+      "title": "EcoTrack HITS",
+      "track": "",
+      "why_it_could_win": "Follows the winning hardware-software integration pattern from Ecotronics 2026, combining embedded systems with immediate, visible impact."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1185527998"
+      ],
+      "pitch": "A clinical-grade local AI health platform featuring rPPG non-contact heart rate sensing via webcams, multi-language triage (English/Tamil), and secure medical logs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "React",
+        "Python",
+        "OpenCV",
+        "FastAPI"
+      ],
+      "title": "MedTriage HITS",
+      "track": "",
+      "why_it_could_win": "Leverages localized multilingual support and computer vision health analytics, directly mirroring winning healthcare hackathon prototypes."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "An AI-powered video and document intelligence platform that transforms unstructured lecture recordings and research PDFs into searchable, accessible institutional knowledge.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "HTML",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "LLM"
+      ],
+      "title": "CampusLibrAI",
+      "track": "",
+      "why_it_could_win": "Directly implements the winning architecture of data intelligence hackathons with a polished local search interface."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1245565654",
+        "github:1331302398"
+      ],
+      "pitch": "A specialized AI mock interview coach designed specifically for engineering graduates, offering resume-driven technical mock interviews and instant speech feedback.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "FastAPI",
+        "Python",
+        "Pydantic",
+        "React"
+      ],
+      "title": "HireSense Campus",
+      "track": "",
+      "why_it_could_win": "Employs contract-first Pydantic orchestration and structured LLM workflows that won national-level AI evaluation events."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "A geo-tagged municipal reporting and community dashboard that gamifies campus and local civic maintenance with automated AI copilot categorization.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Supabase",
+        "TailwindCSS"
+      ],
+      "title": "CivicPulse HITS",
+      "track": "",
+      "why_it_could_win": "Wins through high-utility civic mapping and a live operational dashboard that judges can interact with instantly on their phones."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
