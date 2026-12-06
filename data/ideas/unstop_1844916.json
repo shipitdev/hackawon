@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-06T10:44:08.145181+00:00",
+  "grounding": {
+    "domains": [
+      "arvr",
+      "healthtech",
+      "edtech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "impact",
+      "sponsor-tech",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1844916",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:139752049"
+      ],
+      "pitch": "An AR-based industrial digital twin interface built with WebXR for real-time machinery sensor streaming and predictive maintenance overlays.",
+      "problem_statement": "XR-Based Industrial Digital Twin for Predictive Maintenance and Process Optimization.",
+      "stack": [
+        "TypeScript",
+        "Three.js",
+        "WebXR",
+        "Node.js",
+        "MQTT"
+      ],
+      "title": "TwinPulse AR",
+      "track": "Industry & Training",
+      "why_it_could_win": "Addresses an enterprise industrial problem with a live-streamed working prototype, directly aligning with jury preferences for practical commercial utility over generic concepts."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:117371109",
+        "github:139752049"
+      ],
+      "pitch": "A WebXR multi-user medical imaging viewer that lets doctors inspect 3D DICOM scans collaboratively in augmented reality.",
+      "problem_statement": "XR-Based Collaborative Medical Imaging and Anatomical Planning System.",
+      "stack": [
+        "C#",
+        "Unity",
+        "Photon Fusion",
+        "WebRTC"
+      ],
+      "title": "MedVision Collaborative",
+      "track": "Healthcare / MedTech",
+      "why_it_could_win": "Solves high-value medical workflow needs with genuine multi-user network synchronization, demonstrating hard technical execution within a tight timeline."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:117371109"
+      ],
+      "pitch": "An immersive multi-user emergency triage training simulator allowing first responders to coordinate mock disaster responses in AR.",
+      "problem_statement": "XR-Based Emergency Triage and Collaborative Disaster Response Training.",
+      "stack": [
+        "C#",
+        "Unity",
+        "AR Foundation",
+        "XR Interaction Toolkit"
+      ],
+      "title": "DisasterSim AR",
+      "track": "Healthcare / MedTech",
+      "why_it_could_win": "Focuses on high-stakes emergency training with a clear simulation scenario that judges can immediately interact with and test live."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:985707686"
+      ],
+      "pitch": "A lightweight WebXR historical exploration lab reconstructing lost architectural monuments with interactive educational layers.",
+      "problem_statement": "XR-Based Cultural Heritage Reconstruction and Interactive Historical Exploration.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "A-Frame",
+        "Blender"
+      ],
+      "title": "HeritageReconstruct VR",
+      "track": "Education / EdTech",
+      "why_it_could_win": "Combines rich visual educational content with zero-install browser accessibility via WebXR, ensuring a frictionless live demo for judges."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:139752049"
+      ],
+      "pitch": "An adaptive VR vocational training module that assesses assembly line competency and generates real-time performance analytics.",
+      "problem_statement": "Adaptive XR-Based Workforce Training and Competency Assessment System.",
+      "stack": [
+        "C#",
+        "Unity",
+        "SQLite",
+        "Oculus SDK"
+      ],
+      "title": "SkillFit VR",
+      "track": "Industry & Training",
+      "why_it_could_win": "Provides measurable skill improvement metrics on a dashboard, fulfilling the core evaluation pattern of clear, quantified impact."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

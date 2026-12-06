@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-06T10:43:49.964724+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1844080",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931",
+        "github:985196561"
+      ],
+      "pitch": "An intelligent career-path simulator that builds dynamic skill-gap roadmaps and generates role-specific behavioral mock interviews using LLMs and knowledge graphs.",
+      "problem_statement": "AI & Career Intelligence: Reinventing Careers (AI, NLP, Automation — intelligent career platforms, skill-gap roadmaps, mock interviews)",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "Neo4j",
+        "Gemini API"
+      ],
+      "title": "CareerGraph AI",
+      "track": "AI & CareerTech",
+      "why_it_could_win": "Directly aligns with the AI & CareerTech track focus and incorporates graph intelligence patterns similar to Bito, allowing judges to see clear, structured skill progression."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:985196561"
+      ],
+      "pitch": "An automated code intelligence and review assistant that runs continuous evaluation engines to check for architectural smells and generate deterministic unit test cases.",
+      "problem_statement": "Developer Ecosystem & Code Intelligence: Empowering Builders (AI coding assistants, code review, evaluation engines, automated test case generation)",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "AST parser",
+        "React.js",
+        "OpenAI API"
+      ],
+      "title": "RefactorGuard",
+      "track": "DevTools & Code AI",
+      "why_it_could_win": "Focuses on the DevTools & Code AI track by prioritizing practical, developer-facing automation with a live dashboard demonstrating instant test coverage generation."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [],
+      "pitch": "An automated placement and academic scheduling engine that resolves complex college timetable constraints using optimization algorithms and smart student analytics.",
+      "problem_statement": "Campus & Education Tech: Smarter Communities (smart college, placement & academic scheduling, student analytics, internship discovery, alumni networks)",
+      "stack": [
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "PostgreSQL",
+        "Google OR-Tools"
+      ],
+      "title": "CampusPulse Scheduler",
+      "track": "EdTech & CampusTech",
+      "why_it_could_win": "Targets the EdTech & CampusTech track by solving a universally painful administrative problem for colleges with a clean, working scheduling demo."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1069255350",
+        "github:985196561"
+      ],
+      "pitch": "A real-time security log analysis dashboard that parses server logs, detects anomalies, and uses multi-agent simulation to trace potential intrusion paths.",
+      "problem_statement": "Cybersecurity & Data Privacy (Security & Privacy track)",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "TypeScript",
+        "Next.js",
+        "LangChain",
+        "NGINX"
+      ],
+      "title": "LogSentinel AI",
+      "track": "Security & Privacy",
+      "why_it_could_win": "Combines robust security operations tooling with multi-agent threat visualization, mirroring the winning pattern of GraphGuard and danphobic."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An interactive university alumni and internship discovery platform that maps peer career trajectories to unlock internal mentorship and referral pathways.",
+      "problem_statement": "Campus & Education Tech: Smarter Communities (smart college, placement & academic scheduling, student analytics, internship discovery, alumni networks)",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Neo4j",
+        "TailwindCSS"
+      ],
+      "title": "SkillMap & Alumni Graph",
+      "track": "EdTech & CampusTech",
+      "why_it_could_win": "Leverages graph-based data structures to display tangible connection pathways, making it highly demonstrable and practical for campus recruitment teams."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

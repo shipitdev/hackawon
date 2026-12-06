@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-06T10:43:55.115376+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1844897",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1200926140",
+        "github:1423023064"
+      ],
+      "pitch": "A standalone desktop web app that executes custom sorting and graph algorithms in a sandboxed WASM environment while visually graphing time-space complexity trade-offs in real-time.",
+      "problem_statement": "Stage 2: DSA Arena & Stage 3: Coding Sprint - Time and space complexity and implementation of algorithms",
+      "stack": [
+        "TypeScript",
+        "WebAssembly",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "AlgoBench: Real-Time DSA Performance & Complexity Visualizer",
+      "track": "",
+      "why_it_could_win": "Targeting the core algorithmic theme of CODE SUMMIT by turning abstract DSA problem analysis into an interactive, highly visual debugging suite that appeals directly to ACM/CS judges."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1423023064",
+        "github:1193031299"
+      ],
+      "pitch": "A command-line and web utility for competitive programmers to automatically generate randomized corner-case inputs and cross-verify brute-force vs. optimized algorithms.",
+      "problem_statement": "Stage 1: Brain Blitz & Stage 3: Coding Sprint - Mathematical reasoning, logical puzzles, and practical coding challenges",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Monaco Editor",
+        "Docker"
+      ],
+      "title": "LogicForge: Competitive Programming Test Case Generator & Stress Tester",
+      "track": "",
+      "why_it_could_win": "Directly tackles the pain point of competitive programmers and national-level coding contestants who need robust automated stress testing before code submission."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1241231621",
+        "github:1193031299"
+      ],
+      "pitch": "An AI-enhanced graph problem visualizer that interprets user-submitted problem statements, extracts graph constraints, and steps through traversal algorithms visually.",
+      "problem_statement": "Stage 2: DSA Arena - Algorithm identification and data structure concepts",
+      "stack": [
+        "Next.js",
+        "Gemini API",
+        "TypeScript",
+        "Cytoscape.js"
+      ],
+      "title": "GraphViz-AI: Algorithmic Pathfinding & State Space Explainer",
+      "track": "",
+      "why_it_could_win": "Combines algorithmic rigor with modern AI explanation, demonstrating a fully working visual product rather than a simple web wrapper."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1474478943",
+        "github:1423023064"
+      ],
+      "pitch": "A lightweight diagnostic extension that inspects compiled C/C++ binaries to output estimated asymptotic space-time complexity and detects hidden memory leaks.",
+      "problem_statement": "Stage 2: DSA Arena - Time and space complexity and code debugging",
+      "stack": [
+        "C++",
+        "Python",
+        "LLVM",
+        "Electron"
+      ],
+      "title": "BitWise: Low-Level Memory & Complexity Profiler for C/C++",
+      "track": "",
+      "why_it_could_win": "Solves a deeply technical problem with genuine hard engineering, mimicking advanced static analysis tools valued by computer science juries."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1423023064",
+        "github:1193031299"
+      ],
+      "pitch": "A procedural generator of number series, missing number matrices, and logical deduction grids with automated constraint solvers to guarantee unique solutions.",
+      "problem_statement": "Stage 1: Brain Blitz - Number series and patterns, logical puzzles, and analytical thinking",
+      "stack": [
+        "Python",
+        "Z3 Theorem Prover",
+        "Streamlit"
+      ],
+      "title": "PuzzleGen: Algorithmic Logic Puzzle Synthesizer",
+      "track": "",
+      "why_it_could_win": "Directly addresses the logical reasoning and analytical testing components of the qualifier round with a deterministic, mathematically sound constraint solver."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

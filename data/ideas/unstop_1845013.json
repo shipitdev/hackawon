@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-06T10:44:14.408304+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "working-demo",
+      "judge-pain",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1845013",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1185527998"
+      ],
+      "pitch": "A multi-agent system of AI medical assistants that autonomously ingest emergency room intake forms, cross-reference clinical guidelines, and rank patients by urgency.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "React"
+      ],
+      "title": "Agentic Patient Intake and Triage Swarm",
+      "track": "Agentic AI",
+      "why_it_could_win": "Leverages the Agentic AI track explicitly while combining robust multi-agent orchestration with healthcare utility, echoing previous winning strategies in medical triage."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1363148261"
+      ],
+      "pitch": "An agentic research assistant that reads thousands of recent medical preprints, extracts clinical trial metrics, and generates a structured synthesis for hospital administrators.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LlamaIndex",
+        "ClickHouse",
+        "Streamlit"
+      ],
+      "title": "Autonomous Clinical Research Literature Scout",
+      "track": "Agentic AI",
+      "why_it_could_win": "Fits the Agentic AI track by demonstrating autonomous multi-step reasoning, tool usage, and verifiable document synthesis rather than simple chat prompts."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:933310408"
+      ],
+      "pitch": "A self-healing supply chain monitor where specialized autonomous agents detect shipping delays, negotiate with alternate logistics providers, and rewrite inventory manifests.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "OpenAI API",
+        "PostgreSQL"
+      ],
+      "title": "Agentic Supply Chain Failure Recovery Swarm",
+      "track": "Agentic AI",
+      "why_it_could_win": "Targeting the Agentic AI track with high enterprise utility and clear economic impact metrics appeals strongly to judges looking for scalable automation."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1378153585"
+      ],
+      "pitch": "An agentic coding crew that takes legacy Python 2 or monolithic JavaScript codebases, plans structural refactoring, writes unit tests, and verifies execution automatically.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Docker",
+        "CrewAI",
+        "Next.js"
+      ],
+      "title": "Autonomous Codebase Migration Multi-Agent Crew",
+      "track": "Agentic AI",
+      "why_it_could_win": "Solves an acute pain point for developers and engineering managers while staying firmly inside the Agentic AI track requirements."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:933310408"
+      ],
+      "pitch": "An autonomous AI investigator that scans cloud infrastructure configurations and internal repositories against changing healthcare or financial regulatory frameworks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "AWS SDK",
+        "TailwindCSS"
+      ],
+      "title": "Agentic Regulatory Compliance Auditor",
+      "track": "Agentic AI",
+      "why_it_could_win": "Appeals to judges via hard engineering and immediate enterprise compliance value, maximizing scores in the Agentic AI track."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
