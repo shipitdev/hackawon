@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-08T13:36:42.384926+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "impact",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1842576",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An IoT-based carbon emission monitoring and mitigation system utilizing ESP32 microcontrollers, real-time CO2 sensors, GSM alerts, and automated local airflow controls for industrial compliance.",
+      "problem_statement": "Industrial carbon footprint and emission monitoring challenges.",
+      "stack": [
+        "C++",
+        "ESP32 Firmware",
+        "MQTT",
+        "Node.js",
+        "MongoDB"
+      ],
+      "title": "SmartCarbon ESP32 Fleet Monitor",
+      "track": "",
+      "why_it_could_win": "Demonstrates hard engineering and physical hardware integration combined with live data logs, heavily appealing to judges looking for tangible real-world prototypes rather than simple mockups."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A localized multilingual AI chatbot providing preventive care, vaccination schedules, symptom triage, and outbreak alerts specifically tailored for rural and semi-urban communities in India.",
+      "problem_statement": "Accessibility and awareness gaps in healthcare for rural and semi-urban regions.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "OpenAI API",
+        "Twilio SMS"
+      ],
+      "title": "ArogyaSetu Multilingual Health AI",
+      "track": "",
+      "why_it_could_win": "Addresses immediate local socio-economic impact in India, directly aligning with the core national-level ethos of M.H. Saboo Siddik College's hackathon focus on practical societal problem statements."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer-vision powered biomechanical cricket shot analyzer utilizing MediaPipe Pose and custom classification models to deliver instant feedback on batting stance and swing velocity.",
+      "problem_statement": "Objective skill assessment and performance analytics for aspiring sports athletes.",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "PyTorch",
+        "OpenCV",
+        "Streamlit"
+      ],
+      "title": "PoseVision Cricket Mechanics",
+      "track": "",
+      "why_it_could_win": "Leverages complex computer vision which scores very high on technical difficulty and features a visually engaging live video processing demo for the final offline grand finale presentation."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "An AI-powered nutrition and wellness platform delivering localized meal recommendations using regional Indian ingredients, dietary tracking, and metabolic insights.",
+      "problem_statement": "Personalized health guidance and nutritional awareness for urban lifestyles.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Next.js",
+        "PostgreSQL",
+        "TailwindCSS"
+      ],
+      "title": "NutriPlan AI Nutrition Assistant",
+      "track": "",
+      "why_it_could_win": "Features an end-to-end polished user interface and clear consumer utility with a working live recommendation flow that will impress a panel of academic and industry experts."
+    },
+    {
+      "build_hours": 34,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "An AI-powered video and lecture intelligence platform that automatically transcribes, indexes, and turns unstructured educational recordings into fully searchable, interactive knowledge repositories.",
+      "problem_statement": "Managing and extracting actionable insights from large stores of unstructured educational multimedia content.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Whisper API",
+        "Vector Embeddings",
+        "Pinecone"
+      ],
+      "title": "DocuSearch Video Intelligence",
+      "track": "",
+      "why_it_could_win": "Solves a persistent productivity problem for students and academic institutions alike, aligning naturally with the ACM student chapter organizing background of the hackathon."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

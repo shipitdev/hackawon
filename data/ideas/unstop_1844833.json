@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-08T13:37:26.045319+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1844833",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An intelligent cluster monitoring and log analysis tool optimized for advanced computing infrastructure under NSM India problem specifications.",
+      "problem_statement": "Expert Track: Solving complex, real-world challenges through innovative and technology-driven solutions in collaboration with industry experts and NSM India.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "LangChain",
+        "React"
+      ],
+      "title": "NSM HPC Resource Allocator and Job Diagnostic Agent",
+      "track": "Expert",
+      "why_it_could_win": "Directly addresses the Expert Track developed in collaboration with NSM India, appealing to technical judges looking for practical infrastructure and HPC solutions rather than generic wrappers."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1195808191",
+        "github:1366845488"
+      ],
+      "pitch": "Edge-computed computer vision pipeline using lightweight object detection to measure grain or crop waste directly from smartphone or camera feeds.",
+      "problem_statement": "Expert Track: Solving complex, real-world challenges through innovative and technology-driven solutions in collaboration with industry experts.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "YOLOv8",
+        "Flask",
+        "TailwindCSS"
+      ],
+      "title": "AgriLoss Vision: Real-Time Crop Harvest Monitor",
+      "track": "Expert",
+      "why_it_could_win": "Leverages a proven computer-vision-plus-edge telemetry winning pattern that provides an engaging, highly visual live demonstration for offline judges."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1087704265",
+        "github:923146379"
+      ],
+      "pitch": "A machine learning regression pipeline predicting short-term solar and wind output fluctuations with calibrated uncertainty intervals.",
+      "problem_statement": "Expert Track: Solving complex, real-world challenges through innovative and technology-driven solutions in collaboration with industry experts.",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "Pandas",
+        "Streamlit",
+        "Plotly"
+      ],
+      "title": "GridPulse: Renewable Energy Generation Forecasting Engine",
+      "track": "Expert",
+      "why_it_could_win": "Implements rigorous statistical forecasting and confidence calibration, matching the winning pattern of data-heavy, mathematically sound prediction models."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "An autonomous multi-agent platform for university resource allocation, waste tracking, and automated carbon footprint reporting.",
+      "problem_statement": "Novice Track: Teams comprising beginner to intermediate students solving campus-level or community sustainability challenges.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "LangGraph"
+      ],
+      "title": "CampusGreen: Multi-Agent Sustainability and Recycling Assistant",
+      "track": "Novice",
+      "why_it_could_win": "Tailored specifically for the Novice Track by tackling a relatable campus sustainability issue with an accessible yet modern multi-agent architecture."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1010199928"
+      ],
+      "pitch": "A low-cost IoT and computer vision garbage classification prototype that sorts recyclable waste streams automatically.",
+      "problem_statement": "Novice Track: Teams comprising beginner to intermediate students solving campus-level or community sustainability challenges.",
+      "stack": [
+        "Python",
+        "TensorFlow Lite",
+        "Arduino",
+        "C++",
+        "Flask"
+      ],
+      "title": "SmartBin Vision: Edge-Powered Campus Waste Segregator",
+      "track": "Novice",
+      "why_it_could_win": "Combines hardware simulation and computer vision to deliver a standout physical prototype that immediately captures attention in an offline exhibition setting."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

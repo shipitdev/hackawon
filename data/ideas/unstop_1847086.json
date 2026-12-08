@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-08T13:37:36.048330+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1847086",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An intelligent log and metric correlation engine designed specifically for rapid live production debugging on restricted online IDE environments.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "title": "LogSleuth: Production Incident Root-Cause Analyzer",
+      "track": "",
+      "why_it_could_win": "Targeting the core mechanic of the Gronex live production-incident contest, this tool helps debuggers parse heavy logs and metrics faster under a tight 60-minute constraint."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1329458499",
+        "github:1296916648"
+      ],
+      "pitch": "A lightweight diagnostic agent that takes broken Java, Python, Node.js, or C++ snippets, scans exception stack traces, and generates verified patches.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Node.js",
+        "AST",
+        "Docker API"
+      ],
+      "title": "StackFixer: Automated Codebase Patching Agent",
+      "track": "",
+      "why_it_could_win": "Aligns directly with the multi-language broken codebase fixing requirement of the contest, focusing on speed and automated test verification."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A minimal, zero-dependency local dashboard for visualizing metrics and execution traces during high-pressure debugging sessions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Express",
+        "D3.js"
+      ],
+      "title": "TraceMatrix: Distributed Metric and Trace Visualizer",
+      "track": "",
+      "why_it_could_win": "Addresses the specific pain point of analyzing raw metrics and logs without bulky external monitoring infrastructure."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [],
+      "pitch": "A command-line tool that injects realistic production faults into standard Java, Python, Node, and C++ apps so developers can practice debugging.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Click",
+        "Subprocess",
+        "Docker"
+      ],
+      "title": "BugHunt CLI: Local Incident Simulation Harness",
+      "track": "",
+      "why_it_could_win": "Provides high utility for participants prepping for Gronex-style live coding and debugging interviews."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An IDE plugin that analyzes legacy or broken functions and automatically generates robust test cases to prevent regression during incident fixes.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Tree-Sitter",
+        "FastAPI"
+      ],
+      "title": "AssertAI: Automated Unit Test Generator for Legacy Code",
+      "track": "",
+      "why_it_could_win": "Focuses on automated testing validation, which matches the auto-graded visible and hidden test cases used in the contest evaluation."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

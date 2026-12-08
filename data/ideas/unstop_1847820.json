@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-08T13:38:11.495665+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1847820",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "Autonomous documentation and onboarding assistant that captures developer context via IDE hooks and resolves pull request queries using internal knowledge graphs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Chroma",
+        "React"
+      ],
+      "title": "AgenticDocHub",
+      "track": "Agentic AI",
+      "why_it_could_win": "Directly targets the Agentic AI track while mirroring the architecture and developer-pain-point focus of devflow which won Northeastern's AI Hackathon."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An autonomous data pipeline incident responder that detects schema breaks in data warehouses, generates verified repair migrations, and opens pull requests automatically.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Claude API",
+        "SQLAlchemy",
+        "Docker",
+        "Next.js"
+      ],
+      "title": "DataFixer Agent",
+      "track": "Agentic AI",
+      "why_it_could_win": "Leverages advanced autonomous agent workflows with a verifiable evidence gate, adopting the winning pattern of blackbox-datahub from the DataHub Agent Hackathon."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A multilingual voice-enabled AI medical assistant designed for semi-urban health workers to deliver instant triage, symptom analysis, and local vaccination schedules.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Whisper API",
+        "React Native",
+        "PostgreSQL"
+      ],
+      "title": "RuralMed Assist",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Focuses on high-impact social utility with clear measurable benefit, following the proven blueprint of SAGACITY which won first prize at First Prize Hackathon."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:950564513"
+      ],
+      "pitch": "A full-stack, AI-powered digital branch platform that automates document verification, facial liveness checks, and risk underwriting for retail loan applicants.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Next.js 15",
+        "Node.js",
+        "OpenCV",
+        "TailwindCSS",
+        "Prisma"
+      ],
+      "title": "LoanFlow AI",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Tackles a concrete fintech workflow familiar to enterprise judges, leveraging the successful pattern established by ai-manager at the Standard Chartered Hackathon."
+    },
+    {
+      "build_hours": 34,
+      "inspired_by": [
+        "github:933310408"
+      ],
+      "pitch": "An agentic multi-agency disaster response coordination platform that ingests unstructured distress feeds, prioritizes needs, and autonomously assigns emergency resources.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "OpenAI API",
+        "Leaflet.js",
+        "Express"
+      ],
+      "title": "CrisisDispatch Agent",
+      "track": "Agentic AI",
+      "why_it_could_win": "Combines robust system architecture with immediate humanitarian impact, repeating the grand-prize-winning strategy of CrisisSync from the AI Agents Hackathon."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

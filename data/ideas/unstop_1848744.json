@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-08T13:39:32.342787+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1848744",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "Real-time collaborative code editor designed specifically for ICPC-style 3-member teams to share thoughts, pointers, and test cases instantly.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "WebSockets",
+        "Monaco Editor"
+      ],
+      "title": "KombatSync",
+      "track": "",
+      "why_it_could_win": "Addresses the specific teamwork constraints of the ICPC format where 3 members must share a single logical workspace or coordinate effectively."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "Lightning-fast local test runner and stress tester that automatically generates edge-case inputs to break competitive programming solutions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Rust",
+        "Docker",
+        "FastAPI"
+      ],
+      "title": "Algorunner Local Judge",
+      "track": "",
+      "why_it_could_win": "Directly appeals to competitive programmers and judges at IIIT Bhubaneswar who value rigorous correctness testing under tight time limits."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1388327521"
+      ],
+      "pitch": "Visual debugger for complex graph and dynamic programming algorithms that renders state transitions live from source code execution traces.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Canvas API",
+        "WebAssembly"
+      ],
+      "title": "CP-Visualizer",
+      "track": "",
+      "why_it_could_win": "Solves a major pain point in algorithmic debugging, showcasing difficult engineering that impresses technical judges."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "Static analysis tool that estimates the time and space complexity of custom C++ snippets by parsing ASTs and running micro-benchmarks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Clang AST",
+        "Streamlit"
+      ],
+      "title": "ComplexityPeek",
+      "track": "",
+      "why_it_could_win": "Genuinely hard technical execution that aligns with algorithmic thinking and optimization skills tested in Code Kombat."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "Team performance analytics dashboard tracking submission penalties, solve-time distributions, and role efficiency for ICPC-style mock contests.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "TailwindCSS",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "title": "KombatMetrics",
+      "track": "",
+      "why_it_could_win": "Delivers a fully working, demonstrable product tailored for competitive programming enthusiasts and contest organizers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

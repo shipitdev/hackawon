@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-08T13:36:59.075422+00:00",
+  "grounding": {
+    "domains": [
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "impact",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1842626",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1283554494"
+      ],
+      "pitch": "An end-to-end data pipeline built using SAS integration and Python to simultaneously minimize logistics carbon emissions and operational costs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "SAS Viya API",
+        "Streamlit",
+        "XGBoost",
+        "Pandas"
+      ],
+      "title": "SAS-Powered Supply Chain Carbon & Cost Optimizer",
+      "track": "",
+      "why_it_could_win": "Targeting the association with SAS directly aligns with the judging panel's background, and it incorporates clear measurable economic and environmental impact like past winning enterprise dashboards."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An intelligent data governance agent that automatically detects breaking schema changes in data pipelines and issues verified fixes with DataHub write-backs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "DataHub SDK",
+        "LangGraph",
+        "Claude API"
+      ],
+      "title": "Autonomous Data Lineage and Incident Remediation Agent",
+      "track": "",
+      "why_it_could_win": "Solves genuinely hard engineering problems in data architecture and operations, mirroring the grand prize winner of the DataHub Agent Hackathon."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "A high-performance predictive analytics tool using XGBoost and SHAP values to forecast patient hospital readmissions with transparent clinical justifications.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Streamlit",
+        "Scikit-Learn"
+      ],
+      "title": "Clinical Readmission Risk Engine with SHAP Explainability",
+      "track": "",
+      "why_it_could_win": "Leverages proven predictive modeling combined with strict interpretability requirements demanded by health and data analytics judges."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "A spatial data analytics platform that ingests satellite imagery to monitor and flag unauthorized industrial land encroachment and environmental violations.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "PostGIS",
+        "Leaflet.js",
+        "FastAPI"
+      ],
+      "title": "AI-Powered Satellite Monitoring for Industrial Compliance",
+      "track": "",
+      "why_it_could_win": "Combines heavy data mining with computer vision and geo-spatial analytics, matching the runner-up profile of complex industrial monitoring solutions."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "A closed-loop diagnostic platform for industrial IoT telemetry that runs anomaly detection on time-series databases using multi-agent workflows.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "TimescaleDB",
+        "Qdrant",
+        "Gemini API",
+        "LangGraph"
+      ],
+      "title": "Autonomous Multi-Agent IoT Diagnostic & Timeseries Ops",
+      "track": "",
+      "why_it_could_win": "Demonstrates advanced data crunching and anomaly mining capabilities under tight time constraints, directly addressing the core data-mining focus of Bitathon."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

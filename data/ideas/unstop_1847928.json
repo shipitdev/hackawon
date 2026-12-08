@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-08T13:38:41.153681+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1847928",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An ad-hoc LoRa and ESP-NOW mesh network for tactical defense units operating under heavy RF jamming conditions.",
+      "problem_statement": "Defense Domain - Constelli Signals",
+      "stack": [
+        "ESP32",
+        "LoRa (SX1262)",
+        "C++",
+        "PlatformIO"
+      ],
+      "title": "Constelli-Link: Jam-Resilient Tactical RF Mesh",
+      "track": "Defence",
+      "why_it_could_win": "Directly targets the Constelli Signals defense problem statement by solving RF jamming vulnerabilities using proven multi-hop mesh techniques demonstrated in winning disaster response hardware."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "An FPGA-accelerated edge telemetry monitoring unit that flags critical satellite subsystem anomalies before ground-station handshakes.",
+      "problem_statement": "Space Tech - VyomIC",
+      "stack": [
+        "Verilog",
+        "ESP32",
+        "Python",
+        "MQTT"
+      ],
+      "title": "Vyom-Guard: Edge Telemetry Anomaly Detector",
+      "track": "Space Technology",
+      "why_it_could_win": "Addresses the VyomIC space tech track by demonstrating low-latency, deterministic edge computation that appeals directly to aerospace judges valuing reliability."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1106438693"
+      ],
+      "pitch": "A multi-node edge sensor network that uses Time Difference of Arrival (TDOA) to pinpoint unauthorized RF transmitters in real time.",
+      "problem_statement": "Defense Domain - Constelli Signals",
+      "stack": [
+        "Go",
+        "Raspberry Pi",
+        "SDR RTL-SDR",
+        "TypeScript"
+      ],
+      "title": "Aegis-RF: Distributed Signal Triangulation Hub",
+      "track": "Defence",
+      "why_it_could_win": "Leverages the winning architecture of distributed RF triangulation systems to solve high-priority defense challenges posed by Constelli Signals."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1141364034"
+      ],
+      "pitch": "An anti-counterfeiting hardware token using conductive ink signatures and cryptographic microcontrollers for critical aerospace components.",
+      "problem_statement": "Space Tech - VyomIC",
+      "stack": [
+        "ESP32",
+        "Analog Sensors",
+        "Python",
+        "Google Cloud IoT"
+      ],
+      "title": "Aero-Log: Hardware-Secured Avionics Supply Chain Tag",
+      "track": "Space Technology",
+      "why_it_could_win": "Applies a proven hackathon-winning hardware security design pattern to space-grade component verification, ensuring supply chain integrity for VyomIC."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1340275018"
+      ],
+      "pitch": "An edge-computed computer vision safety system with deterministic hardware shutdown triggers for high-risk industrial automation floors.",
+      "problem_statement": "Industrial Automation",
+      "stack": [
+        "Jetson Nano",
+        "OpenCV",
+        "Python",
+        "Arduino"
+      ],
+      "title": "Auto-Sentinel: Industrial Edge Safety Gate",
+      "track": "Industrial Automation",
+      "why_it_could_win": "Fills the Industrial Automation domain requirement with an infallible hardware-gated emergency stop mechanism rather than relying purely on cloud software."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
