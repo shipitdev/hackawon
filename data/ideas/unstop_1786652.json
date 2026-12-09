@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-09T15:18:55.521443+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "impact",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1786652",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A CI/CD security pipeline extension that combines static code analysis with automated dynamic payload verification for cloud-native apps.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Docker",
+        "AST Parser",
+        "Node.js"
+      ],
+      "title": "SecurCode-VAPT: Automated Code Vulnerability and Secret Leak Detector",
+      "track": "",
+      "why_it_could_win": "Aligns with the organizer Droidecks' core business focus on VAPT, cloud audits, and security testing, immediately catching the eye of security-conscious judges."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An edge-computed IoT sensor node for agricultural microclimates that monitors soil emissions and logs immutable audit trails.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Solidity",
+        "MQTT",
+        "Node.js"
+      ],
+      "title": "AgriSentry-IoT: ESP32 Carbon and Soil Health Tracker with Blockchain Log",
+      "track": "",
+      "why_it_could_win": "Mirrors the hard-engineering approach of previous IoT and blockchain winners, demonstrating a complete physical-to-digital data loop."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1170846981",
+        "github:1185527998"
+      ],
+      "pitch": "An offline-first speech-to-text medical triage web app that translates and categorizes patient symptoms in regional Indian languages.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "Whisper API",
+        "React",
+        "Python",
+        "SQLite"
+      ],
+      "title": "MedTriage-Voice: Multilingual Regional Health Triage Assistant",
+      "track": "",
+      "why_it_could_win": "Focuses on measurable social impact and accessibility across diverse Indian demographics, a proven winning formula for hackathons."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated anomaly detection system that parses transaction flows and surfaces illicit financial pathways using graph intelligence.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "NetworkX",
+        "LightGBM",
+        "TailwindCSS"
+      ],
+      "title": "GraphAML-Flow: Graph-Based Transaction Risk Visualizer",
+      "track": "",
+      "why_it_could_win": "Leverages advanced data structures and graph analytics to solve a high-value fintech problem, reflecting elite hackathon winning architectures."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A real-time browser-based computer vision tool using MediaPipe to monitor exercise form correction and joint angles.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "TypeScript",
+        "React",
+        "OpenCV"
+      ],
+      "title": "PoseFit-AI: Computer Vision Biomechanical Rep Counter",
+      "track": "",
+      "why_it_could_win": "Delivers a fully functional, highly visual live demo that judges can immediately interact with using their laptop webcams."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

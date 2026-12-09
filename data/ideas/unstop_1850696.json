@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-09T15:23:56.756142+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1850696",
+  "ideas": [
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An offline-first emergency mesh network using ESP32 and LoRa to stream water sensor data during severe urban flooding when cellular towers fail.",
+      "problem_statement": "Hyperlocal Flood Prediction & Disaster Response",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "ESP32",
+        "LoRa",
+        "Mesh Network"
+      ],
+      "title": "FloodGuard Hyperlocal Mesh",
+      "track": "Hyperlocal Flood Prediction & Disaster Response",
+      "why_it_could_win": "Combines physical sensor hardware with resilient mesh communication, closely mirroring the architecture of successful disaster-response systems that stand out against generic software web apps."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated threat correlation engine that detects financial laundering and lateral movement through network traffic using graph intelligence and localized machine learning models.",
+      "problem_statement": "Cybersecurity & Automated Threat Correlation",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LightGBM",
+        "NetworkX"
+      ],
+      "title": "GraphAML Threat Matrix",
+      "track": "Cybersecurity & Automated Threat Correlation",
+      "why_it_could_win": "Demonstrates complex graph analytics and structured anomaly detection that appeals directly to cybersecurity judges looking for deep engineering rather than basic wrapper scripts."
+    },
+    {
+      "build_hours": 25,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A predictive healthcare intelligence dashboard that links patient vital anomalies with electronic health records using transparent and explainable diagnostic markers.",
+      "problem_statement": "Predictive Healthcare Intelligence",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Scikit-Learn"
+      ],
+      "title": "MedGraph AI",
+      "track": "Predictive Healthcare Intelligence",
+      "why_it_could_win": "Focuses on clinician-facing explainability and high-impact predictive accuracy, addressing critical reliability requirements in healthcare domains."
+    },
+    {
+      "build_hours": 27,
+      "inspired_by": [
+        "github:1161237076"
+      ],
+      "pitch": "An autonomous urban traffic optimization system that dynamically overrides city signals using computer vision and priority vehicle detection to clear emergency corridors.",
+      "problem_statement": "Autonomous Urban Traffic & Emergency Mobility",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Node.js",
+        "Leaflet.js"
+      ],
+      "title": "EmergencyCorridor Sync",
+      "track": "Autonomous Urban Traffic & Emergency Mobility",
+      "why_it_could_win": "Presents a live simulation of real-time computer vision processing that can be demonstrated dynamically on a local display during the offline finale."
+    },
+    {
+      "build_hours": 29,
+      "inspired_by": [
+        "github:1188682384"
+      ],
+      "pitch": "An AI-driven smart energy grid load forecasting tool that secures distributed node telemetry exchanges using cryptographic privacy-preserving proofs.",
+      "problem_statement": "AI-Driven Smart Energy Grids",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Noir-lang",
+        "TailwindCSS"
+      ],
+      "title": "GridLoad ZK Predictor",
+      "track": "AI-Driven Smart Energy Grids",
+      "why_it_could_win": "Merges energy optimization algorithms with advanced verification techniques, delivering the level of hard technical execution that catches the eye of judging panels."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

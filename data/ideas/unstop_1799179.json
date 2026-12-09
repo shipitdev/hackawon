@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-09T15:19:21.197878+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1799179",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An AWS-powered AML risk detection platform combining graph intelligence and LightGBM for real-time financial transaction monitoring.",
+      "problem_statement": "FinTech & Blockchain track challenge on transaction safety and compliance",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Neo4j",
+        "LightGBM",
+        "AWS"
+      ],
+      "title": "AML-Graph Intelligence Risk Shield",
+      "track": "FinTech & Blockchain",
+      "why_it_could_win": "Leverages proven architectural patterns from high-performing financial crime detection systems, appealing directly to FinTech judges looking for robust compliance frameworks."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer vision platform utilizing MediaPipe Pose and XGBoost with confidence gating to analyze athletic biomechanics in real-time.",
+      "problem_statement": "HealthTech & BioTech track challenge on performance monitoring and injury prevention",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "XGBoost",
+        "OpenCV",
+        "FastAPI"
+      ],
+      "title": "BioKinematic Biomech Analyzer",
+      "track": "HealthTech & BioTech",
+      "why_it_could_win": "Features an immediately demonstrable live video analysis pipeline that catches the eye of judges through instant visual feedback."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based carbon emission monitoring and mitigation system featuring real-time CO2 detection, automated airflow control, and ledger-based data logging.",
+      "problem_statement": "Smart Cities & Sustainability track challenge on urban emissions and environmental tracking",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MQTT",
+        "Node.js",
+        "Solidity"
+      ],
+      "title": "EcoTrace IoT Carbon Ledger",
+      "track": "Smart Cities & Sustainability",
+      "why_it_could_win": "Stands out in a room full of standard web apps by incorporating real hardware telemetry and verifiable logging."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "A Poisson GAM and multinomial share model platform forecasting emerging AI security and deployment incidents with calibrated 90 percent prediction intervals.",
+      "problem_statement": "Cyber Security & Digital Safety track challenge on predicting and mitigating systemic tech risks",
+      "stack": [
+        "Python",
+        "Jupyter Notebook",
+        "Scikit-Learn",
+        "Statsmodels",
+        "Streamlit"
+      ],
+      "title": "AI Incident & Safety Forecaster",
+      "track": "Cyber Security & Digital Safety",
+      "why_it_could_win": "Applies rigorous statistical modeling and backtesting rather than a generic dashboard, fulfilling deep technical criteria for security and safety tracks."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "An AI-powered multi-agent student support and resource-allocation platform combining LangGraph, RAG, and specialized domain agents.",
+      "problem_statement": "Artificial Intelligence (AI) , Machine Learning (ML) & Generative AI (Gen- AI) track challenge on intelligent automation and personalized assistance",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "LangGraph",
+        "Python",
+        "VectorDB"
+      ],
+      "title": "GreenAgent Multi-Agent Campus Support",
+      "track": "Artificial Intelligence (AI) , Machine Learning (ML) & Generative AI (Gen- AI)",
+      "why_it_could_win": "Demonstrates advanced multi-agent orchestration using current enterprise-grade patterns, satisfying judges looking for sophisticated GenAI architectures."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

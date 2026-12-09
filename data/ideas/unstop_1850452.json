@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-09T15:22:54.823539+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1850452",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1282252864"
+      ],
+      "pitch": "A no-code agent built in n8n that crawls internal business automation workflows, diagnoses failure risks, and suggests human-in-the-loop validation checkpoints.",
+      "problem_statement": "Build a working AI agent that solves a real problem, specifically targeting business process automation risk.",
+      "stack": [
+        "n8n",
+        "OpenAI API",
+        "Webhook triggers",
+        "JavaScript"
+      ],
+      "title": "n8n Workflow Risk Auditor",
+      "track": "No-code track (n8n)",
+      "why_it_could_win": "Directly targets the No-code track (n8n) with a concrete, enterprise-ready governance tool that scores well against automated evaluation rubrics."
+    },
+    {
+      "build_hours": 25,
+      "inspired_by": [
+        "github:1192028384"
+      ],
+      "pitch": "A Python-based agent for job seekers that analyzes a resume against a target job description, flags skill mismatches, and generates a personalized 30-day learning roadmap.",
+      "problem_statement": "Build a working AI agent solving a real problem for job seekers, freshers, or professionals with 0-5 years of experience.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Streamlit",
+        "Groq API"
+      ],
+      "title": "Resume-to-Job Match and Gap Agent",
+      "track": "Python track",
+      "why_it_could_win": "Speaks directly to the core demographic of the challenge (job seekers and freshers) with an agent that provides immediately useful, verifiable output for the OfEd review system."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A Python agent that ingests company HR policy documents and automatically audits incoming employee queries or documents for policy violations.",
+      "problem_statement": "Build a working AI agent that solves a real problem from your own work or field.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ChromaDB",
+        "HuggingFace Embeddings"
+      ],
+      "title": "Automated Policy Compliance Checker",
+      "track": "Python track",
+      "why_it_could_win": "Features defensive prompt handling and strict deterministic output checking, ensuring high performance on automated test case runs by the OfEd Review Agent."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [],
+      "pitch": "An n8n workflow agent that classifies incoming support tickets by sentiment and complexity, drafting automated resolutions for simple queries and routing complex ones with a full context summary.",
+      "problem_statement": "Build a working AI agent that solves a real problem on an OfEd starter brief or a problem from your own work.",
+      "stack": [
+        "n8n",
+        "Slack API",
+        "Google Sheets",
+        "Anthropic Claude API"
+      ],
+      "title": "No-Code Customer Support Escalation Triage",
+      "track": "No-code track (n8n)",
+      "why_it_could_win": "Leverages the no-code n8n track to build a fully demonstrable, end-to-end workflow within tight time constraints that is easy for human and automated judges to verify."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1353074073"
+      ],
+      "pitch": "A multi-agent Python system that reviews student assignment submissions or project README files against grading rubrics and explicitly checks for evaluation bias or omissions.",
+      "problem_statement": "Build a working AI agent that solves a real problem, verified through test cases and detailed scoring reports.",
+      "stack": [
+        "Python",
+        "CrewAI",
+        "Pydantic",
+        "OpenAI API"
+      ],
+      "title": "AI Peer Review and Bias Auditor Agent",
+      "track": "Python track",
+      "why_it_could_win": "Mirrors the exact evaluation mechanism of the hackathon's own OfEd Review Agent, making its utility immediately obvious to the judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

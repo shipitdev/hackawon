@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-09T15:22:49.764662+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "sponsor-tech",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1850229",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated bug-hunting assistant specifically tuned for identifying subtle logical flaws and memory leaks in competitive programming snippets.",
+      "problem_statement": "Bug Hunt: Identify and fix errors in given code snippets.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Chroma",
+        "React"
+      ],
+      "title": "BugLens AI",
+      "track": "",
+      "why_it_could_win": "Directly targets the debugging and code-fixing rounds of the competition by providing competitors or evaluators an instant diagnostic tool, aligning with the event's core theme."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1132337467"
+      ],
+      "pitch": "A collaborative logical reasoning and analytical puzzle arena designed to train teams for fast-paced brain teaser rounds.",
+      "problem_statement": "Brain Teaser: Test your logical and analytical thinking.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Firebase"
+      ],
+      "title": "LogicSprint",
+      "track": "",
+      "why_it_could_win": "Addresses the preliminary brain teaser round by offering interactive, timed algorithmic and logic challenges that judges and participants can immediately test."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:945008026"
+      ],
+      "pitch": "A real-time multi-language sandbox environment that evaluates code fixes under strict time and memory constraints for final debugging rounds.",
+      "problem_statement": "Code to Gold: Take on the final coding and debugging challenge.",
+      "stack": [
+        "Python",
+        "Flask",
+        "Docker",
+        "JavaScript"
+      ],
+      "title": "CodeGold Engine",
+      "track": "",
+      "why_it_could_win": "Solves the scaling and evaluation bottlenecks of live coding competitions, making it a utility that event organizers and judges instantly appreciate."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1132337467",
+        "github:1181028879"
+      ],
+      "pitch": "An AI-powered root-cause analysis tool that converts complex stack traces into plain-language fix instructions for novice programmers.",
+      "problem_statement": "Bug Hunt: Identify and fix errors in given code snippets.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Gemini AI",
+        "TailwindCSS"
+      ],
+      "title": "TraceFix",
+      "track": "",
+      "why_it_could_win": "Leverages developer tool intelligence patterns that successfully won prior AI hackathons by solving a universally frustrating engineering bottleneck."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [],
+      "pitch": "A 2-player synchronized debugging duel platform built specifically for paired teams to race against the clock in fixing broken repositories.",
+      "problem_statement": "Code to Gold: Take on the final coding and debugging challenge.",
+      "stack": [
+        "TypeScript",
+        "WebSockets",
+        "React",
+        "Express"
+      ],
+      "title": "SynapseDuel",
+      "track": "",
+      "why_it_could_win": "Matches the exact team-size constraint of the event (strictly 2 members) and gamifies the final debugging challenge into a spectator-friendly duel."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
