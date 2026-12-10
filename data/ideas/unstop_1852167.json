@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-10T17:11:40.235288+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1852167",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "An offline-first practice and simulation environment replicating the exact dynamic scoring and strict time-pressure conditions of the IIT Jodhpur Code Wars offline round.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Redis"
+      ],
+      "title": "CodeForces Virtual Dojo",
+      "track": "",
+      "why_it_could_win": "Targets the exact pain felt by competitive programmers and event organizers preparing for high-intensity Codeforces-style showdowns under strict supervision."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "A real-time execution step debugger tailored for competitive programming solutions to diagnose why a C++ or Python submission fails hidden test cases during contests.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "AST",
+        "WebSockets"
+      ],
+      "title": "AlgoTrace Visualizer",
+      "track": "",
+      "why_it_could_win": "Solves a problem the judges and competitors themselves feel daily: debugging algorithmic logic errors under tight contest time limits."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A live leaderboard analytics extension that tracks strategic time management, penalty trends, and dynamic score shifts across teams during multi-stage programming contests.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "TailwindCSS",
+        "PostgreSQL"
+      ],
+      "title": "SpeedCode Metrics",
+      "track": "",
+      "why_it_could_win": "Directly enhances the event's infrastructure needs for transparent scoring and real-time performance tracking during the flagship IIT Jodhpur festival."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [],
+      "pitch": "An automated pairing and real-time match progression dashboard specifically designed for managing knockout stages among top-performing programming teams.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Socket.io"
+      ],
+      "title": "Knockout Bracket Automator",
+      "track": "",
+      "why_it_could_win": "Addresses the operational overhead of running complex tournament formats like the Code Wars Knockout Stage for top 4 teams."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "An offline AI code quality assistant optimized for identifying time-limit-exceeding (TLE) bottlenecks and memory pitfalls in competitive programming submissions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LLM",
+        "FastAPI"
+      ],
+      "title": "CP Code Reviewer",
+      "track": "",
+      "why_it_could_win": "Leverages technical difficulty in static code analysis to help coders write optimal algorithms and precise execution structures."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

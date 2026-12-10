@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-10T17:10:58.283080+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1851398",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1351321536",
+        "github:855084718"
+      ],
+      "pitch": "An AI-powered documentation maintainer that hooks into GitHub PRs, automatically detecting breaking API changes and rewriting OpenAPI specs and user guides instantly.",
+      "problem_statement": "Way 1: Vibe Coding, Ship a Live Product",
+      "stack": [
+        "TypeScript",
+        "Cursor",
+        "Claude 3.5 Sonnet",
+        "Next.js",
+        "GitHub Webhooks"
+      ],
+      "title": "VibeDoc: Autonomous API Docs Generator via Cursor",
+      "track": "Way 1: Vibe Coding, Ship a Live Product",
+      "why_it_could_win": "Leverages the Vibe Coding track focus on product judgment, prompting skill, and polish/deploy by solving an acute pain point for developers using tools like Cursor and Claude."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1255987686",
+        "github:1282252864"
+      ],
+      "pitch": "A visual business process automation workflow built on Xpectrum AI that ingests messy PDF invoices, matches them against purchase orders, and handles exception approvals automatically.",
+      "problem_statement": "Way 2: AI Workflows with Xpectrum AI, Automate Real Work",
+      "stack": [
+        "Xpectrum AI",
+        "Python",
+        "OpenAI API",
+        "PostgreSQL"
+      ],
+      "title": "Xpectrum Invoice & ERP Reconciliation Workflow",
+      "track": "Way 2: AI Workflows with Xpectrum AI, Automate Real Work",
+      "why_it_could_win": "Directly targets the Xpectrum AI track's criteria for orchestration quality and reliability by automating a universally tedious enterprise finance workflow."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A lightweight web app that analyzes local git commits and pull requests to automatically capture undocumented tribal knowledge and surface it when new contributors onboard.",
+      "problem_statement": "Way 1: Vibe Coding, Ship a Live Product",
+      "stack": [
+        "FastAPI",
+        "React",
+        "LangGraph",
+        "ChromaDB",
+        "Replit"
+      ],
+      "title": "CommitCoach: AI Engineering Lifecycle Intelligence",
+      "track": "Way 1: Vibe Coding, Ship a Live Product",
+      "why_it_could_win": "Mirrors the exact architecture and winning mechanics of developer-focused intelligence platforms by addressing developer team lifecycle pain points directly."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "A multi-step customer support workflow on Xpectrum AI that categorizes incoming tickets, drafts context-aware replies using company knowledge bases, and auto-resolves low-risk queries.",
+      "problem_statement": "Way 2: AI Workflows with Xpectrum AI, Automate Real Work",
+      "stack": [
+        "Xpectrum AI",
+        "Vector DB",
+        "SendGrid API"
+      ],
+      "title": "Xpectrum Customer Support Triage & Auto-Resolution Canvas",
+      "track": "Way 2: AI Workflows with Xpectrum AI, Automate Real Work",
+      "why_it_could_win": "Excels in workflow judgment and reliability scoring by providing a clear, demonstrable business ROI using Xpectrum's visual canvas."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A high-performance semantic router built using Vibe Coding principles that intelligently routes incoming prompts to cheaper models or specialized local models based on query intent.",
+      "problem_statement": "Way 1: Vibe Coding, Ship a Live Product",
+      "stack": [
+        "TypeScript",
+        "Lovable",
+        "Qwen",
+        "Superlinked",
+        "FastAPI"
+      ],
+      "title": "SemanticRoute: Self-Improving LLM Gateway",
+      "track": "Way 1: Vibe Coding, Ship a Live Product",
+      "why_it_could_win": "Combines high engineering difficulty with extreme practical utility, scoring high on prompting skill and product polish for the Vibe Coding track."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

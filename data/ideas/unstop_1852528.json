@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-10T17:12:25.247555+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "civic"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unique-data",
+      "technical-depth"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1852528",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A real-time browser extension that uses client-side OCR and lightweight regex to detect and blur cyberbullying and grooming text patterns before they render on children's screens.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Tesseract.js"
+      ],
+      "title": "ShieldStream",
+      "track": "",
+      "why_it_could_win": "Aligns with child digital safety themes and provides a live, tangible working prototype extension that judges can interact with instantly in the final round."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1326164711"
+      ],
+      "pitch": "An anonymous, friction-free reporting web app for minors that packages screenshots, device metadata, and cryptographic hashes into an abuse report instantly routable to trusted authorities.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "React",
+        "Node.js",
+        "Express",
+        "TailwindCSS"
+      ],
+      "title": "SafeReport Lite",
+      "track": "",
+      "why_it_could_win": "Directly tackles online abuse reporting with a complete end-to-end workflow, appealing to judges looking for high social impact and robust public accountability design."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An interactive micro-learning platform for parents and caregivers that translates complex online threat landscapes into bite-sized scenario decks and quizzes.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "title": "Caregiver CyberGuard",
+      "track": "",
+      "why_it_could_win": "Targets cyber awareness for caregivers, filling a major educational gap with an engaging UI that scores high on clarity and case deck presentation quality."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An offline-first peer-to-peer safety beacon app allowing children in low-connectivity zones or camp environments to broadcast distress alerts locally via BLE mesh.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "React Native",
+        "Bluetooth Low Energy",
+        "TypeScript"
+      ],
+      "title": "BeaconMesh Guard",
+      "track": "",
+      "why_it_could_win": "Showcases genuinely hard engineering by implementing local networking protocols, standing out among standard wrapper applications."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1196410850"
+      ],
+      "pitch": "A developer-facing static analysis tool that scans frontend codebases for dark patterns, forced continuity traps, and manipulative child-directed UI design elements.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "AST",
+        "FastAPI",
+        "React"
+      ],
+      "title": "ConsentByDesign Audit",
+      "track": "",
+      "why_it_could_win": "Focuses on safer platform design from a developer infrastructure angle, providing a novel utility that judges evaluating technical depth will appreciate."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

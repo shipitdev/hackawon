@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-10T17:09:57.672004+00:00",
+  "grounding": {
+    "domains": [
+      "civic",
+      "sustainability"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "impact",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1849206",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:927292639",
+        "github:1179029975"
+      ],
+      "pitch": "A low-cost computer vision pipeline using edge devices to detect and log over-speeding vehicles on rural national highways at night.",
+      "problem_statement": "Safer Speeds on Rural Roads and Highways: over-speeding linked to about 70% of crashes and night visibility challenges.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "YOLOv11",
+        "Flask"
+      ],
+      "title": "HighwaySpeedAudit",
+      "track": "Safer Speeds on Rural Roads and Highways",
+      "why_it_could_win": "Targets the exact rural highway speeding statistic emphasized in the prompt and provides a practical low-cost enforcement alternative."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:927292639"
+      ],
+      "pitch": "An AI-powered smart pedestrian crossing alert system that uses local camera feeds to detect jaywalking or crossing pedestrians and flashes warning LED strips for oncoming two-wheelers.",
+      "problem_statement": "Protecting Two-Wheeler Riders and Pedestrians: pedestrians and two-wheelers make up over two-thirds of road deaths.",
+      "stack": [
+        "Python",
+        "TensorFlow Lite",
+        "Node.js",
+        "React"
+      ],
+      "title": "PedestrianSafePulse",
+      "track": "Protecting Two-Wheeler Riders and Pedestrians",
+      "why_it_could_win": "Directly addresses the high-risk pedestrian and two-wheeler demographic with a demonstrable hardware-software integration demo."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1143576965",
+        "github:901472660"
+      ],
+      "pitch": "An accelerated smartphone telemetry app that detects crash impacts via accelerometer spikes and automatically dispatches local emergency services with precise GPS coordinates.",
+      "problem_statement": "Emergency Care That Survives Crashes: addressing high crash severity and delayed emergency response times.",
+      "stack": [
+        "React Native",
+        "Node.js",
+        "Express",
+        "Twilio API"
+      ],
+      "title": "CrashDispatchAI",
+      "track": "Emergency Care That Survives Crashes",
+      "why_it_could_win": "Focuses on the skyrocketing crash severity rate by optimizing the golden hour of post-crash medical care."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "A crowdsourced mobile dashboard that uses smartphone cameras mounted on delivery bikes to automatically detect missing, faded, or damaged road signs on rural stretches.",
+      "problem_statement": "Safer Speeds on Rural Roads and Highways: road design, low-cost enforcement, signage and night visibility.",
+      "stack": [
+        "React",
+        "Python",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "title": "RuralSignageInspector",
+      "track": "Safer Speeds on Rural Roads and Highways",
+      "why_it_could_win": "Provides municipal authorities with a functioning, low-cost maintenance dashboard that solves a pervasive rural road infrastructure issue."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:927292639",
+        "github:1179029975"
+      ],
+      "pitch": "An automated edge-AI monitoring tool that identifies unhelmeted two-wheeler riders at intersections and generates compliance analytics for local traffic safety boards.",
+      "problem_statement": "Protecting Two-Wheeler Riders and Pedestrians: behavior change and protection for two-wheeler occupants aged 18-45.",
+      "stack": [
+        "Python",
+        "YOLOv8",
+        "Streamlit"
+      ],
+      "title": "HelmetComplianceVision",
+      "track": "Protecting Two-Wheeler Riders and Pedestrians",
+      "why_it_could_win": "Solves enforcement bottlenecks for the demographic representing the vast majority of road fatalities using a working computer vision model."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

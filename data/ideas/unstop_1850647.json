@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-10T17:10:44.637530+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech",
+      "polish"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1850647",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "An automated triage extension and CLI tool for instantly detecting hidden steganographic payloads and EXIF exploits in jeopardy CTF challenges.",
+      "problem_statement": "Steganography",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "OpenCV",
+        "React"
+      ],
+      "title": "StegoGuard Pro",
+      "track": "",
+      "why_it_could_win": "Targets a very specific CTF category domain where rapid automated analysis can save precious minutes during a high-pressure online qualifier or onsite grand finale."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A lightweight Ghidra and IDA Pro plugin that visualizes cryptographic constant references and weak key derivation functions inside proprietary binary dumps.",
+      "problem_statement": "Reverse Engineering",
+      "stack": [
+        "Python",
+        "Java",
+        "Ghidra API"
+      ],
+      "title": "CryptoFlow RE",
+      "track": "",
+      "why_it_could_win": "Leverages deep technical engineering difficulty—a pattern seen in top hackathon winners—by directly attacking complex binary analysis pain points."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A localized graph-intelligence dashboard for cross-referencing exposed metadata, social footprints, and leaked image geolocation data during competitive OSINT drills.",
+      "problem_statement": "OSINT (Open-Source Intelligence)",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Neo4j",
+        "Python"
+      ],
+      "title": "OSINT-Mesh",
+      "track": "",
+      "why_it_could_win": "Mirrors the graph intelligence and structured investigation workflow of winning AML and threat intelligence platforms."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1188643990"
+      ],
+      "pitch": "A client-side zero-knowledge privacy vault designed for CTF competitors to securely store, encrypt, and share sensitive team flags and writeups with zero risk of leakage.",
+      "problem_statement": "Digital Forensics",
+      "stack": [
+        "Dart",
+        "Flutter",
+        "AES-GCM",
+        "WebCrypto"
+      ],
+      "title": "ZeroTrace Vault",
+      "track": "",
+      "why_it_could_win": "Implements rigorous military-grade cryptography and zero-knowledge principles that heavily impress security-focused judges."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:965357458"
+      ],
+      "pitch": "An interactive web exploitation sandbox that automatically injects and tests context-aware SQLi, XSS, and SSRF payloads against intentionally vulnerable lab targets.",
+      "problem_statement": "Web Exploitation",
+      "stack": [
+        "Go",
+        "Docker",
+        "React",
+        "Node.js"
+      ],
+      "title": "PayloadForge Web",
+      "track": "",
+      "why_it_could_win": "Provides a polished, fully functioning live demo that addresses the most common web challenge vectors found in national-level CTF competitions."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
