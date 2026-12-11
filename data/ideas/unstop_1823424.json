@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-11T18:32:56.847679+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "web3",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1823424",
+  "ideas": [
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A localized decentralized knowledge-sharing platform for Jadavpur University and visiting student developers to archive and query campus technical projects, tech stacks, and lab documentation.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "FastAPI",
+        "Python",
+        "ChromaDB",
+        "Next.js",
+        "LangGraph"
+      ],
+      "title": "CampusHive: AI-Driven Inter-College Knowledge Mesh",
+      "track": "Artificial Intelligence",
+      "why_it_could_win": "Targets student developers and department organizers directly by solving the exact documentation fragmentation problem faced during inter-college fests."
+    },
+    {
+      "build_hours": 11,
+      "inspired_by": [
+        "github:1055192014"
+      ],
+      "pitch": "A verifiable submission and anti-plagiarism guard using lightweight zero-knowledge cryptographic checks to ensure code is written strictly within the 12-hour window.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Solidity",
+        "Node.js",
+        "TailwindCSS"
+      ],
+      "title": "SangramShield: Real-Time Decentralized Hackathon Submission Validator",
+      "track": "Web3",
+      "why_it_could_win": "Solves an immediate operational pain point for the Department of Information Technology judges and organizers who need to verify rule adherence."
+    },
+    {
+      "build_hours": 9,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "An autonomous AI support agent trained on Jadavpur University lab infrastructure documentation to instantly triage and resolve hardware/software lab tickets.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Power Automate",
+        "OpenAI API",
+        "FastAPI"
+      ],
+      "title": "IT-Assist: Autonomous IT Service Agent for University Labs",
+      "track": "Artificial Intelligence",
+      "why_it_could_win": "Directly appeals to IT department faculty judges by addressing real administrative and technical support overhead in campus computer labs."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "An offline-first AI code reviewer optimized for local execution, providing instant security and syntax feedback without requiring active internet connectivity during campus network bottlenecks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "ONNX Runtime",
+        "Streamlit",
+        "FastAPI"
+      ],
+      "title": "DocuStream: NPU-Accelerated Offline Code Review Assistant",
+      "track": "Software Development",
+      "why_it_could_win": "Demonstrates genuinely hard engineering by focusing on offline-capable execution, addressing the unstable campus Wi-Fi realities during large offline hackathons."
+    },
+    {
+      "build_hours": 11,
+      "inspired_by": [],
+      "pitch": "A hyper-local web application for Kernel 1.0 organizers to track crowd density, manage auditorium seating, and dispatch volunteer alerts across the Salt Lake campus.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Socket.io",
+        "TailwindCSS"
+      ],
+      "title": "FestSync: Real-Time Event Crowd & Resource Orchestration Platform",
+      "track": "Web Technologies",
+      "why_it_could_win": "Built for the exact venue and event organizers hosting the hackathon, guaranteeing high judge empathy and practical utility."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

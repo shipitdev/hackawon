@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-11T18:32:52.502270+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "healthtech",
+      "edtech",
+      "sustainability"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "hack2skill:6b1963abada4ffd04a398402",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A voice-enabled multilingual AI assistant specifically trained on ABES Engineering College administrative circulars, exam schedules, and club bylaws.",
+      "problem_statement": "College FAQ chatbot: answers questions about timings, fee dates, holidays, clubs and events.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "Next.js"
+      ],
+      "title": "ABES Connect AI",
+      "track": "",
+      "why_it_could_win": "Addresses the exact published problem statement directly while incorporating multilingual capabilities inspired by winning projects to appeal directly to campus evaluators."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "An intelligent notification and query resolution engine that parses unstructured PDF circulars from ABES administration into actionable calendar events and payment deadline alerts.",
+      "problem_statement": "College FAQ chatbot: answers questions about timings, fee dates, holidays, clubs and events.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "OpenAI API",
+        "TailwindCSS"
+      ],
+      "title": "CampusPulse Fee & Event Radar",
+      "track": "",
+      "why_it_could_win": "Solves an immediate, highly relatable administrative bottleneck for the host college students and faculty judging the event."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1245565654"
+      ],
+      "pitch": "An AI-powered conversational agent that evaluates student skill profiles and matches them to active college clubs, upcoming hackathons, and campus events based on past participation patterns.",
+      "problem_statement": "College FAQ chatbot: answers questions about timings, fee dates, holidays, clubs and events.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "ChromaDB",
+        "HuggingFace"
+      ],
+      "title": "ABES Clubs & Societies Matchmaker",
+      "track": "",
+      "why_it_could_win": "Combines conversational AI with institutional utility, demonstrating clear measurable impact on student engagement within the campus ecosystem."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [],
+      "pitch": "A localized RAG-powered chatbot for ABES hostel residents to instantly query mess menus, outpass regulations, maintenance complaint tracking, and campus utility timings.",
+      "problem_statement": "College FAQ chatbot: answers questions about timings, fee dates, holidays, clubs and events.",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "React"
+      ],
+      "title": "Hostel & Mess AI Concierge",
+      "track": "",
+      "why_it_could_win": "Hyper-local focus on student pain points guarantees high engagement during live demo judging by campus peers and faculty."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "An intelligent academic assistant that answers university ordinance queries, calculates attendance safety margins, and breaks down syllabus topics into study schedules for ABES students.",
+      "problem_statement": "College FAQ chatbot: answers questions about timings, fee dates, holidays, clubs and events.",
+      "stack": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "React"
+      ],
+      "title": "Exam & Academic Planner AI",
+      "track": "",
+      "why_it_could_win": "Provides high utility for the student demographic, turning a basic FAQ bot into an indispensable academic companion."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

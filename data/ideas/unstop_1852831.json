@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-11T18:33:21.412826+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "judge-pain",
+      "impact"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1852831",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "An autonomous multi-step AI agent that continuously monitors regional open data, soil moisture APIs, and mandi prices to execute localized irrigation and crop-selling advisory workflows for rural farmers via WhatsApp voice notes.",
+      "problem_statement": "Track – Open Innovation: Overlooked real-world problems requiring autonomous multi-step agentic workflows and tool-calling.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "Twilio API",
+        "PostgreSQL"
+      ],
+      "title": "AegisAgri-Agent",
+      "track": "Open Innovation",
+      "why_it_could_win": "Directly targets an overlooked real-world rural problem using autonomous multi-step task execution, echoing the localized health awareness approach of SAGACITY while fully leveraging agentic tool-calling."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "An autonomous document-digesting agent that parses messy municipal procurement PDFs, cross-references them with public expenditure registers, and flags anomalies or potential oversight gaps for civic journalists.",
+      "problem_statement": "Track – Open Innovation: Solving overlooked real-world problems by automating complex tasks and workflows using AI agents.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "LlamaIndex",
+        "OpenAI API",
+        "TailwindCSS"
+      ],
+      "title": "LocalGov-AuditAgent",
+      "track": "Open Innovation",
+      "why_it_could_win": "Focuses on high-impact civic transparency and autonomous document processing, utilizing advanced document intelligence reminiscent of LibrAI's unstructured data parsing."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An autonomous curriculum-adaptation agent that takes standard STEM textbook chapters and dynamically generates localized, culturally relevant practical examples, analogies, and quizzes in regional Indian languages for underprivileged classrooms.",
+      "problem_statement": "Track – Open Innovation: Making intelligent, context-aware decisions to automate complex workflows and solve meaningful real-world problems.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Google Gemini API",
+        "LangGraph"
+      ],
+      "title": "EdAccess-Agent",
+      "track": "Open Innovation",
+      "why_it_could_win": "Aligns with Cosmicraft Labs' core ethos in tech-driven education, solving an overlooked educational equity problem through adaptive context-aware agent decisions."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An autonomous micro-grid maintenance coordinator agent that monitors IoT telemetry streams from solar-powered water pumps in remote areas, predicts mechanical failures, and automatically dispatches optimized repair tickets to local technicians.",
+      "problem_statement": "Track – Open Innovation: Interacting with tools, APIs, and external systems to execute multi-step tasks autonomously.",
+      "stack": [
+        "Python",
+        "MQTT",
+        "CrewAI",
+        "Supabase",
+        "React"
+      ],
+      "title": "GridPulse-Agent",
+      "track": "Open Innovation",
+      "why_it_could_win": "Demonstrates genuine hard engineering and complex telemetry integration, combining IoT automation with multi-step agentic decision-making similar to GeoNex-ATLAS's industrial monitoring."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1132337467"
+      ],
+      "pitch": "An autonomous emergency logistics agent that coordinates between small-town pharmacies, blood banks, and delivery riders during critical shortages, dynamically rerouting inventory via live traffic and weather tool calls.",
+      "problem_statement": "Track – Open Innovation: Building an AI agent that makes intelligent, context-aware decisions and solves meaningful real-world problems.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "OpenAI Functions",
+        "TomTom Maps API",
+        "Prisma"
+      ],
+      "title": "MedRoute-Agent",
+      "track": "Open Innovation",
+      "why_it_could_win": "Combines real-time tool interactions and geolocation logic with high-stakes emergency utility, drawing on the spatial intelligence principles seen in Lumina."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-11T18:35:11.258057+00:00",
+  "grounding": {
+    "domains": [
+      "devtools",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1854919",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1226951926",
+        "github:938030912"
+      ],
+      "pitch": "A developer assistant extension powered by Nova CLI that diagnoses build and runtime errors locally and generates precise repair plans.",
+      "problem_statement": "AI for Developers: improving the way developers build and work using Nova CLI.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Nova CLI",
+        "FastAPI"
+      ],
+      "title": "NovaCLI-Pilot",
+      "track": "AI for Developers",
+      "why_it_could_win": "Directly integrates with the event's required tool, Nova CLI, appealing heavily to the organisers and judges who want to see their ecosystem adopted."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated engineering knowledge retention tool that runs in the background of development workspaces to capture context before developers rotate off teams.",
+      "problem_statement": "AI for Developers: improving the way developers build, document, and work.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Chroma",
+        "LangGraph"
+      ],
+      "title": "NovaSync Knowledge Capture",
+      "track": "AI for Developers",
+      "why_it_could_win": "Mirrors the exact pattern of a proven winner addressing a real engineering management pain felt by technical judges."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A multimodal personal finance agent that ingests raw receipts, invoices, and bank screenshots via quick uploads to automatically categorise and reconcile daily budgets.",
+      "problem_statement": "AI for Everyday Life: productivity, finance, and personal organisation.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "OpenAI API",
+        "Pandas"
+      ],
+      "title": "Everyday Expense Whisperer",
+      "track": "AI for Everyday Life",
+      "why_it_could_win": "Focuses on a universally understood everyday consumer pain point with an immediate, visually impressive live demo."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1169394966"
+      ],
+      "pitch": "An adaptive personal study planner that converts dense syllabus documents and lecture recordings into structured, interactive bite-sized quizzes and schedules.",
+      "problem_statement": "AI for Everyday Life: education, productivity, and personal organisation.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "LangChain"
+      ],
+      "title": "StudyFlow Agent",
+      "track": "AI for Everyday Life",
+      "why_it_could_win": "Targets students and educators who make up the core demographic of the hackathon room."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An autonomous debugging pipeline that intercepts Nova CLI build failures, traces root causes across multiple files, and automatically drafts local test fixes.",
+      "problem_statement": "AI for Developers: tools that help developers build, debug, and ship faster.",
+      "stack": [
+        "Python",
+        "Nova CLI",
+        "FastAPI",
+        "Docker"
+      ],
+      "title": "NovaDebug Agent",
+      "track": "AI for Developers",
+      "why_it_could_win": "Leverages the hackathon's specific tooling requirement while solving the most visceral pain during a 48-hour sprint—broken builds."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

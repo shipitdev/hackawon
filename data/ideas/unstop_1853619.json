@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-11T18:33:57.453351+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "judge-pain",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1853619",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A real-time browser extension that detects zero-day phishing attempts by analyzing both DOM structure and visual rendering anomalies using lightweight local vision-language models.",
+      "problem_statement": "Cybersecurity: Building smarter systems for digital safety, threat detection and data protection.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "ONNX Runtime"
+      ],
+      "title": "AegisPhish: Multimodal Browser Shield",
+      "track": "Cybersecurity",
+      "why_it_could_win": "Addresses cybersecurity, a major pain point, and incorporates a technically demanding browser-extension and ML pipeline combo similar to winning hard engineering projects."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "An offline-first clinical assistant that converts noisy doctor-patient conversation transcripts into structured EHR records and localized care instructions.",
+      "problem_statement": "Healthtech: Leveraging ai/ml to improve healthcare, accessibility and well-being.",
+      "stack": [
+        "Python",
+        "React",
+        "Transformers",
+        "SQLite"
+      ],
+      "title": "BioStitch: Clinical Note Action Extractor",
+      "track": "Healthtech",
+      "why_it_could_win": "Tackles an acute administrative problem in healthtech, offering immediate workflow relief that clinical judges will instantly recognize and appreciate."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "A supply chain intelligence pipeline that automatically parses unstructured vendor invoices and shipping documents to estimate granular carbon emissions without manual data entry.",
+      "problem_statement": "Sustainability: Developing technology-driven solutions for environmental and sustainable development challenges.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Pandas",
+        "Streamlit"
+      ],
+      "title": "VeraTrace: Scope 3 Carbon Ledger",
+      "track": "Sustainability",
+      "why_it_could_win": "Provides concrete, measurable environmental impact calculations which appeal directly to sustainability judges looking for scalable industrial applications."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1245565654"
+      ],
+      "pitch": "An intelligent tutoring system that builds dynamic knowledge graphs from textbook PDFs and adjusts concept sequencing in real-time based on student quiz telemetry.",
+      "problem_statement": "Edtech: Reimagining education through intelligent and personalised learning solutions.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "NetworkX"
+      ],
+      "title": "AdaptiveSyllabus: Real-Time Concept Gating Engine",
+      "track": "Edtech",
+      "why_it_could_win": "Leverages personalized learning frameworks to solve a tangible gap in automated curriculum adaptation, scoring high on practical edtech utility."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "An IoT telemetry analyzer running on edge devices that predicts local microgrid power surges and automates localized demand-response commands.",
+      "problem_statement": "Hardware & iot: Combining intelligent software with connected devices to solve real-world problems.",
+      "stack": [
+        "Python",
+        "C++",
+        "MQTT",
+        "LightGBM"
+      ],
+      "title": "GridPulse: Edge IoT Load Balancer",
+      "track": "Hardware & iot",
+      "why_it_could_win": "Combines physical IoT integration with hard forecasting engineering, standing out in a hardware track where working physical prototypes are rare."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

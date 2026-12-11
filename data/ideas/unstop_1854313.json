@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-11T18:34:58.228043+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "sponsor-tech",
+      "technical-depth",
+      "polish"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1854313",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A high-throughput distributed task scheduler with cycle rejection and critical-path detection designed for backend execution pipelines.",
+      "problem_statement": "System Design and Backend Optimization Problem under Prometeo 2027 focusing on scalable, fault-tolerant, and low-latency architecture.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "Redis",
+        "PostgreSQL"
+      ],
+      "title": "DAG-Flow Engine: Low-Latency Dependency-Aware Pipeline Scheduler",
+      "track": "",
+      "why_it_could_win": "Aligns with the backend optimization focus by demonstrating complex algorithmic graph scheduling and fault-tolerance mechanics rather than frontend superficiality."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:754481130"
+      ],
+      "pitch": "A high-performance log ingestion system with a custom buffering layer and stream parser to detect system degradation in real-time.",
+      "problem_statement": "System Design and Backend Optimization Problem under Prometeo 2027 focusing on scalable, fault-tolerant, and low-latency architecture.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "MongoDB",
+        "Kafka",
+        "WebSockets"
+      ],
+      "title": "LogSentry: Distributed Log Aggregation and Anomaly Detection Gateway",
+      "track": "",
+      "why_it_could_win": "Directly targets system reliability and bottleneck analysis, which are core evaluation metrics for architecture and implementation rounds."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "An intelligent caching proxy that predicts hot keys using access frequency patterns and synchronizes across distributed memory nodes.",
+      "problem_statement": "System Design and Backend Optimization Problem under Prometeo 2027 focusing on scalable, fault-tolerant, and low-latency architecture.",
+      "stack": [
+        "Go",
+        "Redis",
+        "gRPC",
+        "Docker"
+      ],
+      "title": "CacheStorm: Adaptive Multi-Tier Caching Proxy with Dynamic Invalidation",
+      "track": "",
+      "why_it_could_win": "Demonstrates low-latency optimization and explicit handling of real-world edge cases like cache stampedes and network partitions."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [],
+      "pitch": "A fault-tolerant microservice rate-limiting gateway featuring atomic Lua-scripted token replenishment and sliding window counters.",
+      "problem_statement": "System Design and Backend Optimization Problem under Prometeo 2027 focusing on scalable, fault-tolerant, and low-latency architecture.",
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "Redis",
+        "Lua",
+        "Express"
+      ],
+      "title": "RateGuard: Distributed Token-Bucket Rate Limiter with Redis and Lua",
+      "track": "",
+      "why_it_could_win": "Provides concrete benchmarks and throughput metrics, which satisfy the backend optimization criteria judges look for in final rounds."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1207207353"
+      ],
+      "pitch": "A compact, zero-dependency vector similarity search library optimized for low-latency retrieval under constrained memory.",
+      "problem_statement": "System Design and Backend Optimization Problem under Prometeo 2027 focusing on scalable, fault-tolerant, and low-latency architecture.",
+      "stack": [
+        "Python",
+        "NumPy",
+        "FastAPI",
+        "Docker"
+      ],
+      "title": "VectorMesh: Lightweight HNSW In-Memory Vector Index for Edge RAG",
+      "track": "",
+      "why_it_could_win": "Combines high-performance data structures with low overhead, appealing directly to judges evaluating system design tradeoffs."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

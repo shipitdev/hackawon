@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-11T18:33:15.280053+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "judge-pain",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1852166",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A real-time computer vision system that analyzes biomechanical cricket shots using pose estimation and confidence gating to offer professional coaching feedback.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "XGBoost",
+        "OpenCV"
+      ],
+      "title": "CricketPose Vision Analyzer",
+      "track": "",
+      "why_it_could_win": "Follows the winning blueprint of CricketVision_AI by solving a concrete computer vision regression and classification problem with a live-working webcam demo."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "An automated auditing tool for tabular machine learning models that detects, explains, and suggests mathematical bias mitigations.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "Streamlit",
+        "Fairlearn"
+      ],
+      "title": "FairLens ML Bias Inspector",
+      "track": "",
+      "why_it_could_win": "Appeals directly to AI ethics and responsible machine learning judges by providing clear, explainable metric outputs, mimicking the success of fairlens-ai-."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An AI-powered risk detection dashboard that constructs transaction graphs to flag anomalies and provide explainable risk scores.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "NetworkX",
+        "LightGBM"
+      ],
+      "title": "GraphAML Risk Investigator",
+      "track": "",
+      "why_it_could_win": "Demonstrates genuinely hard engineering by combining graph intelligence with machine learning models for high-stakes fraud detection, similar to Bito."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:945008026"
+      ],
+      "pitch": "A RAG-based voice assistant that queries internal documentation and retrieves accurate answers with low latency.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Flask",
+        "LlamaIndex",
+        "Whisper"
+      ],
+      "title": "VoiceRAG Support Assistant",
+      "track": "",
+      "why_it_could_win": "Delivers a robust, working demo of a real-world enterprise utility using retrieval-augmented generation and voice integration, echoing Voz-AI."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1132337467"
+      ],
+      "pitch": "An AI-enhanced lost-and-found application utilizing multimodal embeddings to match uploaded item photos with text descriptions and geolocation data.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Firebase",
+        "Google Gemini API"
+      ],
+      "title": "CampusFind Multimodal Portal",
+      "track": "",
+      "why_it_could_win": "Targets an everyday problem felt directly by students and event organizers in the room, mirroring Lumina's winning formula."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

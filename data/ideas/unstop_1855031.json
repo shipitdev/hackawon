@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-11T18:35:22.055877+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "impact",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1855031",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1283554494"
+      ],
+      "pitch": "An automated web performance and UI/UX stress tester designed specifically to evaluate campus portal applications under high concurrent student load.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Puppeteer",
+        "TailwindCSS"
+      ],
+      "title": "CampusPulse UI Scalability Analyzer",
+      "track": "",
+      "why_it_could_win": "Focuses heavily on performance and scalability, which are explicitly highlighted as core judging criteria for Hack'A'Day under Prometeo 2027."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1474478943",
+        "github:1283554494"
+      ],
+      "pitch": "A mobile-responsive web app that calculates and optimizes delivery and transport routes around IIT Jodhpur to minimize carbon emissions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Leaflet.js",
+        "TailwindCSS"
+      ],
+      "title": "EcoLogistics IITJ: Carbon Footprint Route Optimizer",
+      "track": "",
+      "why_it_could_win": "Combines environmental impact with clear, quantifiable metrics via interactive dashboards, aligning with proven patterns from successful logistics and carbon monitoring hackathon projects."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1245565654"
+      ],
+      "pitch": "A resume-driven mock interview web app that evaluates candidate responses using speech-to-text analysis and provides instant, personalized career growth feedback.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "React",
+        "OpenAI API",
+        "Web Speech API",
+        "Express"
+      ],
+      "title": "HirePrep AI: Mock Interviewer with Real-time Speech Diagnostics",
+      "track": "",
+      "why_it_could_win": "Replicates the runner-up success of similar practical AI interview coaches by delivering a polished, highly functional end-user workflow within the 24-hour window."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "A GPS-enabled web and mobile app that tracks campus transit, provides arrival estimates, and rewards eco-friendly walking routes for students.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React Native",
+        "Supabase",
+        "Geolocation API"
+      ],
+      "title": "CivicTransit Live: Real-Time Campus Shuttle Tracker & Copilot",
+      "track": "",
+      "why_it_could_win": "Features a live, working physical map demo that directly solves a tangible daily problem for on-campus attendees at IIT Jodhpur."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1353074073"
+      ],
+      "pitch": "A multi-agent system that reviews automated grading or peer-review allocations to detect and flag algorithmic bias in institutional scoring.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Google Gemini API",
+        "LangChain"
+      ],
+      "title": "BiasGuard AI: Academic Evaluation Auditing Agent",
+      "track": "",
+      "why_it_could_win": "Leverages multi-agent architecture and fairness evaluation metrics, directly mirroring winning strategies from recent competitive AI hackathons."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

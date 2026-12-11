@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-11T18:33:51.439759+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1853268",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "An AI-powered workflow automation platform that instantly categorizes employee grievances and routes them to the correct department using n8n and LLMs.",
+      "problem_statement": "Solving workplace bottlenecks and delays in HR ticket resolution and employee grievance handling.",
+      "stack": [
+        "n8n",
+        "OpenAI API",
+        "Next.js",
+        "TailwindCSS"
+      ],
+      "title": "HR-Pulse Automation Suite",
+      "track": "Corporate Competition",
+      "why_it_could_win": "Directly targets corporate HR efficiency by cutting ticket resolution time in half, a metric corporate judges care about deeply."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "A personalized AI onboarding buddy that automatically generates custom learning paths and document checklists for new hires based on role and department.",
+      "problem_statement": "Simplifying complex onboarding pipelines and reducing administrative friction for new hires in remote or hybrid corporate environments.",
+      "stack": [
+        "Bolt.new",
+        "Supabase",
+        "React",
+        "Gemini API"
+      ],
+      "title": "OnboardFlow AI",
+      "track": "Student Competition",
+      "why_it_could_win": "Focuses on measurable impact by reducing time-to-productivity for new employees, fitting the vibe coding and workflow automation vibe."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An AI-driven resume and internal profile parser that identifies team skill gaps and suggests internal upskilling paths or targeted hiring criteria.",
+      "problem_statement": "Identifying genuine workplace skill shortages and optimizing internal mobility versus external hiring.",
+      "stack": [
+        "Cursor",
+        "Python",
+        "Streamlit",
+        "LangChain"
+      ],
+      "title": "SkillGap Analyzer for HR",
+      "track": "Corporate Competition",
+      "why_it_could_win": "Leverages advanced matching algorithms and clear economic benefits by lowering recruitment overhead for corporate teams."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "An automated screening and mock-interview simulator for campus placement cells that evaluates student readiness and gives instant actionable feedback.",
+      "problem_statement": "Bridging the gap between student career readiness and corporate hiring expectations during campus drives.",
+      "stack": [
+        "Lovable",
+        "OpenAI Whisper",
+        "React",
+        "Node.js"
+      ],
+      "title": "CampusRecruit AI",
+      "track": "Student Competition",
+      "why_it_could_win": "Directly serves the student competition track by solving a high-anxiety problem for HR students and university placement officers."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An automated feedback collector that runs pulse surveys via Slack/Teams, analyzing team burnout risk and surfacing retention insights for HR managers.",
+      "problem_statement": "Proactively detecting employee burnout and turnover risks before they impact team productivity.",
+      "stack": [
+        "Make.com",
+        "Slack API",
+        "OpenAI",
+        "Next.js"
+      ],
+      "title": "WorkVibe Sentiment Tracker",
+      "track": "Corporate Competition",
+      "why_it_could_win": "Provides concrete risk mitigation metrics that appeal to corporate HR professionals looking for actionable retention workflows."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

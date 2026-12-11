@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-11T18:33:11.062305+00:00",
+  "grounding": {
+    "domains": [
+      "healthtech",
+      "sustainability",
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "impact",
+      "sponsor-tech",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1852026",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1185527998"
+      ],
+      "pitch": "A clinical-grade AI health platform featuring rPPG heart rate sensing, multi-language triage, and secure medical data management tailored for resource-constrained clinics.",
+      "problem_statement": "Healthcare & Medical Technology",
+      "stack": [
+        "JavaScript",
+        "React",
+        "OpenCV",
+        "Node.js",
+        "TailwindCSS"
+      ],
+      "title": "MediTriage AI",
+      "track": "Healthcare & Medical Technology",
+      "why_it_could_win": "Addresses a critical hospital triage bottleneck with a working AI prototype, matching the clinical validation patterns from successful medical hackathon projects."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1234067949"
+      ],
+      "pitch": "A localized web and sensor dashboard that predicts harmful algal bloom risks days in advance using machine learning algorithms on environmental data.",
+      "problem_statement": "Environment & Sustainability",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Scikit-Learn",
+        "React",
+        "Flask"
+      ],
+      "title": "EcoSense IoT Algal Predictor",
+      "track": "Environment & Sustainability",
+      "why_it_could_win": "Applies proven predictive modeling directly to local water body conservation, providing judges with a clear, measurable environmental impact score."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1346526259",
+        "github:1353074073"
+      ],
+      "pitch": "A multi-agent AI system designed to audit insurance claim or automated authorization decisions for algorithmic bias before final execution.",
+      "problem_statement": "Cybersecurity & Digital Privacy",
+      "stack": [
+        "Python",
+        "Gemini API",
+        "FastAPI",
+        "React"
+      ],
+      "title": "AuditShield AI",
+      "track": "Cybersecurity & Digital Privacy",
+      "why_it_could_win": "Tackles the growing enterprise demand for AI safety, compliance, and algorithmic fairness with a robust multi-agent architecture."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "An AI-powered marketing copilot and foot-traffic aggregator designed to help neighborhood small businesses boost retention and local economic growth.",
+      "problem_statement": "Business, Entrepreneurship & Productivity",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Supabase",
+        "TailwindCSS",
+        "OpenAI API"
+      ],
+      "title": "LocalMarket Copilot",
+      "track": "Business, Entrepreneurship & Productivity",
+      "why_it_could_win": "Provides immediate, tangible commercial utility to local merchants, making it easy for judges to visualize real-world deployment."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "A patient trust and acquisition engine leveraging localized speech and voice AI credits to streamline clinic onboarding and intake workflows.",
+      "problem_statement": "Healthcare & Medical Technology",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gnani AI SDK",
+        "PostgreSQL"
+      ],
+      "title": "Gnani Patient Acquisition Engine",
+      "track": "Healthcare & Medical Technology",
+      "why_it_could_win": "Utilizes partner AI APIs directly within the workflow, appealing specifically to sponsor-backed judges looking for deep technology integration."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

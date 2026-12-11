@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-11T18:34:54.302729+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unusual-hardware",
+      "polish"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1853976",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A specialized browser extension and investigation dashboard built for players of digital treasure hunts to track digital breadcrumbs, extract hidden metadata, and decode ciphers in real time.",
+      "problem_statement": "Participants must decipher clues, interpret hidden patterns, decode ciphers, and track digital breadcrumbs scattered across the web.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "Python",
+        "FastAPI"
+      ],
+      "title": "CryptoHunt OSINT Assistant",
+      "track": "",
+      "why_it_could_win": "It directly assists players in a puzzle-solving competition by organizing chaotic digital clues into a clean, searchable vault, leveraging high engineering utility and exceptional UI polish inspired by winning developer toolkits."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1188643990"
+      ],
+      "pitch": "A secure, zero-knowledge collaborative scratchpad and encryption-key manager tailored for hunt teams to store and test code fragments without leaking answers.",
+      "problem_statement": "Internal answer-sharing within the team is allowed, but sharing across teams is forbidden.",
+      "stack": [
+        "Dart",
+        "Flutter",
+        "TypeScript",
+        "Node.js"
+      ],
+      "title": "CipherVault Clue Manager",
+      "track": "",
+      "why_it_could_win": "Addresses the strict anti-collusion rule by providing isolated team-level cryptographic spaces, borrowing patterns from national-level security vaults to ensure data integrity."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1208011447",
+        "github:1246961537"
+      ],
+      "pitch": "An AI-powered defensive analysis agent designed to ingest obscure web-based hints, parse image metadata, and run automated regex pattern-matching against multi-layered clues.",
+      "problem_statement": "The hunt may involve themes related to technology, pop culture, trivia, internet artifacts, encryption, digital references, and obscure web-based hints.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Vercel AI SDK"
+      ],
+      "title": "Agentic Breadcrumb Parser",
+      "track": "",
+      "why_it_could_win": "Employs defense-in-depth prompt orchestration and native tool calling to handle erratic internet artifacts, matching the technical sophistication of winning AI agent architectures."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A lightweight web utility that instantly inspects downloaded images, audio files, and web pages for hidden steganography, text overlays, and EXIF anomalies commonly hidden in online treasure hunts.",
+      "problem_statement": "Participants must decipher clues, interpret hidden patterns, decode ciphers, and track digital breadcrumbs scattered across the web.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "OpenCV"
+      ],
+      "title": "StegoScan Web Inspector",
+      "track": "",
+      "why_it_could_win": "Provides immediate utilitarian value to every single competitor navigating the 24-hour puzzle sprint, offering a high-polish feature set that saves hours of manual debugging."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A real-time telemetry dashboard that tracks team progression speed, logs clue timestamps, and visualizes puzzle dependency graphs during a 24-hour hunt.",
+      "problem_statement": "Teams earn points for each level solved. The fastest solving time per level (measured by earliest submission of any team member) is recorded.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "title": "HuntLog Analytics Engine",
+      "track": "",
+      "why_it_could_win": "Directly targets the tie-breaking scoring mechanic by delivering hyper-accurate timestamp tracking and competitive intelligence for fast-paced digital events."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

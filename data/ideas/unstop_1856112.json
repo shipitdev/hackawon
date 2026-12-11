@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-11T18:35:28.854724+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1856112",
+  "ideas": [
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An automated MCQ and debugging test-generator targeting the exact mechanics of Bug2Gold's Round 1 Erratix round.",
+      "problem_statement": "Round 1 – Erratix: spot the errors, fix the mistakes, and choose the correct output! test your debugging skills through challenging mcqs.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Streamlit"
+      ],
+      "title": "ErratixBench",
+      "track": "",
+      "why_it_could_win": "Directly targets the core mechanics of Round 1, appealing heavily to the evaluation and testing mindset of the competition organizers."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1226951926",
+        "github:1181028879"
+      ],
+      "pitch": "A fill-in-the-blank code completion and syntax repair utility designed to mimic Round 2 Code Clash constraints for C, Java, and Python.",
+      "problem_statement": "Round 2 – Code Clash: complete the missing pieces of code by filling in the blanks to achieve the expected output. every line matters!",
+      "stack": [
+        "Python",
+        "Tree-sitter",
+        "Flask"
+      ],
+      "title": "CodeClash Filler",
+      "track": "",
+      "why_it_could_win": "Solves a precise constraint familiar to the judges and competitors of the Code Clash round, showcasing high technical relevance."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1214808895"
+      ],
+      "pitch": "A reverse-coding synthesis tool that takes target output text and generates minimal functional C, Java, or Python snippets.",
+      "problem_statement": "Round 3 – Reverse Coding: given an output, write the code that produces it. think backwards, code smart, and prove your programming skills!",
+      "stack": [
+        "Python",
+        "AST",
+        "Z3-Solver"
+      ],
+      "title": "RevCode Engine",
+      "track": "",
+      "why_it_could_win": "Tackles the hardest round of the hackathon with a working algorithmic demonstration that stands out during live judging."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "A unified static analysis linter focused specifically on C, Java, and Python common pitfall identification for debugging challenges.",
+      "problem_statement": "Languages: C Java Python Who Can Participate?: All coding enthusiasts who are ready to challenge their logical thinking and programming skills.",
+      "stack": [
+        "Python",
+        "Clang",
+        "Javalang"
+      ],
+      "title": "PolyDebug Multi-Lang Analyzer",
+      "track": "",
+      "why_it_could_win": "Supports all three official languages of the hackathon simultaneously, making it immediately useful for participants and judges."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A comprehensive practice platform combining all three rounds of Bug2Gold into a single interactive solo-player environment.",
+      "problem_statement": "Think you can turn errors into excellence? It's time to put your coding skills to the ultimate test! Bug2gold is an exciting coding challenge designed to test your debugging skills, programming knowledge, logical thinking, and problem-solving abilities through three thrilling rounds.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "HTML5"
+      ],
+      "title": "Bug2Gold Submission & Practice Portal",
+      "track": "",
+      "why_it_could_win": "Provides a polished, end-to-end working product that mirrors the entire event structure, guaranteeing high impact during a live solo demo."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

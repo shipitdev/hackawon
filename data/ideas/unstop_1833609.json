@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-11T18:33:01.288742+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1833609",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An agentic AI system that ingests messy commercial contracts, plans multi-step regulatory validation against updated local statutes using external legal APIs, and flags hidden liabilities.",
+      "problem_statement": "General track focusing on Agentic AI systems capable of reasoning, planning, interacting with tools and APIs, and executing multi-step workflows.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "PostgreSQL",
+        "Next.js"
+      ],
+      "title": "AgentFlow Legal - Autonomous Multi-Step Document Review & Compliance Auditor",
+      "track": "",
+      "why_it_could_win": "Directly aligns with the core prompt requirement of moving beyond basic chat to an action-oriented workflow that interacts with APIs and validates outcomes."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1087704265"
+      ],
+      "pitch": "An agentic workflow runner that continuously monitors global shipping logs and supplier news APIs, plans contingency routing, and automatically drafts procurement adjustments.",
+      "problem_statement": "General track focusing on Agentic AI systems capable of reasoning, planning, interacting with tools and APIs, and executing multi-step workflows.",
+      "stack": [
+        "Python",
+        "LlamaIndex",
+        "Docker",
+        "Node.js",
+        "TailwindCSS"
+      ],
+      "title": "SupplyChainSentinel - Autonomous Procurement & Risk Mitigation Agent",
+      "track": "",
+      "why_it_could_win": "Combines hard engineering in autonomous multi-step planning with high-impact economic benefit, mirroring the pattern of data-driven risk detection platforms."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An agentic investigator that traverses transactional graph databases, queries compliance APIs, and autonomously compiles evidence packages for suspicious financial activity.",
+      "problem_statement": "General track focusing on Agentic AI systems capable of reasoning, planning, interacting with tools and APIs, and executing multi-step workflows.",
+      "stack": [
+        "Python",
+        "Neo4j",
+        "OpenAI API",
+        "Streamlit"
+      ],
+      "title": "FinSight AI - Autonomous Regulatory AML Investigation Copilot",
+      "track": "",
+      "why_it_could_win": "Employs graph intelligence and automated investigation steps similar to proven hackathon winners in fintech risk mitigation."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "An agentic DevOps assistant that monitors Prometheus metrics, plans root-cause analysis across logs, and safely executes rollback scripts via GitHub Actions APIs.",
+      "problem_statement": "General track focusing on Agentic AI systems capable of reasoning, planning, interacting with tools and APIs, and executing multi-step workflows.",
+      "stack": [
+        "Python",
+        "CrewAI",
+        "Kubernetes API",
+        "React"
+      ],
+      "title": "AutoIncident - Autonomous Cloud Infrastructure Healing Agent",
+      "track": "",
+      "why_it_could_win": "Drives immediate practical utility for engineering judges by demonstrating end-to-end closed-loop automation from problem detection to validation."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1275874285",
+        "github:1194555365"
+      ],
+      "pitch": "An agentic platform that reads patient health histories, queries clinical trial registries via APIs, and autonomously evaluates strict inclusion criteria compliance.",
+      "problem_statement": "General track focusing on Agentic AI systems capable of reasoning, planning, interacting with tools and APIs, and executing multi-step workflows.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "Supabase",
+        "FastAPI"
+      ],
+      "title": "MediPlan Agent - Autonomous Clinical Trial Matching & Protocol Validator",
+      "track": "",
+      "why_it_could_win": "Fulfills the prompt's call for multi-step reasoning and context validation while addressing a high-value healthcare workflow."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
