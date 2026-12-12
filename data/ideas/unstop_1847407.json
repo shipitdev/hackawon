@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-12T17:11:45.122388+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unique-data",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1847407",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A desktop tool built for CTF players to instantly run multi-layered heuristic checks on suspicious image, audio, and archive files for hidden payloads.",
+      "problem_statement": "Dig through suspicious files and pull apart binaries to see what they're hiding within the digital forensics track.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pillow",
+        "NumPy",
+        "Librosa"
+      ],
+      "title": "StegAudit: Automated LSB & Audio Steganography Detective Suite",
+      "track": "Digital Forensics",
+      "why_it_could_win": "By leaning into the pattern of writing genuinely hard engineering tools, this utility directly solves the most tedious part of forensics CTF challenges, saving hours of manual inspection during the competition."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An interactive web dashboard that ingests encrypted ciphertext or key parameters, auto-detects encryption schemes, and runs frequency or lattice-based decryption attacks.",
+      "problem_statement": "Break encrypted messages across cryptography challenges in Sherlock'D.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Cryptodome",
+        "SageMath"
+      ],
+      "title": "CryptoCracker: Automated Cipher Identifier and Weak Key Exploit Engine",
+      "track": "Cryptography",
+      "why_it_could_win": "Focuses on high-execution utility that actively helps players solve cryptography flags faster, aligning with the speed and accuracy judges look for in CTF platforms."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1196410850"
+      ],
+      "pitch": "An OSINT framework that takes a target username, email, or domain, and crawls public metadata registries, EXIF data, and DNS records to graph digital footprints.",
+      "problem_statement": "Trace digital footprints across the web for OSINT challenges.",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "BeautifulSoup",
+        "Next.js",
+        "Docker"
+      ],
+      "title": "OSINT-Trail: Automated Social and Domain Footprint Visualizer",
+      "track": "OSINT",
+      "why_it_could_win": "Adopts the data-gathering pattern by aggregating hard-to-source public data points into a clean, interactive graph that makes visual sense of chaotic web trails."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A local static analysis utility tailored for reverse engineering that strips symbols, highlights hardcoded string flags, and visualizes basic control flow graphs for ELF and PE files.",
+      "problem_statement": "Pull apart binaries to see what they're hiding in reverse engineering challenges.",
+      "stack": [
+        "Python",
+        "Capstones",
+        "Radare2",
+        "Flask",
+        "TailwindCSS"
+      ],
+      "title": "BinaryScope: Lightweight Static Binary Disassembler & Flag Locator",
+      "track": "Reverse Engineering",
+      "why_it_could_win": "Applies a robust, defense-in-depth engineering approach to reverse engineering, delivering a tool that can instantly spot anomalous string constants and hardcoded credentials."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "A targeted web exploitation proxy and fuzzer designed to automatically discover hidden endpoints, test input validation bugs, and extract flags from vulnerable web applications.",
+      "problem_statement": "Solve web exploitation challenges by auditing web apps and discovering hidden vulnerabilities.",
+      "stack": [
+        "Go",
+        "Fiber",
+        "Vue.js",
+        "Colly"
+      ],
+      "title": "WebSleuth: Automated Parameter Fuzzing and SQLi/XSS Payload Injector",
+      "track": "Web Exploitation",
+      "why_it_could_win": "Matches the demand for a reliable, working live demo that systematically automates repetitive web exploitation tasks during high-pressure CTF rounds."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

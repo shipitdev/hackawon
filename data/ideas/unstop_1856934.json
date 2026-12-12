@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-12T17:12:02.973470+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1856934",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1329458499",
+        "github:938030912"
+      ],
+      "pitch": "An automated git commit history analyzer and edge-case testing agent tailored for 48-hour sprints to ensure zero broken builds before submission.",
+      "problem_statement": "Full-stack web and developer/productivity tools build tracks focusing on rigorous working functionality and verified git history.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "FastAPI",
+        "Python",
+        "Docker"
+      ],
+      "title": "GitPulseCI",
+      "track": "Developer/Productivity Tools",
+      "why_it_could_win": "Since judges grade strictly on working functionality, edge cases, and verified git commit history, a tool that helps teams automatically verify their build and commit integrity directly targets the grading rubric."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1329458499",
+        "github:1282252864"
+      ],
+      "pitch": "An autonomous AI agent that reviews pull requests against strict business logic and generates automated tests before merging in rapid-fire hackathon repos.",
+      "problem_statement": "AI and agentic workflows build track requiring real working software with zero theoretical pitches.",
+      "stack": [
+        "Python",
+        "Claude API",
+        "LangGraph",
+        "FastAPI"
+      ],
+      "title": "AgenticPR-Guardian",
+      "track": "AI & Agentic Workflows",
+      "why_it_could_win": "It uses agentic workflows to solve a practical software engineering pain point, mirroring the winning execution style of autonomous agent projects like BlackBox."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1207207353"
+      ],
+      "pitch": "A zero-config, lightning-fast local RAG toolkit optimized for instant developer documentation querying during late-night hackathon coding sprints.",
+      "problem_statement": "Full-stack web and productivity tools build tracks.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Chroma",
+        "FastAPI"
+      ],
+      "title": "LocalDocsRAG",
+      "track": "Full-Stack Web",
+      "why_it_could_win": "It solves an immediate, tangible problem that judges and fellow hackers face right in the room—rapid documentation lookup without internet lag."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1235467347"
+      ],
+      "pitch": "A mobile-first rapid prototyping scaffolding tool that spins up cross-platform Expo screens via natural language prompts.",
+      "problem_statement": "Full-stack web and developer tools build tracks requiring fully deployed live applications.",
+      "stack": [
+        "TypeScript",
+        "Expo",
+        "React Native",
+        "Node.js"
+      ],
+      "title": "ExpoQuickProto",
+      "track": "Full-Stack Web",
+      "why_it_could_win": "Directly inspired by winning mobile agent tools, it showcases extreme execution speed by delivering a fully functional mobile-focused builder in 48 hours."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An engineering lifecycle intelligence platform that captures architecture decisions and bug fixes directly from team git logs into a searchable knowledge base.",
+      "problem_statement": "Developer and productivity tools track emphasizing verified git commit history and real working code.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Chroma",
+        "Next.js"
+      ],
+      "title": "CommitTrace",
+      "track": "Developer/Productivity Tools",
+      "why_it_could_win": "It directly targets the strict grading criterion of verified git commit history by turning raw commit data into high-value team intelligence."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

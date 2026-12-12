@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-12T17:11:53.657544+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1856637",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1207207353"
+      ],
+      "pitch": "A local research desk app built natively using Kepler that auto-indexes local markdown notes and PDFs for instant context-aware code-base synthesis.",
+      "problem_statement": "A research desk",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Chroma",
+        "Kepler"
+      ],
+      "title": "KeplerFlow Local RAG Desk",
+      "track": "",
+      "why_it_could_win": "Directly targets the suggested research desk use case while leveraging local models to demonstrate low-latency, privacy-first engineering that judges love."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1235467347",
+        "github:1423778544"
+      ],
+      "pitch": "An AI-powered study planner that breaks down complex technical syllabi into bite-sized milestones and writes daily coding challenges directly using Kepler's execution runs.",
+      "problem_statement": "A study planner",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Kepler"
+      ],
+      "title": "AgenticStudy: Autonomous Study Planner",
+      "track": "",
+      "why_it_could_win": "Solves an everyday pain for students and judges by turning passive curriculum ingestion into an active, agent-driven coding schedule."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:855084718"
+      ],
+      "pitch": "A local-language tutor that helps regional developers learn programming concepts in their native tongue with instant code syntax translation via Ollama and Kepler.",
+      "problem_statement": "A local-language tutor",
+      "stack": [
+        "Python",
+        "Ollama",
+        "Streamlit",
+        "Kepler"
+      ],
+      "title": "BhashaTutor Local Language Bridge",
+      "track": "",
+      "why_it_could_win": "Appeals directly to regional hackathon organizers and national builders by lowering the linguistic barrier to entry for advanced software engineering."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An offline-first receipt parser and expense tracker that organizes unstructured vendor slips into tax-ready categories using local vision models driven by Kepler.",
+      "problem_statement": "An expense tracker",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Gradio",
+        "Kepler"
+      ],
+      "title": "MicroLedger: Small-Business Receipt & Expense Bot",
+      "track": "",
+      "why_it_could_win": "Solves a real-world problem familiar to every small-business owner and freelancer, focusing on practical utility over flashy gimmicks."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A hyper-local community event finder and aggregator that scrapes local developer meetups and synthesizes personalized attendance schedules using semantic routing.",
+      "problem_statement": "A community event finder",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "semantic-router",
+        "Kepler"
+      ],
+      "title": "LocalMeet AI Community Event Finder",
+      "track": "",
+      "why_it_could_win": "Utilizes a semantic router pattern to accurately filter noise from local event boards, demonstrating high technical competence in a tight timeframe."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

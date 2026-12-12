@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-12T17:11:25.939665+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact",
+      "sponsor-tech",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1775207",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A web-based interactive sandbox for visualizing complex pointer manipulations and graph traversals in real-time.",
+      "problem_statement": "CodeClash: The November Nexus 2026 - Foundations and Coding Challenge focusing on Data Structures and Algorithms.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Vis.js",
+        "Tailwind CSS"
+      ],
+      "title": "AlgoTrace: Visual Data Structures & Algorithms Execution Sandbox",
+      "track": "",
+      "why_it_could_win": "Aligns directly with the core DSA topics of Round 1 and 2, showcasing deep computer science fundamentals that judges will immediately value for an individual coding competition."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A standalone interactive web tool simulating CPU scheduling algorithms, virtual memory paging, and deadlock resolution.",
+      "problem_statement": "CodeClash: The November Nexus 2026 - Foundations Round covering Operating Systems and Computer Networks.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "Chart.js"
+      ],
+      "title": "OS-Sim: Interactive Operating System Process Scheduling Simulator",
+      "track": "",
+      "why_it_could_win": "Demonstrates advanced comprehension of core OS concepts tested in the competition's foundational rounds, providing a practical tool for students."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1183964401"
+      ],
+      "pitch": "An educational utility that takes raw SQL queries, parses execution plans, and suggests index strategies based on relational algebra.",
+      "problem_statement": "CodeClash: The November Nexus 2026 - Foundations Round topics including Database Management Systems.",
+      "stack": [
+        "Python",
+        "PostgreSQL",
+        "Streamlit"
+      ],
+      "title": "SQLQueryOptimizer: Query Execution Plan Visualizer & Index Advisor",
+      "track": "",
+      "why_it_could_win": "Directly targets the Database Management Systems topic from the syllabus with a highly functional developer utility."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [],
+      "pitch": "An interactive web utility to calculate CIDR blocks, trace packet routing through routers, and simulate TCP handshake states.",
+      "problem_statement": "CodeClash: The November Nexus 2026 - Foundations Round covering Computer Networks and Programming Concepts.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Canvas API"
+      ],
+      "title": "NetPacket: Real-time Computer Networks Subnetting & Packet Flow Simulator",
+      "track": "",
+      "why_it_could_win": "Addresses the Computer Networks domain of the competition with a clear, highly polished educational tool for individual competitors."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1245565654"
+      ],
+      "pitch": "An individual training platform featuring curated problem sets targeting the exact MCQ and coding rounds of national-level coding tests.",
+      "problem_statement": "CodeClash: The November Nexus 2026 - Round 1 (MCQ: Aptitude and Logical Reasoning) and Round 2 (Coding Challenge).",
+      "stack": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "Bootstrap"
+      ],
+      "title": "LogicAptitudeEngine: Adaptive DSA and Logical Reasoning Trainer",
+      "track": "",
+      "why_it_could_win": "Appeals directly to the format of the competition by providing a preparation pipeline tailored to the exact subjects tested in the event."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
