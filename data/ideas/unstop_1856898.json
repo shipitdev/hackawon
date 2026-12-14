@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-14T17:53:29.262076+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1856898",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1183964401"
+      ],
+      "pitch": "A real-time voice agent that executes crypto or asset swaps by processing voice commands and placing orders within sub-200ms TTFT.",
+      "problem_statement": "Voice AI track: Build real-time voice agents that listen, respond, and act naturally in low-latency conversations.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "WebSockets",
+        "Small Language Models",
+        "Moss Inference Host"
+      ],
+      "title": "Sub-200ms Voice Copilot for Live Trading Orders",
+      "track": "Voice AI",
+      "why_it_could_win": "Combines ultra-low latency voice workflows with financial execution, a high-impact demo that directly showcases Moss Inference's sub-200ms constraint."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "A personal shopping assistant that instantly recalls past user preferences and long-term context across sessions to recommend products with zero lag.",
+      "problem_statement": "Personal Agents track: Build assistants that remember user preferences, recall past context across sessions.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Vector Embeddings",
+        "Moss Inference Host"
+      ],
+      "title": "Persistent Context Personal Shopper Agent",
+      "track": "Personal Agents",
+      "why_it_could_win": "Leverages colocated retrieval and persistent memory on a single host to demonstrate instant context loading that standard cloud architectures fail to achieve."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1245565654"
+      ],
+      "pitch": "A real-time voice and text interview coach that analyzes candidate responses and provides immediate corrective feedback with no conversational dead-air.",
+      "problem_statement": "Voice AI track: Build real-time voice agents that listen, respond, and act naturally in low-latency conversations or AI support workflows.",
+      "stack": [
+        "JavaScript",
+        "WebRTC",
+        "Small Language Models",
+        "Moss Inference Host"
+      ],
+      "title": "Instant Mock Interviewer with Sub-200ms Feedback Loop",
+      "track": "Voice AI",
+      "why_it_could_win": "Improves upon standard interview coaching bots by eliminating the frustrating multi-second latency of traditional cloud LLM APIs."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1185920891"
+      ],
+      "pitch": "A personal finance agent that evaluates incoming task completion criteria and automatically releases USDC micro-payments on Base.",
+      "problem_statement": "Personal Agents track: Build assistants that remember user preferences, recall past context and execute actions.",
+      "stack": [
+        "JavaScript",
+        "Base SDK",
+        "USDC",
+        "Moss Inference Host"
+      ],
+      "title": "Autonomous USDC Micro-Escrow Agent for Freelancers",
+      "track": "Personal Agents",
+      "why_it_could_win": "Integrates autonomous agent decision-making with instant execution layers, appealing strongly to judges looking for functional, real-world utility."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "A voice agent for dental or medical clinics that conducts rapid intake interviews, checks history, and updates clinic records instantly.",
+      "problem_statement": "Voice AI track: Build real-time voice agents that listen, respond, and act naturally in low-latency conversations and AI support workflows.",
+      "stack": [
+        "TypeScript",
+        "Gemini API",
+        "WebSockets",
+        "Moss Inference Host"
+      ],
+      "title": "Real-Time Patient Intake Voice Assistant",
+      "track": "Voice AI",
+      "why_it_could_win": "Solves a concrete vertical industry problem where slow AI response times ruin user experience and patient trust."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

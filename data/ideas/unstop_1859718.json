@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-14T17:53:48.164438+00:00",
+  "grounding": {
+    "domains": [
+      "agritech",
+      "healthtech",
+      "sustainability"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1859718",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1075630497",
+        "github:1200106905"
+      ],
+      "pitch": "An offline-first crop disease detection and market price forecasting web app tailored for smallholder farmers with limited connectivity.",
+      "problem_statement": "Agriculture track focus on food security and smallholder farmer empowerment.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "TailwindCSS"
+      ],
+      "title": "CropShield AI",
+      "track": "Agriculture",
+      "why_it_could_win": "Leverages proven patterns from past agricultural hackathon winners like AgriConnect, combining high-accuracy edge computer vision models with localized SMS fallbacks for maximum practical impact."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered patient intake and trust-building assistant designed for specialized rural clinics to streamline onboarding and education.",
+      "problem_statement": "Healthcare track focus on patient acquisition, accessibility, and trust.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API",
+        "PostgreSQL"
+      ],
+      "title": "MediTrust Acquisition Engine",
+      "track": "Healthcare",
+      "why_it_could_win": "Directly models the strategy of rapid 12-to-24 hour winning prototypes like Global-Smile by focusing heavily on UX trust signals and fast AI integration using modern LLM APIs."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1234067949"
+      ],
+      "pitch": "A real-time visualization and risk assessment dashboard for low-Earth orbit satellite operators to predict close-approach conjunctions.",
+      "problem_statement": "Space track focus on orbital safety and satellite operations.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Three.js",
+        "Node.js"
+      ],
+      "title": "Orbital Debris Tracker",
+      "track": "Space",
+      "why_it_could_win": "Applies predictive data analytics similar to aquatic hazard prediction tools (iForeSea), providing judges with an interactive, data-dense map interface that stands out visually during a 2-minute demo video."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A privacy-preserving supply chain verification tool allowing corporations to prove carbon offset purchases without revealing proprietary trade routes.",
+      "problem_statement": "Crypto & Privacy and Clean & Green Tech tracks focus on verifiable sustainability and data privacy.",
+      "stack": [
+        "JavaScript",
+        "Solidity",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "Zero-Knowledge Carbon Ledger",
+      "track": "Crypto & Privacy",
+      "why_it_could_win": "Hits two tracks simultaneously by bridging cryptographic privacy proofs with environmental auditing, appealing directly to industry engineers judging the event."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1194555365"
+      ],
+      "pitch": "A real-time delivery route optimization tool that minimizes carbon emissions and traffic congestion for local green courier fleets.",
+      "problem_statement": "Clean & Green Tech track focus on reducing urban carbon footprints.",
+      "stack": [
+        "TypeScript",
+        "Mapbox GL",
+        "Next.js",
+        "Python"
+      ],
+      "title": "EcoRoute Urban Logistics",
+      "track": "Clean & Green Tech",
+      "why_it_could_win": "Focuses on clear measurable environmental impact with quantifiable carbon savings metrics displayed prominently on the dashboard, satisfying the core winning pattern of concrete economic and environmental benefit."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
