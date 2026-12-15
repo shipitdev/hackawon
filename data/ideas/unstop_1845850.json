@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-15T22:00:53.056582+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1845850",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1388327521"
+      ],
+      "pitch": "A web utility built specifically for Code Clash contestants to trace complex algorithmic problems, step through execution graphs, and visualize memory allocations in real-time.",
+      "problem_statement": "Code Clash is a premier competitive programming competition hosted at Elan & nVision, designed to challenge participants’ analytical thinking and technical expertise through algorithmic and logical problems under strict time constraints.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "WebAssembly"
+      ],
+      "title": "AlgoVisual: Competitive Programming Visualizer & Step-Through Debugger",
+      "track": "",
+      "why_it_could_win": "Targets a pain familiar to every competitive programmer and judge in the room during a high-pressure algorithm contest, leveraging a tight, working demo of live execution tracing."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1423023064",
+        "github:1181028879"
+      ],
+      "pitch": "An analytical engine that evaluates user code submissions in real-time against historical constraints to predict time/space complexity bottlenecks and potential edge-case failures.",
+      "problem_statement": "Code Clash is a premier competitive programming competition hosted at Elan & nVision, designed to challenge participants’ analytical thinking and technical expertise through algorithmic and logical problems under strict time constraints.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "AST",
+        "Docker"
+      ],
+      "title": "ContestPulse: Algorithmic Difficulty and Complexity Predictor",
+      "track": "",
+      "why_it_could_win": "Emphasizes genuinely hard engineering by solving a technical problem regarding performance prediction and constraint checking under tight time constraints."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1388327521"
+      ],
+      "pitch": "A command-line tool that automatically benchmarks competitive programming C++ and Python solutions against custom test generators to catch TLE (Time Limit Exceeded) errors before submission.",
+      "problem_statement": "Code Clash is a premier competitive programming competition hosted at Elan & nVision, designed to challenge participants’ analytical thinking and technical expertise through algorithmic and logical problems under strict time constraints.",
+      "stack": [
+        "Rust",
+        "Clap",
+        "Shell"
+      ],
+      "title": "SpeedCode CLI: Local Performance Benchmarker for CP Contests",
+      "track": "",
+      "why_it_could_win": "Directly targets an immediate need for contestants facing strict time limits and efficiency constraints, offering a demo that actually works live."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1192028384"
+      ],
+      "pitch": "A minimalist, low-latency collaborative workspace tailored for working through tough algorithmic problem sets without breaching individual contest rules.",
+      "problem_statement": "Code Clash is a premier competitive programming competition hosted at Elan & nVision, designed to challenge participants’ analytical thinking and technical expertise through algorithmic and logical problems under strict time constraints.",
+      "stack": [
+        "TypeScript",
+        "Yjs",
+        "WebSockets",
+        "Next.js"
+      ],
+      "title": "DuetCode: Synchronous Pair Debugging Environment for Individual CP Prep",
+      "track": "",
+      "why_it_could_win": "Addresses a common developer and student workflow pain-point with real-time syncing and low-latency interaction."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A tool that takes a problem statement description and automatically generates randomized stress-test files with extreme constraints to break naive solutions.",
+      "problem_statement": "Code Clash is a premier competitive programming competition hosted at Elan & nVision, designed to challenge participants’ analytical thinking and technical expertise through algorithmic and logical problems under strict time constraints.",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "Pytest"
+      ],
+      "title": "TestGenie: Automated Edge-Case Generator for Algorithmic Problems",
+      "track": "",
+      "why_it_could_win": "Demonstrates hard engineering in constraint satisfaction and test generation, appealing directly to algorithmic judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

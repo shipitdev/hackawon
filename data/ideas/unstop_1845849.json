@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-15T22:00:44.870423+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1845849",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An AI-powered local assistant that logs shell commands, captures request/response pairs during a CTF solve, and automatically generates a clean markdown write-up conforming to the exact flag format.",
+      "problem_statement": "Enigma CTF online cybersecurity competition hosted by Elan & nVision IIT Hyderabad requiring flag submissions in enigmaCTF27{...} format.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Chroma",
+        "TypeScript"
+      ],
+      "title": "CTFFlow: Automated Write-Up & Exploit Chain Generator",
+      "track": "",
+      "why_it_could_win": "Targeted directly at the 24-hour speedrun nature of Enigma CTF where teams need to document and submit fast without spending hours manually formatting write-ups or losing track of successful exploit chains."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "A real-time analytics dashboard that tracks dynamic scoring point decay, monitors team velocity, and uses regression models to predict tie-breaking success probability based on last-solve timings.",
+      "problem_statement": "Enigma CTF dynamic scoring where challenge point values decrease as more teams solve them and tie-breaking depends on the earliest last-question solve.",
+      "stack": [
+        "Python",
+        "Jupyter Notebook",
+        "JavaScript",
+        "FastAPI"
+      ],
+      "title": "DynamicScorePredictor: Enigma CTF Live Standings & Decay Forecaster",
+      "track": "",
+      "why_it_could_win": "Leverages the unique dynamic scoring and tie-breaking rules of the CTF to give competing teams a strategic edge on which challenges to prioritize next."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1434989874"
+      ],
+      "pitch": "A specialized local debugging toolkit for rapid decoding, frequency analysis, and automated cipher identification tailored for web and crypto challenges in strict online CTFs.",
+      "problem_statement": "Enigma CTF complex cybersecurity challenges open to coders of all skill levels requiring rapid tool execution under a 24-hour limit.",
+      "stack": [
+        "C++",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "title": "CipherForge: Interactive Cryptography & Encoding Visualizer",
+      "track": "",
+      "why_it_could_win": "Provides a genuinely hard engineering utility that cuts down manual decoding time during high-pressure 24-hour CTF events."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1143576965"
+      ],
+      "pitch": "A lightweight local container orchestration tool that safely spins up isolated sandboxes for reversing and pwn challenges without risking host systems or triggering accidental rule violations.",
+      "problem_statement": "Enigma CTF strict rules featuring zero tolerance on attacks like brute-forcing, DOS, or DDOS on the server, requiring safe local binary testing.",
+      "stack": [
+        "Python",
+        "Docker",
+        "FastAPI",
+        "JavaScript"
+      ],
+      "title": "FlagGuard: Secure Local Sandbox for Untrusted Binary Analysis",
+      "track": "",
+      "why_it_could_win": "Appeals directly to the strict security rules and zero-tolerance policy of the competition organizers by promoting safe, isolated local analysis."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1193031299",
+        "github:1331302398"
+      ],
+      "pitch": "An AI-powered adaptive training platform that generates custom mini-CTF challenges and diagnostic quizzes based on a player's past mistakes in web security and cryptography.",
+      "problem_statement": "Enigma CTF cybersecurity competition designed to test abilities through complex challenges and sharpen participant skills in the coding domain.",
+      "stack": [
+        "JavaScript",
+        "FastAPI",
+        "Pydantic",
+        "Generative-AI"
+      ],
+      "title": "CTFTrainer: Dynamic Skill Assessment & Quiz Generator for Cyber Ranges",
+      "track": "",
+      "why_it_could_win": "Directly aligns with the educational goals of Elan & nVision IIT Hyderabad by transforming CTF practice into an adaptive learning workflow."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

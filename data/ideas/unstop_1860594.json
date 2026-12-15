@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-15T22:03:02.231825+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1860594",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "An open-source interactive browser platform that visualizes real-time performance and memory footprint optimizations for advanced data structures.",
+      "problem_statement": "Competitive Programming & Data Structures and Algorithms (CP & DSA): Algorithmic problem-solving, data structures, competitive programming challenges, algorithm optimization, and open-source DSA implementations.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "Web Workers"
+      ],
+      "title": "OpenAlgo-DSA-Visualizer",
+      "track": "Competitive Programming & Data Structures and Algorithms (CP & DSA)",
+      "why_it_could_win": "Aligns directly with the open-source GitHub workflow and the CP & DSA domain by providing a tangible, educational developer tool that maintainers can easily review and merge via PRs."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A localized LLM-powered GitHub action and browser dashboard that provides automated, explainable bottleneck analysis and complexity refactoring for pull requests.",
+      "problem_statement": "Artificial Intelligence & Machine Learning: Applied machine learning, generative AI, AI-powered applications, ML pipelines, and intelligent tools.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Transformers",
+        "JavaScript"
+      ],
+      "title": "AIGit-CodeReviewer",
+      "track": "Artificial Intelligence & Machine Learning",
+      "why_it_could_win": "Directly targets the open-source contribution workflow mandated by the hackathon by automating PR feedback with high utility for repository maintainers."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [],
+      "pitch": "A real-time multiplayer browser game where players write live algorithmic scripts to control AI agents competing on procedural grid mazes.",
+      "problem_statement": "Web Development (including Web-Based Game Development): Frontend and full-stack development, web applications, interactive browser experiences, browser-based games, and modern web technologies.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Socket.io",
+        "HTML5 Canvas"
+      ],
+      "title": "AlgoDuel-BrowserArena",
+      "track": "Web Development (including Web-Based Game Development)",
+      "why_it_could_win": "Blends web development with competitive programming into a high-engagement interactive browser experience that stands out during live judging demonstrations."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A node-based visual drag-and-drop web editor for constructing, exporting, and running modular machine learning preprocessing pipelines directly in the browser.",
+      "problem_statement": "Artificial Intelligence & Machine Learning: Applied machine learning, generative AI, AI-powered applications, ML pipelines, and intelligent tools.",
+      "stack": [
+        "TypeScript",
+        "React Flow",
+        "ONNX Runtime Web",
+        "Python"
+      ],
+      "title": "OpenML-PipelineBuilder",
+      "track": "Artificial Intelligence & Machine Learning",
+      "why_it_could_win": "Combines web development tooling with machine learning pipelines, presenting a fully functional, highly visual app that judges can test live."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An open-source repository analytics suite that parses Git commit graphs using graph theory to identify project collaboration bottlenecks and contributor activity patterns.",
+      "problem_statement": "Competitive Programming & Data Structures and Algorithms (CP & DSA): Algorithmic problem-solving, data structures, competitive programming challenges, algorithm optimization, and open-source DSA implementations.",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "GitMetrics-OpenGraph",
+      "track": "Competitive Programming & Data Structures and Algorithms (CP & DSA)",
+      "why_it_could_win": "Leverages advanced graph data structures to solve a real-world open-source developer metrics problem, showcasing rigorous algorithmic thinking."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-15T22:02:38.054831+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1860418",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A human-centred prototype redesigning everyday fintech payment confirmation workflows to prevent user error, fraud panic, and anxiety through visual clarity and explicit safety states.",
+      "problem_statement": "Elementary level: Trust by design - Redesigning everyday digital experiences like payments through empathy and human-centred design without writing code.",
+      "stack": [
+        "Figma",
+        "Miro",
+        "Protopie"
+      ],
+      "title": "VeritaPay: Trust-First Payment Redesign",
+      "track": "Elementary level",
+      "why_it_could_win": "Directly targets the Elementary level 'Trust by design' track by focusing on clarity, inclusivity, and user safety without requiring complex engineering code."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "An accessible communication app interface prototype specifically designed for users new to digital platforms, emphasizing extreme clarity, zero dark patterns, and absolute privacy indicators.",
+      "problem_statement": "Elementary level: Trust by design - Redesigning communication apps for safety, clarity, and inclusivity for every kind of user.",
+      "stack": [
+        "Figma",
+        "Adobe XD",
+        "Tailwind UI"
+      ],
+      "title": "ClearComms: Humane Communication UI",
+      "track": "Elementary level",
+      "why_it_could_win": "Wins over judges in the Elementary track by proving deep empathy and user-centric design for non-tech-savvy demographics."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1213911408",
+        "github:1183964401"
+      ],
+      "pitch": "An agentic AI system that understands user return and refund intent, queries enterprise database tools safely within rigid rule guardrails, executes actions, and executes human handoffs when anomalies occur.",
+      "problem_statement": "Advanced level: Agentic AI: Agents that act - Building agents that understand intent, use real tools, follow rules and know when to hand over to a human.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "OpenAI API"
+      ],
+      "title": "AutoResolve: Autonomous Compliance & Refund Agent",
+      "track": "Advanced level",
+      "why_it_could_win": "Leverages the Advanced level track focus on agentic systems taking real action rather than just answering questions, following the multi-agent execution patterns seen in successful autonomous workflow winners."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1241231621",
+        "github:1200926140"
+      ],
+      "pitch": "An autonomous agent that ingests unstructured medical documents, extracts treatment history using structured tool calls, validates compliance rules, and routes complex diagnostic flags directly to human specialists.",
+      "problem_statement": "Advanced level: Agentic AI: Agents that act - Building agents that understand intent, use real tools, follow rules and know when to hand over to a human.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "LangChain",
+        "Gemini API"
+      ],
+      "title": "DocAudit Agent: Autonomous Medical Record Summarizer",
+      "track": "Advanced level",
+      "why_it_could_win": "Demonstrates advanced multi-step tool use, strict rule compliance, and clear human-in-the-loop handoff protocols which satisfy the core evaluation criteria for the Advanced track."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1185920891"
+      ],
+      "pitch": "An autonomous agent network that monitors low-stock alerts, queries supplier APIs, evaluates budget rule constraints, and executes inventory procurement or triggers human approval workflows autonomously.",
+      "problem_statement": "Advanced level: Agentic AI: Agents that act - Building agents that understand intent, use real tools, follow rules and know when to hand over to a human.",
+      "stack": [
+        "Python",
+        "CrewAI",
+        "PostgreSQL",
+        "Streamlit"
+      ],
+      "title": "SupplyGuard: Autonomous Inventory Arbitrage Agent",
+      "track": "Advanced level",
+      "why_it_could_win": "Aligns with the Advanced track by implementing true agentic task execution rather than passive chatbots, backed by robust tool-calling architecture."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-15T22:04:02.826917+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1863062",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "Real-time automated posture and ergonomic strain analyzer for agricultural laborers using edge computer vision to prevent chronic musculoskeletal injuries during manual harvesting.",
+      "problem_statement": "AgriTech and Healthcare Technology tracks of Hacknova",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe Pose",
+        "FastAPI",
+        "React Native"
+      ],
+      "title": "BioKinematics AgriShield",
+      "track": "AgriTech",
+      "why_it_could_win": "Combines an unusual physical/domain angle (AgriTech) with proven computer vision biomechanical analysis techniques inspired by past winning architectures."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "ESP32-driven industrial emission detector featuring automated ventilation triggering via MQTT and immutable blockchain ledger logging for transparent compliance audits.",
+      "problem_statement": "Internet of Things (IoT) and Cybersecurity tracks of Hacknova",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Arduino IDE",
+        "Solidity",
+        "Node.js"
+      ],
+      "title": "ChainCarbon Ledger",
+      "track": "Internet of Things (IoT)",
+      "why_it_could_win": "Involves genuine hard hardware-software integration paired with a verifiable ledger, directly following the winning pattern of physical environmental monitoring systems."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "Graph-powered risk detection and anomaly investigation dashboard specifically built to track illicit fund transfers and fraud rings within digital healthcare micro-insurance.",
+      "problem_statement": "FinTech and Healthcare Technology tracks of Hacknova",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "NetworkX",
+        "LightGBM",
+        "Next.js"
+      ],
+      "title": "GraphMed AML & Fraud Shield",
+      "track": "FinTech",
+      "why_it_could_win": "Applies advanced graph intelligence and explainable machine learning models to high-stakes compliance problems, mirroring proven financial hackathon winners."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "Generative AI and computer-vision-powered meal planning platform that analyzes leftover household ingredients via camera upload to generate hyper-personalized nutritional meal guides.",
+      "problem_statement": "Healthcare Technology and Generative AI tracks of Hacknova",
+      "stack": [
+        "Python",
+        "Gemini API",
+        "FastAPI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "NutriRoute AI Kitchen",
+      "track": "Healthcare Technology",
+      "why_it_could_win": "Features an instantly demonstrable, highly polished consumer-facing live demo that solves an everyday problem with delightful UI."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "Multi-agent automated student support and curriculum navigation system combining local vector embeddings, LangGraph workflows, and role-specific teaching agents.",
+      "problem_statement": "Education Technology and Artificial Intelligence (AI) tracks of Hacknova",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "Python",
+        "ChromaDB",
+        "Next.js"
+      ],
+      "title": "AgentEd RAG Support Core",
+      "track": "Education Technology",
+      "why_it_could_win": "Leverages modern multi-agent orchestration architectures with a robust RAG pipeline that directly impacts large educational institutions."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

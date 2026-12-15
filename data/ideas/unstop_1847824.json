@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-15T22:01:55.650226+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1847824",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated cloud infrastructure security posture management tool that generates attack path graphs and detects identity and access privilege escalation in real-time.",
+      "problem_statement": "Cloud security",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "FastAPI",
+        "React",
+        "Boto3"
+      ],
+      "title": "CloudGuard-Graph",
+      "track": "Cloud security",
+      "why_it_could_win": "Combines graph intelligence with cybersecurity risk detection, mirroring the technical depth of the Bito AML platform that won first place at DIGITIMES."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "An AI-assisted code review and vulnerability scanner specifically tuned for modern serverless application architectures and complex microservice API routes.",
+      "problem_statement": "Application and API",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "AST Parser",
+        "OpenAI API"
+      ],
+      "title": "Aegis-Audit",
+      "track": "Application and API",
+      "why_it_could_win": "Directly addresses application and API security by focusing on high-frequency enterprise vulnerabilities with instant, explainable fix suggestions."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A localized threat intelligence ingestion engine that parses unstructured cyber threat reports using lightweight language models to automatically generate atomic IOC rules.",
+      "problem_statement": "Threat intelligence and detection",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "LangChain",
+        "YARA"
+      ],
+      "title": "ThreatLens-AI",
+      "track": "Threat intelligence and detection",
+      "why_it_could_win": "Solves a tedious real-world SOC workflow problem with a working live prototype that ingests a PDF report and outputs functional Snort or YARA rules."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "A real-time browser extension and API gateway that detects prompt injection attacks and malicious zero-day phishing payloads targeting enterprise LLM integrations.",
+      "problem_statement": "AI in cybersecurity",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "Chrome Extension APIs",
+        "PyTorch"
+      ],
+      "title": "PhishGuard-LLM",
+      "track": "AI in cybersecurity",
+      "why_it_could_win": "Tackles the frontier domain of AI in cybersecurity by securing AI systems themselves against emerging vector-based threats."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A low-latency API proxy middleware that dynamically detects and blocks broken object level authorization and mass assignment vulnerabilities using behavioral rate-limiting.",
+      "problem_statement": "Application and API",
+      "stack": [
+        "Go",
+        "Redis",
+        "Docker"
+      ],
+      "title": "API-Shield-Gateway",
+      "track": "Application and API",
+      "why_it_could_win": "Delivers genuinely hard engineering within a compact proxy architecture, aligning with judges' preference for working implementations over conceptual pitch decks."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
