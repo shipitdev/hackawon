@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-16T13:44:31.654924+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1867352",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1226951926"
+      ],
+      "pitch": "An autonomous documentation agent that monitors GitHub pull requests, executes code changes, and updates internal knowledge bases or READMEs without human intervention.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "GitHub API"
+      ],
+      "title": "AgenticDocSync",
+      "track": "",
+      "why_it_could_win": "Focuses on the core agentic AI requirement of thinking, making decisions, and executing tasks independently, directly matching the hands-on build-first theme."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1199751414"
+      ],
+      "pitch": "A federated Model Context Protocol server that allows medical AI agents to securely query localized electronic health records with strict guardrails.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "MCP",
+        "FastAPI",
+        "Docker"
+      ],
+      "title": "Clinical-MCP-Bridge",
+      "track": "",
+      "why_it_could_win": "Employs genuinely hard engineering by implementing the Model Context Protocol, which impressed judges at similar agentic hackathons."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An automated runtime error debugging agent that traces stack traces, performs root-cause analysis across multiple files, applies fixes, and generates regression test suites.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "OpenAI API",
+        "Pytest"
+      ],
+      "title": "Error2Fix Agent",
+      "track": "",
+      "why_it_could_win": "Targets a pain point that judges and developers feel themselves daily, mirroring a proven winning strategy."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A training-free, self-improving semantic router that dynamically directs incoming LLM prompts to optimal specialized models using an exemplar index.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Superlinked",
+        "FastAPI",
+        "Qwen"
+      ],
+      "title": "SemanticRoute-Lite",
+      "track": "",
+      "why_it_could_win": "Solves an expensive real-world problem (LLM routing costs) with an efficient, high-performance architecture that is easy to demo live."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "An autonomous IT service desk agent that reads incoming IT support tickets, triages priority, requests approvals via webhooks, and executes scripts to resolve standard issues.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "Slack API"
+      ],
+      "title": "AutoITSM-Agent",
+      "track": "",
+      "why_it_could_win": "Demonstrates clear enterprise utility and autonomous task execution, perfectly satisfying the hackathon's focus on agents that act independently."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

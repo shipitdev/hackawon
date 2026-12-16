@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-16T13:42:10.857090+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "working-demo",
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1865172",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1266090747",
+        "github:1189359296"
+      ],
+      "pitch": "A robust feature-attribution and model-auditing framework designed specifically to decode semi-synthetic mathematical transformations in tabular data.",
+      "problem_statement": "DATA BLITZ: 7-day Machine Learning challenge involving a semi-synthetic dataset transformed via mathematical techniques.",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "SHAP",
+        "Streamlit",
+        "XGBoost"
+      ],
+      "title": "SemiSynth-Inspector: An Explainable ML Pipeline for Transformed Datasets",
+      "track": "",
+      "why_it_could_win": "Since the dataset uses mathematical transformations preventing online lookup, judges will heavily reward teams that can scientifically explain feature importance and defend their model architecture rather than just chasing a leaderboard score."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1011077693"
+      ],
+      "pitch": "An automated pipeline focusing on distribution shift detection and robust cross-validation to prevent overfitting on un-lookupable semi-synthetic data.",
+      "problem_statement": "DATA BLITZ: Build and evaluate models against a hidden test set derived from real data collected by organizers.",
+      "stack": [
+        "Python",
+        "LightGBM",
+        "Pandas",
+        "Optuna",
+        "FastAPI"
+      ],
+      "title": "RobustEnsemble: Automated Feature Engineering for Hidden Test Sets",
+      "track": "",
+      "why_it_could_win": "Most teams will overfit their models to the early exploration data; implementing rigorous out-of-fold validation and adversarial validation directly addresses the hidden test set challenge."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "A presentation-ready evaluation suite that simulates adversarial perturbations and stress-tests model predictions for the live defense round.",
+      "problem_statement": "DATA BLITZ: Present and defend solutions before a panel of judges in a multi-round evaluation.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Plotly",
+        "Captum",
+        "Scikit-Learn"
+      ],
+      "title": "DefendML: Interactive Model Defense and Robustness Dashboard",
+      "track": "",
+      "why_it_could_win": "The hackathon explicitly requires defending the approach before judges; having a slick live dashboard that demonstrates model stability under stress will set the team apart during the final defense round."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:435231380"
+      ],
+      "pitch": "An exploratory data analysis toolkit that uses heuristic search to reverse-engineer polynomial and non-linear transformations applied to semi-synthetic features.",
+      "problem_statement": "DATA BLITZ: Working with a semi-synthetic dataset transformed using mathematical techniques unavailable for online lookup.",
+      "stack": [
+        "Python",
+        "SymPy",
+        "Seaborn",
+        "Pandas",
+        "Jupyter Notebook"
+      ],
+      "title": "TransformInsight: Automated Mathematical Feature Reverse-Engineering",
+      "track": "",
+      "why_it_could_win": "Judges are looking for deep understanding of the data structure; automatically clustering and visualizing mathematical transformations gives the team unmatched qualitative insights for the proposal round."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "A rapid experimentation harness tailored for the 7-day timeline to quickly test, compare, and log diverse ML architectures against custom evaluation metrics.",
+      "problem_statement": "DATA BLITZ: Propose a suitable Machine Learning approach and execute technical implementation over a 7-day challenge.",
+      "stack": [
+        "Python",
+        "MLflow",
+        "CatBoost",
+        "PyTorch",
+        "Docker"
+      ],
+      "title": "DataBlitz-AutoModel: Rapid Prototyping Engine for Custom Evaluation Metrics",
+      "track": "",
+      "why_it_could_win": "With a 7-day timeline encompassing proposal, building, and defense, velocity and organized experimentation tracking are critical for iterating faster than competing teams."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

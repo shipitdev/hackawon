@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T13:39:48.746978+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "devfolio:7b8df803f0b1430db71fdfad48ee96d7",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An off-grid communication and telemetry relay system using ESP32 and LoRa to bridge emergency nodes across isolated mountain ridges without cellular infrastructure.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "ESP32",
+        "LoRa",
+        "C++",
+        "React Native",
+        "BLE"
+      ],
+      "title": "KintsugiMesh: Offline LoRa Mesh for Mountainous Disaster Zones",
+      "track": "",
+      "why_it_could_win": "Leverages the unusual physical build pattern with ESP32 hardware and LoRa mesh, which stands out dramatically in a room full of standard web apps."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A micro-controller driven carbon emission monitoring and mitigation device that uses real-time CO2 sensing to dynamically trigger ventilation and log immutable metrics.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "ESP32",
+        "C++",
+        "MQTT",
+        "Python",
+        "Sensors"
+      ],
+      "title": "EcoKintsugi: Autonomous IoT Carbon Capture and Airflow Regulator",
+      "track": "",
+      "why_it_could_win": "Combines custom hardware sensing with an active physical demonstration that works live on the judging table."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "A local AI developer tool that runs code security audits entirely offline using local NPUs for low-latency, privacy-first static analysis.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Snapdragon NPU SDK",
+        "FastAPI",
+        "TypeScript"
+      ],
+      "title": "EdgeGuard NPU: Offline Code Vulnerability Scanner on Snapdragon",
+      "track": "",
+      "why_it_could_win": "Tackles genuinely hard engineering by running complex local inference models on edge hardware without relying on external cloud APIs."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "A closed-loop operations platform powered by LangGraph and local LLMs that monitors industrial sensor anomalies and automatically orchestrates diagnostic workflows.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "TimescaleDB",
+        "Python",
+        "Gemini API"
+      ],
+      "title": "AgenticKintsugi: Autonomous Multi-Agent IoT Industrial Diagnostic Ops",
+      "track": "",
+      "why_it_could_win": "Showcases advanced systems engineering with multi-agent orchestration that appeals directly to judges looking for complex architectural depth."
+    },
+    {
+      "build_hours": 44,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "A stripped-down superscalar RV32I out-of-order execution core implemented in Verilog and synthesized for low-cost FPGA boards.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Verilog",
+        "FPGA",
+        "RISC-V",
+        "UVM"
+      ],
+      "title": "KintsugiCore: Minimalist Out-of-Order RISC-V Processor on FPGA",
+      "track": "",
+      "why_it_could_win": "Demonstrates extreme technical difficulty through hardware description languages and FPGA synthesis, guaranteed to catch the eye of technical judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

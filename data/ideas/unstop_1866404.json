@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-16T13:43:33.589725+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1866404",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A collaborative peer-to-peer code review and challenge workspace built for student hackathons.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "title": "CodeCraftPeerReview",
+      "track": "",
+      "why_it_could_win": "Targets a pain familiar to students and organisers in the room during a fast-paced coding challenge."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:938030912"
+      ],
+      "pitch": "An automated visual code execution tracer that helps teams debug algorithms and explain solutions during live coding assessments.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "Monaco Editor"
+      ],
+      "title": "AlgoTrace",
+      "track": "",
+      "why_it_could_win": "Solves a problem judges feel themselves when reviewing dozens of student code submissions rapidly."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:938030912"
+      ],
+      "pitch": "An automated sanity-check and code formatting utility designed to prevent syntax errors and failed test cases right before hackathon submissions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "AST Parser",
+        "Tailwind CSS"
+      ],
+      "title": "SubmissionGuard",
+      "track": "",
+      "why_it_could_win": "Directly addresses the panic of code submission errors during a high-pressure online challenge."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A lightweight, real-time knowledge sharing and snippet management tool tailored for pairs tackling competitive coding rounds.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "React",
+        "WebSockets",
+        "Node.js"
+      ],
+      "title": "TeamSyncDocs",
+      "track": "",
+      "why_it_could_win": "Improves team coordination, addressing a key bottleneck in rapid 1-2 person hackathon builds."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A performance metrics dashboard tracking coding velocity, bug frequency, and time spent per problem during hackathon sprints.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "ChallengeAnalytics",
+      "track": "",
+      "why_it_could_win": "Provides clear, data-driven insights that appeal to academic judges evaluating student problem-solving processes."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

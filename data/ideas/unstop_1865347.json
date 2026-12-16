@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-16T13:42:20.986040+00:00",
+  "grounding": {
+    "domains": [
+      "fintech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1865347",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1350419063"
+      ],
+      "pitch": "Real-time credit assessment and BNPL aggregation engine that prevents over-leveraging during high-volume flash sales.",
+      "problem_statement": "Flash-Sale Lending & Responsible BNPL Underwriting",
+      "stack": [
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "title": "FlashGuard",
+      "track": "FinTech",
+      "why_it_could_win": "Implements deterministic risk gates and real-time transaction constraints, echoing the architecture of winning automated risk systems."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [],
+      "pitch": "Automated firewall for recurring-mandate bank accounts that flags hidden subscription price hikes and unauthorized recurring pulls.",
+      "problem_statement": "Recurring-Mandate & Subscription-Trap Firewall",
+      "stack": [
+        "JavaScript",
+        "Next.js",
+        "Node.js",
+        "TailwindCSS"
+      ],
+      "title": "SubWall",
+      "track": "FinTech",
+      "why_it_could_win": "Targets a universal consumer frustration that the judges face personally, guaranteeing immediate emotional resonance during the live demo."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:969245239"
+      ],
+      "pitch": "Seasonal financial advisory platform helping rural micro-entrepreneurs and farmers match irregular cash flows with suitable credit and insurance products.",
+      "problem_statement": "Seasonal Financial Advisory for Rural Micro-Entrepreneurs",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LLM APIs",
+        "FastAPI"
+      ],
+      "title": "AgriCash AI",
+      "track": "FinTech",
+      "why_it_could_win": "Applies domain-specific agent orchestration to a complex real-world social impact problem, aligning with high-value regional financial inclusivity goals."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1185920891"
+      ],
+      "pitch": "Intelligent order-batching and dynamic rider-dispatch system that handles sudden hyperlocal dark-store surges and minimizes delivery bottlenecks.",
+      "problem_statement": "Hyperlocal Dark-Store Surge Orchestration",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Leaflet.js"
+      ],
+      "title": "DarkRoute",
+      "track": "Logistics & Supply Chain",
+      "why_it_could_win": "Demonstrates genuinely hard algorithmic graph routing and distributed event handling that stands out in a supply chain hackathon."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [],
+      "pitch": "Automated multi-echelon inventory allocation engine that optimizes stock placement across distributed micro-fulfillment hubs.",
+      "problem_statement": "Multi-Echelon Inventory Allocation",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Python",
+        "FastAPI"
+      ],
+      "title": "MultiNode Inventory",
+      "track": "Logistics & Supply Chain",
+      "why_it_could_win": "Solves an enterprise-grade optimization problem with a clean, fully-working visual simulation dashboard that impresses technical judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

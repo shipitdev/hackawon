@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-16T13:43:53.660913+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "arvr",
+      "web3"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unusual-hardware",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1866812",
+  "ideas": [
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1474478943",
+        "github:489929946"
+      ],
+      "pitch": "An ESP32-based industrial air duct monitoring node that detects blockages, air velocity anomalies, and harmful gas build-up in real-time, sending automated IoT alerts.",
+      "problem_statement": "Embedded Electronics division building task for real-time hardware applications.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MQTT",
+        "Python",
+        "Node-RED"
+      ],
+      "title": "SmartAir Duct IoT Monitor",
+      "track": "Embedded Electronics",
+      "why_it_could_win": "Directly targets the Embedded Electronics division with a physical, sensor-driven hardware build, matching the winning pattern of deploying functional physical IoT devices."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "A 3D-printable parametric desk cable management and airflow duct system designed to snap onto modern office workstations seamlessly.",
+      "problem_statement": "3D Product Design and Development division task for creating functional physical products.",
+      "stack": [
+        "Fusion 360",
+        "SolidWorks",
+        "Blender",
+        " Cura"
+      ],
+      "title": "Modular Ergonomic Desk Component",
+      "track": "3D Product Design and Development",
+      "why_it_could_win": "Addresses the 3D Product Design division with an emphasis on manufacturability, parametric flexibility, and real-world office utility."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A lightweight web platform for engineering students to upload, preview, and collaborate on 2D/3D CAD drawing metadata and component inventories online.",
+      "problem_statement": "Web Development division task for building a functional web application with live repository links.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "title": "AutoCAD Asset Cloud Sync",
+      "track": "Web Development",
+      "why_it_could_win": "Fits the Web Development track by solving a niche domain problem for engineering and design students who frequent the CADD Centre venue."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:45683629"
+      ],
+      "pitch": "An embedded microcontroller prototype using servo motors and temperature sensors to dynamically adjust airflow vents based on environmental input.",
+      "problem_statement": "Embedded Electronics division task for practical automation hardware.",
+      "stack": [
+        "Arduino",
+        "C++",
+        "Sensors",
+        "PWM"
+      ],
+      "title": "Automated HVAC Damper Actuator",
+      "track": "Embedded Electronics",
+      "why_it_could_win": "Relies on a working live physical demonstration of automation hardware, which consistently impresses judges in hardware-heavy engineering tracks."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A fully customizable 3D printable protective housing for embedded controller boards featuring snap-fit joints and optimized ventilation channels.",
+      "problem_statement": "3D Product Design and Development division task for rapid prototyping.",
+      "stack": [
+        "Fusion 360",
+        "FreeCAD",
+        "PrusaSlicer"
+      ],
+      "title": "Parametric Industrial Enclosure",
+      "track": "3D Product Design and Development",
+      "why_it_could_win": "Shows practical design thinking and rapid iteration capabilities within the 24-hour build constraints of the grand finale."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

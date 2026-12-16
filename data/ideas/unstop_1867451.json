@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-16T13:44:39.471608+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1867451",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An agentic knowledge transfer pipeline that intercepts engineer offboarding or code changes to automatically build and query internal architecture knowledge graphs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Chroma",
+        "Streamlit"
+      ],
+      "title": "AgentSync: Knowledge Capture Agent",
+      "track": "",
+      "why_it_could_win": "Targets a severe pain point familiar to technical judges and engineering managers, mirroring the lifecycle intelligence success of devflow."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An AI agent that monitors local test runners or CI logs, traces root causes across multi-file repositories, and outputs ready-to-merge pull requests with tests.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "Tree-sitter",
+        "LLM APIs"
+      ],
+      "title": "AutoFixer: Autonomous Runtime Debugger",
+      "track": "",
+      "why_it_could_win": "Demonstrates genuinely hard engineering with live tool invocation and multi-file code editing, matching the proven approach of bobthebuilder."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A training-free semantic router that classifies incoming agent queries using kNN exemplar indexes to dynamically route requests to smaller, cheaper LLMs without losing accuracy.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Superlinked",
+        "FastAPI",
+        "Qwen"
+      ],
+      "title": "SemanticRouter: Dynamic Cost-Optimization Proxy",
+      "track": "",
+      "why_it_could_win": "Appeals directly to technical judges by solving a universal production bottleneck (API costs and latency) through clever vector architecture."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1199751414"
+      ],
+      "pitch": "A Model Context Protocol (MCP) server integration that securely exposes local electronic health record databases to specialized autonomous clinical agents.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "MCP SDK",
+        "PostgreSQL"
+      ],
+      "title": "MCP-Health: Federated Medical Data Agent Gateway",
+      "track": "",
+      "why_it_could_win": "Leverages cutting-edge architectural patterns (MCP servers) and tackles high-stakes compliance and data isolation challenges in specialized domains."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "An internal agentic IT service desk that ingests raw Slack or email support tickets, triages urgency, fetches company knowledge bases, and executes automated fixes.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Slack API",
+        "Streamlit"
+      ],
+      "title": "AutoITSM: Autonomous IT Service Desk Agent",
+      "track": "",
+      "why_it_could_win": "Focuses heavily on practical enterprise value and workflow automation that non-technical and technical judges can immediately visualize in their own workplaces."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

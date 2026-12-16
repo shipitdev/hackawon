@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-16T13:44:06.851932+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1867330",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1351321536"
+      ],
+      "pitch": "A visual orchestration suite for multi-agent workflows built specifically for rapid prototyping during the 2-day hackathon.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "FastAPI",
+        "LangGraph",
+        "React",
+        "bolt.new"
+      ],
+      "title": "AgentFlow Studio",
+      "track": "",
+      "why_it_could_win": "Judges scoring on thinking, building, and showing will instantly value a developer tool that makes agentic workflows visible and easy to debug, echoing winning patterns from developer tooling hacks."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A lightweight, training-free semantic routing layer that dynamically directs user prompts to the most cost-effective and accurate LLM.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Qwen",
+        "Superlinked"
+      ],
+      "title": "SemanticRouter Lite",
+      "track": "",
+      "why_it_could_win": "Demonstrates genuine optimization and hard engineering thinking rather than just wrapping an API call, directly targeting the technical depth judges look for."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:938030912",
+        "github:1296916648"
+      ],
+      "pitch": "An autonomous code review and bug-fixing agent extension that integrates directly into GitHub workflows to solve PR bottlenecks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "OpenAI API",
+        "GitHub Actions"
+      ],
+      "title": "GitAgent CI",
+      "track": "",
+      "why_it_could_win": "Solves an immediate, relatable pain point for developers and technical judges who review code daily, heavily leveraging the modern AI toolchain."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An agentic workspace intelligence platform that automatically captures institutional knowledge from team communications and surfaces it to new hires.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Chroma",
+        "LangChain",
+        "FastAPI"
+      ],
+      "title": "KnowledgeSync Agent",
+      "track": "",
+      "why_it_could_win": "Directly targets team productivity workflows, making it highly appealing to the founders, builders, and PMs participating in this hackathon."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1199751414"
+      ],
+      "pitch": "A Model Context Protocol (MCP) server integration that securely orchestrates medical data access for localized clinical AI agents.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "MCP SDK",
+        "FastAPI"
+      ],
+      "title": "MCP Clinical Agent Hub",
+      "track": "",
+      "why_it_could_win": "Showcases advanced protocol implementation and architectural rigor, standing out among basic prompt wrappers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
