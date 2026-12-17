@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-17T08:44:21.309224+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1830666",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based hardware-software integrated emission monitoring and automated airflow control system designed for industrial shop floors.",
+      "problem_statement": "Agritech & Sustainability / Smart Cities & Infrastructure",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Arduino",
+        "MQTT",
+        "Python",
+        "Node.js"
+      ],
+      "title": "AeroGuard IoT: Industrial Carbon & Gas Leakage Mitigation System",
+      "track": "Agritech & Sustainability",
+      "why_it_could_win": "Leverages the unusual physical build pattern proven in previous hardware wins, offering judges a tangible, working physical prototype with real-time sensor outputs rather than just another web dashboard."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A mobile-first edge computer vision application that detects crop leaf diseases and macronutrient deficiencies offline using a quantized MobileNet model.",
+      "problem_statement": "Agritech & Sustainability / Healthcare & Biotechnology",
+      "stack": [
+        "Python",
+        "TensorFlow Lite",
+        "React Native",
+        "FastAPI"
+      ],
+      "title": "AgriVision: Edge AI Pest and Nutrient Deficiency Detection",
+      "track": "Agritech & Sustainability",
+      "why_it_could_win": "Applies a robust, working computer vision pipeline similar to successful biometric analysis tools, targeting a high-impact regional domain like Indian agriculture."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An IMU-based wearable posture monitor providing real-time tactile feedback and desktop alerts for desk workers and industrial laborers.",
+      "problem_statement": "Healthcare & Biotechnology / Robotics & Automation",
+      "stack": [
+        "C++",
+        "MPU6050",
+        "ESP8266",
+        "TypeScript",
+        "Electron"
+      ],
+      "title": "BioMetrics Pulse: Real-time Ergonomic & Posture Correction Wearable",
+      "track": "Healthcare & Biotechnology",
+      "why_it_could_win": "Combines physical IoT sensors with immediate software feedback, standing out directly in a room full of purely software applications."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated anti-money laundering risk scoring platform using graph network visualization and gradient-boosted decision trees to flag anomalous financial trails.",
+      "problem_statement": "Business & Social Innovation / Software & Application Development",
+      "stack": [
+        "Python",
+        "LightGBM",
+        "NetworkX",
+        "TypeScript",
+        "Next.js"
+      ],
+      "title": "FinGraph AML: Transaction Risk & Graph Intelligence Engine",
+      "track": "Business & Social Innovation",
+      "why_it_could_win": "Replicates the rigorous machine learning and explainability architecture of top-tier financial fraud detection hackathon winners."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered clinical intake and verifiable patient trust engine tailored for specialized multi-specialty regional clinics.",
+      "problem_statement": "Healthcare & Biotechnology / Software & Application Development",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API",
+        "TailwindCSS",
+        "PostgreSQL"
+      ],
+      "title": "MediTrust AI: Secure Patient Acquisition & Trust Verification Platform",
+      "track": "Healthcare & Biotechnology",
+      "why_it_could_win": "Focuses on a complete, demonstrable end-to-end user workflow that immediately solves a practical business problem for local medical practices."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

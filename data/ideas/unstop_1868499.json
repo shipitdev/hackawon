@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-17T08:46:06.954931+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "polish",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1868499",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A real-time interactive visualization tool for competitive programming data structures and graph algorithms, helping coders debug state transitions step-by-step.",
+      "problem_statement": "Competitive Programming – TECHNIKA '27: Challenging algorithmic and logical problems under time constraints.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Cytoscape.js"
+      ],
+      "title": "AlgoVisualizer & Complexity Profiler",
+      "track": "",
+      "why_it_could_win": "Leverages graph-algorithms experience from past winners to build a rock-solid developer tool that addresses the exact pain points of competitive programmers."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "An offline automated stress-testing runner that generates randomized edge cases to compare naive brute-force solutions against optimized algorithms.",
+      "problem_statement": "Competitive Programming – TECHNIKA '27: A time-bound competitive coding environment requiring optimized solutions and efficient programming techniques.",
+      "stack": [
+        "Python",
+        "Docker",
+        "Click"
+      ],
+      "title": "CP-TestBench Local Judge & Stress Tester",
+      "track": "",
+      "why_it_could_win": "Focuses on exceptional polish and practical utility for competitive programmers who need to catch edge cases before submitting."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181275893"
+      ],
+      "pitch": "A peer-to-peer real-time coding duel platform featuring custom test-case generation and automated execution sandboxes for head-to-head practice.",
+      "problem_statement": "Competitive Programming – TECHNIKA '27: Compete with talented programmers, showcase skills, and test logical thinking.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "WebSockets",
+        "Docker"
+      ],
+      "title": "CodeArena Duels Engine",
+      "track": "",
+      "why_it_could_win": "Combines a live, working interactive demo with robust execution safety, which heavily appeals to judges looking for complete implementations."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:754481130"
+      ],
+      "pitch": "An AST-based code analyzer that parses competitive programming submissions to detect recurring structural patterns and suggest template optimizations.",
+      "problem_statement": "Competitive Programming – TECHNIKA '27: Optimizing solutions under time constraints using efficient programming techniques.",
+      "stack": [
+        "Python",
+        "Tree-sitter",
+        "NetworkX"
+      ],
+      "title": "Algorithmic Pattern Matcher",
+      "track": "",
+      "why_it_could_win": "Demonstrates genuinely hard engineering by performing abstract syntax tree analysis and pattern matching on source code."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:685337788"
+      ],
+      "pitch": "A markdown-based scratchpad tailored for competitive programmers with instant LaTeX compilation, snippet management, and complexity quick-reference lookups.",
+      "problem_statement": "Competitive Programming – TECHNIKA '27: Timed coding contest requiring fast retrieval of logical concepts and algorithms.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "CP-Notes & Formula Synthesizer",
+      "track": "",
+      "why_it_could_win": "Polished user experience with zero friction, solving a practical day-to-day need for competitive programming contestants."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-17T08:45:43.481651+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1867890",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1255987686",
+        "github:1423778544"
+      ],
+      "pitch": "An autonomous AI agent that ingests raw mortgage client inquiries from Facebook ads, qualifies income/credit criteria via chat, and schedules appointments automatically.",
+      "problem_statement": "SuperKreatives marketing agency needs AI and automation tools to help mortgage professionals convert digital leads into clients.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "MongoDB",
+        "OpenAI API",
+        "TailwindCSS"
+      ],
+      "title": "MortgageLeadAgent",
+      "track": "",
+      "why_it_could_win": "Directly targets the core business of SuperKreatives as a marketing agency for mortgage professionals, proving immediate commercial utility for their clients."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An AI-powered web tool that turns daily mortgage rate fluctuations and financial news into ready-to-publish social media captions and graphics for loan officers.",
+      "problem_statement": "SuperKreatives helps mortgage professionals build a strong online presence through social media and content.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Express",
+        "PostgreSQL",
+        "Anthropic Claude API"
+      ],
+      "title": "RatePulse Content Engine",
+      "track": "",
+      "why_it_could_win": "Solves a daily operational bottleneck for the exact niche the hosting agency serves, showing deep understanding of the client brief."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A RAG-powered chatbot trained on mortgage advertising regulations and lending guidelines to instantly review and sanitize broker social media posts for compliance.",
+      "problem_statement": "SuperKreatives needs automated digital tools for mortgage professionals who face strict regulatory compliance in their marketing.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "ChromaDB",
+        "React"
+      ],
+      "title": "ComplianceChat Mortgage Guard",
+      "track": "",
+      "why_it_could_win": "Addresses a high-stakes pain point in financial services (compliance) that generic marketing tools completely ignore."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "A lightweight CRM dashboard extension that listens to client intake notes and automatically generates structured loan pre-qualification summaries and follow-up emails.",
+      "problem_statement": "SuperKreatives requires AI and automation integration into how they serve mortgage clients and handle onboarding.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Prisma",
+        "OpenAI API",
+        "TailwindCSS"
+      ],
+      "title": "LoanScout CRM Copilot",
+      "track": "",
+      "why_it_could_win": "Built for a live demo showing a complete workflow from raw input to structured database output and client output."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "An automated background monitoring service that analyzes market interest rate thresholds and drafts personalized refinancing email campaigns for a broker's past database.",
+      "problem_statement": "SuperKreatives wants to bring more AI and automation into client acquisition and retention tools for loan officers.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Resend API",
+        "OpenAI API"
+      ],
+      "title": "RefiRadar Trigger Bot",
+      "track": "",
+      "why_it_could_win": "Demonstrates end-to-end automation from trigger event to database lookup and final communication draft, highlighting technical execution."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

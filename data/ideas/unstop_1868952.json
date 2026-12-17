@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-17T08:46:20.909355+00:00",
+  "grounding": {
+    "domains": [
+      "fintech",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unique-data"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1868952",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1434989874"
+      ],
+      "pitch": "A high-performance C++ and Python pipeline that ingests live exchange order book data, calculates real-time depth imbalances, and triggers execution signals within milliseconds.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "Python",
+        "WebSockets",
+        "ZeroMQ"
+      ],
+      "title": "AlphaFlow: Low-Latency Order Book Imbalance Predictor",
+      "track": "",
+      "why_it_could_win": "Aligns with the quantitative finance and low-latency coding focus of QuantFest, mimicking the hard systems engineering seen in winning quantitative trading hackathons."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:435231380"
+      ],
+      "pitch": "A Jupyter-based analytics dashboard that scrapes options chain data, constructs an implied volatility surface, and identifies real-time arbitrage opportunities using binomial pricing models.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Jupyter Notebook",
+        "NumPy",
+        "Pandas",
+        "Streamlit"
+      ],
+      "title": "OptionSurge: Volatility Surface Arbitrage Scanner",
+      "track": "",
+      "why_it_could_win": "Judges in a quantitative finance competition will prioritize rigorous mathematical modeling and clear statistical visualization over superficial web frontends."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:680478376"
+      ],
+      "pitch": "A quantitative risk management tool that calculates Historical and Monte Carlo Value-at-Risk (VaR) alongside Expected Shortfall for multi-asset portfolios under historical crisis scenarios.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "SciPy",
+        "Pandas",
+        "Plotly"
+      ],
+      "title": "RiskMatrix: Portfolio Value-at-Risk & Stress Testing Engine",
+      "track": "",
+      "why_it_could_win": "Risk management is explicitly highlighted in the hackathon description as a core pillar of quantitative finance, making this directly relevant to the core judging criteria."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1183964401"
+      ],
+      "pitch": "A modular, event-driven backtesting engine designed for high-frequency momentum strategies on perpetual swap markets with realistic transaction cost and slippage modeling.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Asyncio",
+        "FastAPI"
+      ],
+      "title": "StratBacktest: Event-Driven Backtesting Framework for Crypto Perpetuals",
+      "track": "",
+      "why_it_could_win": "Automated trading strategies and backtesting robustness are central to what quantitative finance panels evaluate during live final rounds."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:2615106"
+      ],
+      "pitch": "A real-time WebSocket dashboard that visualizes trade flow, bid-ask spread dynamics, and large order clustering to give traders immediate situational awareness during high-volatility events.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "WebSockets",
+        "Chart.js"
+      ],
+      "title": "TickStream: Real-Time Market Microstructure Visualizer",
+      "track": "",
+      "why_it_could_win": "Demonstrates situational awareness and low-latency data handling, directly satisfying the explicit evaluation goals stated by the IIIT Bhubaneswar organizers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

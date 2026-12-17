@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-17T08:44:59.169557+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "impact",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1867476",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An autonomous engineering team lifecycle agent that indexes git commits, PR discussions, and Slack threads to automatically answer onboarding questions for incoming developers.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Chroma"
+      ],
+      "title": "DevMemory Agent",
+      "track": "",
+      "why_it_could_win": "Targets a pain familiar to developers and technical judges in the room, mirroring the success of previous developer knowledge management winners."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1228867095"
+      ],
+      "pitch": "A real-time voice-first desktop agent that analyzes incoming browser audio and scam patterns to protect vulnerable family members from social engineering and phishing attacks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Swift",
+        "Python",
+        "WebSockets",
+        "GLM-4"
+      ],
+      "title": "ScamShield Voice Agent",
+      "track": "",
+      "why_it_could_win": "Demonstrates complex real-time audio tool usage and multi-agent decision making within the 24-48 hour window, matching successful agentic hackathon entries."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1183964401"
+      ],
+      "pitch": "An autonomous trading execution agent platform that converts natural language trading strategies into valid perpetual swap order transactions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "Next.js",
+        "OpenAI API"
+      ],
+      "title": "PerpCopy Agent",
+      "track": "",
+      "why_it_could_win": "Implements complex API tool-calling and autonomous execution tasks that directly align with the core focus of building real-world functional AI agents."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A multilingual voice and text agent platform providing semi-urban communities with localized preventive care instructions, symptom tracking, and vaccine schedule alerts.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "LangChain",
+        "Whisper API"
+      ],
+      "title": "RuralHealth Multi-Agent Guide",
+      "track": "",
+      "why_it_could_win": "Brings clear measurable social impact and practical real-world utility which resonates strongly with hackathon judges looking for meaningful agent deployment."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "An automated forecasting agent that pulls streaming logs, runs regression pipelines, and generates calibrated prediction intervals for system outages or security incidents.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Jupyter",
+        "Scikit-Learn",
+        "FastAPI"
+      ],
+      "title": "IncidentCast Agent",
+      "track": "",
+      "why_it_could_win": "Showcases genuinely hard engineering by combining predictive data pipelines with autonomous decision-making agents within a tight time frame."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

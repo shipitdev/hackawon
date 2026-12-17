@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-17T08:44:36.421936+00:00",
+  "grounding": {
+    "domains": [
+      "civic"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "judge-pain",
+      "working-demo",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1853486",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1170846981",
+        "github:1346526259"
+      ],
+      "pitch": "An offline-first voice and WhatsApp ordering gateway connecting farmer producer organizations (FPOs) directly to urban bulk buyers, cutting out middlemen to increase farmer income.",
+      "problem_statement": "Agriculture: Increasing farmer's income.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Supabase",
+        "Twilio API",
+        "OpenAI Whisper"
+      ],
+      "title": "KrishiLink Direct",
+      "track": "Agriculture",
+      "why_it_could_win": "Directly targets the core focus area of increasing farmer income with a concrete, quantifiable margin improvement metric that appeals strongly to impact investors."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:841301002",
+        "github:1087704265"
+      ],
+      "pitch": "A predictive income-smoothing and emergency safety net application for gig workers that aggregates micro-insurance and provides instant localized micro-credit during lean earnings weeks.",
+      "problem_statement": "Migrant Livelihoods: Improving the livelihoods of gig workers",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "title": "GigShield Safety & Payout Net",
+      "track": "Migrant Livelihoods",
+      "why_it_could_win": "Solves a pressing socio-economic problem for urban migrant workers with a working demonstration of instant triage and risk calculation, mirroring winning pattern of clear measurable impact."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A multilingual, low-bandwidth voice-to-text symptom checker and offline triage app designed specifically for rural ASHA health workers to prioritize emergency cases in remote clinics.",
+      "problem_statement": "Rural Healthcare: Addressing healthcare challenges in small towns and rural areas",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "Web Speech API",
+        "Supabase"
+      ],
+      "title": "GramSwasthya Triage",
+      "track": "Rural Healthcare",
+      "why_it_could_win": "Builds directly on proven multilingual health assistant patterns that resonate heavily with rural impact judges and addresses critical healthcare infrastructure bottlenecks."
+    },
+    {
+      "build_hours": 34,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "An intelligent price forecasting tool that uses local mandi historical arrival data and weather patterns to advise farmers on the optimal week and market to sell their produce.",
+      "problem_statement": "Agriculture: Increasing farmer's income.",
+      "stack": [
+        "Python",
+        "Jupyter Notebook",
+        "Pandas",
+        "Streamlit",
+        "FastAPI"
+      ],
+      "title": "MandiPrice Predictor",
+      "track": "Agriculture",
+      "why_it_could_win": "Applies rigorous time-series forecasting to generate concrete financial predictions that directly impact farmers' bottom lines, satisfying the demand for hard engineering and measurable economic benefit."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "An automated contract scanner and wage-theft detector that monitors delivery and ride-hailing app payouts against promised incentives, generating legally admissible recovery notices for gig workers.",
+      "problem_statement": "Migrant Livelihoods: Improving the livelihoods of gig workers",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Tesseract.js",
+        "Supabase"
+      ],
+      "title": "GigLegal & Wage Guardian",
+      "track": "Migrant Livelihoods",
+      "why_it_could_win": "Combines document processing with a strong advocacy angle for marginalized gig workers, offering judges an innovative tool with immediate, real-world utility."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
