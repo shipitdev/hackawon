@@ -1,0 +1,278 @@
+{
+  "city": null,
+  "country": null,
+  "description": "Build a chatbot that can be plugged into any business's database and answer customers correctly. The best builders get internship offers at Ekam Apps. About us: Ekam Apps is an AI product studio in India. We build ComWise, an omni-channel conversational AI platform for WhatsApp, email and voice. This challenge takes on one of the most interesting problems in conversational AI: answering accurately from a database the bot has never seen before. The problem: Build a customer-support bot that connects to any relational database and answers customer questions from it. Your bot must: work out the tables, columns and relationships on its own give correct answers, including ones that need filters, joins or simple calculations (cheapest, totals, how many left) handle real customer messages: short, vague, typos, Hinglish, follow-ups like \"and in blue?\" hand off to a human when the answer is not in the data never make up a price, date, record or policy What we give you (at kickoff, 25 Dec, 6 PM IST) Practice data for a sample business (a furniture store chain) as an Excel file, one sheet per table Load it into your own PostgreSQL database to build and test; your API must accept a PostgreSQL connection string About 30 example customer messages with expected answers The API format your bot must follow How you are judged? Your bot is scored on hidden databases from other kinds of businesses, with different tables and column names. You will not see them in advance, so a bot tuned to the practice data will fail. We connect your bot to each hidden database and send it 100 to 200 customer messages. For each message: correct answer: +2 correct hand-off to a human when the answer is not in the data: +1 wrong or vague answer: 0 made-up fact: -3 Top 20 to 25 scorers join a 30-minute call to walk us through their code and make a small change live. What to submit (by 28 Dec, 6 PM IST)? Public GitHub repository with a README Live API endpoint (keep it running until 4 Jan) 3-minute video ex",
+  "eligibility_text": null,
+  "ends_at": "2027-01-04T19:00:00+05:30",
+  "mode": "online",
+  "organiser": "EkamApps",
+  "participants_count": 5,
+  "prize_amount": null,
+  "prize_currency": null,
+  "problem_sources": [
+    {
+      "kind": "inline",
+      "status": "parsed",
+      "text": "Build a chatbot that can be plugged into any business's database and answer customers correctly. The best builders get internship offers at Ekam Apps. About us: Ekam Apps is an AI product studio in India. We build ComWise, an omni-channel conversational AI platform for WhatsApp, email and voice. This challenge takes on one of the most interesting problems in conversational AI: answering accurately from a database the bot has never seen before. The problem: Build a customer-support bot that connects to any relational database and answers customer questions from it. Your bot must: work out the tables, columns and relationships on its own give correct answers, including ones that need filters, joins or simple calculations (cheapest, totals, how many left) handle real customer messages: short, vague, typos, Hinglish, follow-ups like \"and in blue?\" hand off to a human when the answer is not in the data never make up a price, date, record or policy What we give you (at kickoff, 25 Dec, 6 PM IST) Practice data for a sample business (a furniture store chain) as an Excel file, one sheet per table Load it into your own PostgreSQL database to build and test; your API must accept a PostgreSQL connection string About 30 example customer messages with expected answers The API format your bot must follow How you are judged? Your bot is scored on hidden databases from other kinds of businesses, with different tables and column names. You will not see them in advance, so a bot tuned to the practice data will fail. We connect your bot to each hidden database and send it 100 to 200 customer messages. For each message: correct answer: +2 correct hand-off to a human when the answer is not in the data: +1 wrong or vague answer: 0 made-up fact: -3 Top 20 to 25 scorers join a 30-minute call to walk us through their code and make a small change live. What to submit (by 28 Dec, 6 PM IST)? Public GitHub repository with a README Live API endpoint (keep it running until 4 Jan) 3-minute video explaining your approach Any language, framework, model or approach is fine. AI coding tools are allowed. Timeline: Registration: open now, closes when the build weekend ends (28 Dec, 6 PM IST). Late joiners get less time. Build weekend: 25 Dec, 6 PM to 28 Dec, 6 PM IST Live code walkthroughs: 31 Dec to 4 Jan Results and offers: 5 Jan Who can apply? Students and graduates of 2024 to 2028 batches in B.E/B.Tech, M.Tech, MCA, or B.Sc/BCA (CS/IT), with up to 1 year of work experience. Individual participation only. Prize: An internship opportunity with Ekam Apps for the top performers, working on cutting-edge AI products. Fully remote, minimum duration 4 months. Rules: Your code must be your own. AI assistants are fine; copying another participant's or a public project's code is not. Commit as you go. A repo with a single commit at the end will be flagged. Near-identical submissions are disqualified. Code freeze: no commits or changes to your live bot after 28 Dec, 6 PM IST. Later changes mean disqualification.",
+      "title": "Published problem context",
+      "url": null
+    }
+  ],
+  "projects_submitted": null,
+  "raw": {
+    "address_with_country_logo": {
+      "address": "",
+      "address_title": "event_location",
+      "addressable_id": 1870094,
+      "addressable_type": "App\\Model\\Opportunity",
+      "city": "",
+      "city_id": null,
+      "country": null,
+      "country_code": null,
+      "created_at": "2026-12-17T19:26:39+05:30",
+      "deleted_at": null,
+      "id": 1967066,
+      "lat": null,
+      "lng": null,
+      "sort_order": 1,
+      "state": "",
+      "state_code": null,
+      "updated_at": "2026-12-17T20:00:37+05:30",
+      "zip": null
+    },
+    "approved_date": "2026-12-17 20:03:07 GMT+0530",
+    "assignedTag": {
+      "tag": null
+    },
+    "details": "<p><img src=\"https://postimg.cc/MnwYxcTy\" alt=\"\" />Build a chatbot that can be plugged into any business's database and answer customers correctly. The best builders get internship offers at Ekam Apps.</p>\n<p><strong>About us:</strong><br />Ekam Apps is an AI product studio in India. We build ComWise, an omni-channel conversational AI platform for WhatsApp, email and voice. This challenge takes on one of the most interesting problems in conversational AI: answering accurately from a database the bot has never seen before.</p>\n<p><strong>The problem:</strong><br />Build a customer-support bot that connects to any relational database and answers customer questions from it. Your bot must:</p>\n<ul dir=\"ltr\">\n<li>work out the tables, columns and relationships on its own</li>\n<li>give correct answers, including ones that need filters, joins or simple calculations (cheapest, totals, how many left)</li>\n<li>handle real customer messages: short, vague, typos, Hinglish, follow-ups like \"and in blue?\"</li>\n<li>hand off to a human when the answer is not in the data</li>\n<li>never make up a price, date, record or policy</li>\n</ul>\n<p><strong>What we give you (at kickoff, 25 Dec, 6 PM IST)</strong></p>\n<ul dir=\"ltr\">\n<li>Practice data for a sample business (a furniture store chain) as an Excel file, one sheet per table</li>\n<li>Load it into your own PostgreSQL database to build and test; your API must accept a PostgreSQL connection string</li>\n<li>About 30 example customer messages with expected answers</li>\n<li>The API format your bot must follow</li>\n</ul>\n<p><strong>How you are judged?</strong><br />Your bot is scored on hidden databases from other kinds of businesses, with different tables and column names. You will not see them in advance, so a bot tuned to the practice data will fail.<br />We connect your bot to each hidden database and send it 100 to 200 customer messages. For each message:</p>\n<ul dir=\"ltr\">\n<li>correct answer: +2</li>\n<li>correct hand-off to a human when the answer is not in the data: +1</li>\n<li>wrong or vague answer: 0</li>\n<li>made-up fact: -3</li>\n</ul>\n<p>Top 20 to 25 scorers join a 30-minute call to walk us through their code and make a small change live.</p>\n<p><strong>What to submit (by 28 Dec, 6 PM IST)?</strong></p>\n<ul dir=\"ltr\">\n<li>Public GitHub repository with a README</li>\n<li>Live API endpoint (keep it running until 4 Jan)</li>\n<li>3-minute video explaining your approach</li>\n</ul>\n<p>Any language, framework, model or approach is fine. AI coding tools are allowed.</p>\n<p><strong>Timeline:</strong></p>\n<ul dir=\"ltr\">\n<li>Registration: open now, closes when the build weekend ends (28 Dec, 6 PM IST). Late joiners get less time.</li>\n<li>Build weekend: 25 Dec, 6 PM to 28 Dec, 6 PM IST</li>\n<li>Live code walkthroughs: 31 Dec to 4 Jan</li>\n<li>Results and offers: 5 Jan</li>\n</ul>\n<p><strong>Who can apply?</strong><br />Students and graduates of 2024 to 2028 batches in B.E/B.Tech, M.Tech, MCA, or B.Sc/BCA (CS/IT), with up to 1 year of work experience. Individual participation only.</p>\n<p><strong>Prize:</strong><br />An internship opportunity with Ekam Apps for the top performers, working on cutting-edge AI products. Fully remote, minimum duration 4 months.</p>\n<p><strong>Rules:</strong></p>\n<ul dir=\"ltr\">\n<li>Your code must be your own. AI assistants are fine; copying another participant's or a public project's code is not.</li>\n<li>Commit as you go. A repo with a single commit at the end will be flagged.</li>\n<li>Near-identical submissions are disqualified.</li>\n<li>Code freeze: no commits or changes to your live bot after 28 Dec, 6 PM IST. Later changes mean disqualification.</li>\n</ul>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "end_date": "2027-01-04T19:00:00+05:30",
+    "festival": null,
+    "filters": [
+      {
+        "domain_id": 0,
+        "file_name": "engineering",
+        "icon_url": "https://d8it4huxumps7.cloudfront.net/images/icons/color_icons/engineering.svg",
+        "id": 422,
+        "name": "Engineering Students",
+        "subtype": null,
+        "type": "eligible"
+      },
+      {
+        "domain_id": 0,
+        "file_name": "postgraduate",
+        "icon_url": "https://d8it4huxumps7.cloudfront.net/images/icons/color_icons/postgraduate.svg",
+        "id": 424,
+        "name": "Postgraduate",
+        "subtype": null,
+        "type": "eligible"
+      },
+      {
+        "domain_id": 0,
+        "file_name": "undergraduate",
+        "icon_url": "https://d8it4huxumps7.cloudfront.net/images/icons/color_icons/undergraduate.svg",
+        "id": 426,
+        "name": "Undergraduate",
+        "subtype": null,
+        "type": "eligible"
+      },
+      {
+        "domain_id": 0,
+        "file_name": "fresher",
+        "icon_url": "https://d8it4huxumps7.cloudfront.net/images/icons/color_icons/fresher.svg",
+        "id": 679,
+        "name": "Fresher",
+        "subtype": null,
+        "type": "eligible"
+      },
+      {
+        "domain_id": 0,
+        "file_name": null,
+        "icon_url": "https://d8it4huxumps7.cloudfront.net/images/icons/color_icons/.svg",
+        "id": 4025,
+        "name": "Arts, Commerce, Sciences & Others",
+        "subtype": null,
+        "type": "eligible"
+      }
+    ],
+    "id": 1870094,
+    "isPaid": false,
+    "locations": [],
+    "logoUrl2": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23e54fd82e7_80fd7509-3012-4a32-901d-5475724c0cf9.png",
+    "opportunity_config": {
+      "banner_config": "{\"color\":\"color-bg5\",\"text\":\"Ekam AI Build Sprint: Chatbot Accuracy Challenge\",\"type\":5,\"banner_data\":[3]}",
+      "id": 1576425,
+      "opportunity_id": 1870094,
+      "show_impressions": 1,
+      "show_region": 1,
+      "show_registrations_count": 1,
+      "show_team_size": 1
+    },
+    "organisation": {
+      "id": 1717785,
+      "logoUrl": "",
+      "logoUrl2": "",
+      "name": "EkamApps",
+      "official_email_domains": null,
+      "public_url": "c/ekamapps-1717785",
+      "show_evaluator_login_link": false,
+      "tier": null
+    },
+    "organization_id": 1717785,
+    "payment_services": [],
+    "prizes": [],
+    "public_url": "hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
+    "region": "online",
+    "registerCount": 5,
+    "regnRequirements": {
+      "eligibility": "{\"sector\":[\"students\",\"fresher\"],\"engineering\":[\"allCourses\",{\"course\":\"btech\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":4},{\"course\":\"mtech\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":2},{\"course\":\"integrated\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":5},{\"course\":\"engOthers\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3},{\"course\":\"bca\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3},{\"course\":\"mca\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":2},{\"course\":\"mca1\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3},{\"course\":\"mcm\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":2},{\"course\":\"phdEng\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":5},{\"course\":\"diploma\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":0}],\"bSchools\":[],\"arts\":[{\"course\":\"bsc\",\"type\":\"arts\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3}],\"medicine\":[],\"law\":[],\"others\":[\"all\"],\"experience\":[\"all\"],\"studentPassoutYearsSelected\":[2028,2027],\"fresherPassoutYearsSelected\":[\"all\"],\"schoolFilteredClasses\":[\"all\"],\"minMarks\":{\"high_school_perc\":0,\"high_school_cgpa\":0},\"locations\":[],\"location_type\":\"all\",\"professionalEligibility\":null,\"fresherEligibility\":{\"engineering\":[\"allCourses\",{\"course\":\"btech\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":4},{\"course\":\"mtech\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":2},{\"course\":\"integrated\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":5},{\"course\":\"engOthers\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3},{\"course\":\"bca\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3},{\"course\":\"mca\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":2},{\"course\":\"mca1\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3},{\"course\":\"mcm\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":2},{\"course\":\"phdEng\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":5},{\"course\":\"diploma\",\"type\":\"engineering\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":0}],\"bSchools\":[],\"arts\":[{\"course\":\"bsc\",\"type\":\"arts\",\"programme\":[\"all\"],\"passoutYear\":[\"all\"],\"specialization\":[\"all\"],\"duration\":3}],\"medicine\":[],\"law\":[]}}",
+      "end_regn_dt": "2026-12-28T18:00:00+05:30",
+      "max_team_size": 1,
+      "min_team_size": 1,
+      "opportunity_id": 1870094,
+      "reg_status": "STARTED",
+      "remain_days": "10 days left",
+      "remainingDaysArray": {
+        "durations": 10,
+        "text": " days left"
+      },
+      "remaining_time": 915796,
+      "show_deadline": 1,
+      "start_regn_dt": "2026-12-17T00:00:00+05:30",
+      "work_location_type": "city"
+    },
+    "regn_open": 1,
+    "required_skills": [
+      {
+        "id": 643530,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1870094,
+          "id": 7263838,
+          "subject_id": 643530
+        },
+        "skill": "Conversational AI",
+        "skill_name": "Conversational AI"
+      },
+      {
+        "id": 645953,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1870094,
+          "id": 7263839,
+          "subject_id": 645953
+        },
+        "skill": "Database Querying",
+        "skill_name": "Database Querying"
+      },
+      {
+        "id": 647405,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1870094,
+          "id": 7263840,
+          "subject_id": 647405
+        },
+        "skill": "SQL",
+        "skill_name": "SQL"
+      },
+      {
+        "id": 645580,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1870094,
+          "id": 7263828,
+          "subject_id": 645580
+        },
+        "skill": "Artificial Intelligence (AI)",
+        "skill_name": "Artificial Intelligence (AI)"
+      },
+      {
+        "id": 643423,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1870094,
+          "id": 7263829,
+          "subject_id": 643423
+        },
+        "skill": "Chatbot Development",
+        "skill_name": "Chatbot Development"
+      },
+      {
+        "id": 1373,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1870094,
+          "id": 7263830,
+          "subject_id": 1373
+        },
+        "skill": "Problem Solving",
+        "skill_name": "Problem Solving"
+      },
+      {
+        "id": 643226,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1870094,
+          "id": 7263841,
+          "subject_id": 643226
+        },
+        "skill": "API Development (REST)",
+        "skill_name": "API Development (REST)"
+      },
+      {
+        "id": 644454,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1870094,
+          "id": 7263842,
+          "subject_id": 644454
+        },
+        "skill": "Natural Language Processing (NLP)",
+        "skill_name": "Natural Language Processing (NLP)"
+      }
+    ],
+    "seo_url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
+    "short_id": "DtuJLSc",
+    "short_url": "https://unstop.com/o/DtuJLSc",
+    "source": null,
+    "status": "LIVE",
+    "subtype": "online_coding_challenge",
+    "tags": [],
+    "thumb": null,
+    "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+    "type": "hackathons",
+    "updated_at": "2026-12-17T20:31:47+05:30",
+    "viewsCount": 3060,
+    "visibility": "public",
+    "workfunction": [
+      {
+        "batch_id": 11,
+        "created_at": "2026-04-09T00:17:10+05:30",
+        "description": "",
+        "id": 2107,
+        "name": "AI Engineering",
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1870094,
+          "id": 7263843,
+          "subject_id": 2107
+        },
+        "updated_at": "2026-04-09T00:17:10+05:30",
+        "work_function_name": null
+      }
+    ]
+  },
+  "reg_deadline": "2026-12-28T18:00:00+05:30",
+  "reg_opens_at": "2026-12-17T00:00:00+05:30",
+  "source": "unstop",
+  "source_id": "1870094",
+  "sponsors": [],
+  "starts_at": null,
+  "tagline": null,
+  "team_max": 1,
+  "team_min": 1,
+  "themes": [],
+  "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+  "tracks": [],
+  "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094"
+}
