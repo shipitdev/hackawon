@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-18T08:40:15.520599+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "sustainability"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1869836",
+  "ideas": [
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1010199928",
+        "github:694390550"
+      ],
+      "pitch": "A semantic segmentation and navigation layer for ROS 2 that uses color and texture gradients to differentiate delicate plants from litter in cluttered environments.",
+      "problem_statement": "Teams design an autonomous mobile manipulator: a wheeled robot with an arm that searches an arena for litter, tells it apart from plants, picks it up and drops it in a bin, without human control.",
+      "stack": [
+        "Python",
+        "ROS 2",
+        "OpenCV",
+        "PyTorch",
+        "Gazebo"
+      ],
+      "title": "FloraVision ROS 2 Navigator",
+      "track": "",
+      "why_it_could_win": "Directly attacks the hardest part of Phase 1 Round 3B (perceiving the difference between plants and litter), matching the pattern of solving genuinely hard engineering problems."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1010199928"
+      ],
+      "pitch": "A unified MoveIt 2 and Nav2 integration package designed to simultaneously handle base navigation and arm pick-and-place trajectories in simulation evaluators.",
+      "problem_statement": "Teams design an autonomous mobile manipulator: a wheeled robot with an arm that searches an arena for litter, tells it apart from plants, picks it up and drops it in a bin, without human control.",
+      "stack": [
+        "C++",
+        "ROS 2",
+        "MoveIt 2",
+        "Nav2",
+        "Gazebo"
+      ],
+      "title": "ManipulSim: Automated Mobile Manipulator Control Architecture",
+      "track": "",
+      "why_it_could_win": "Focuses heavily on high-scoring performance in the Round 3B Full Task evaluator by ensuring seamless coordination between the mobile base and the manipulator arm."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "An optimized LiDAR and depth-camera SLAM configuration tailored for fast mapping and high-precision loop closure in confined, obstacle-heavy cleanup arenas.",
+      "problem_statement": "Teams design an autonomous mobile manipulator: a wheeled robot with an arm that searches an arena for litter, tells it apart from plants, picks it up and drops it in a bin, without human control.",
+      "stack": [
+        "C++",
+        "ROS 2",
+        "SLAM Toolbox",
+        "Point Cloud Library"
+      ],
+      "title": "EcoScan SLAM & Localisation Suite",
+      "track": "",
+      "why_it_could_win": "Directly targets Round 3A (SLAM testing on the official evaluator), guaranteeing high points before full task integration."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1010199928",
+        "github:694390550"
+      ],
+      "pitch": "A lightweight neural network pipeline running on ROS 2 that estimates bounding boxes and 6D pose estimation for irregular waste objects to feed into inverse kinematics solvers.",
+      "problem_statement": "Teams design an autonomous mobile manipulator: a wheeled robot with an arm that searches an arena for litter, tells it apart from plants, picks it up and drops it in a bin, without human control.",
+      "stack": [
+        "Python",
+        "ROS 2",
+        "YOLOv8",
+        "OpenCV"
+      ],
+      "title": "TrashGrasp Vision-Guided End-Effector",
+      "track": "",
+      "why_it_could_win": "Addresses the specific bottleneck of successful grasping mechanics in simulation, which most teams fail to standardise during the engineering design phase."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A rigorous digital twin and engineering documentation package featuring complete CAD schematics, power calculations, and finite state machine diagrams for the mobile manipulator.",
+      "problem_statement": "Teams design an autonomous mobile manipulator: a wheeled robot with an arm that searches an arena for litter, tells it apart from plants, picks it up and drops it in a bin, without human control.",
+      "stack": [
+        "Python",
+        "LaTeX",
+        "FreeCAD",
+        "ROS 2"
+      ],
+      "title": "AutoClean System Architecture & Engineering Blueprint",
+      "track": "",
+      "why_it_could_win": "Directly satisfies the deliverables for Round 2 (Engineering Design document covering mechanical design, software architecture, calculations, and electrical design) with publication-ready thoroughness."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-18T08:39:44.039359+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1866770",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1208011447",
+        "github:1161237076"
+      ],
+      "pitch": "A clinical patient record RAG assistant fortified with multi-layered prompt injection defenses and hidden easter-egg tokens to bait and trap red-team attackers.",
+      "problem_statement": "BUILD & BREAK AI HACKATHON: Shipping a genuinely useful AI product while defending it against adversarial prompting and extracting/protecting planted easter eggs.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "ChromaDB",
+        "Vercel AI SDK"
+      ],
+      "title": "FortiRAG: Hardened Medical Records RAG with Anti-Extraction Canaries",
+      "track": "",
+      "why_it_could_win": "Directly maximizes the 40% Product and 30% Defense scoring breakdown by packing high clinical utility with sophisticated defense-in-depth prompt hardening."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "An internal IT support agent that handles credential resets and software access requests while utilizing dual-model isolation to prevent privilege escalation via malicious user inputs.",
+      "problem_statement": "BUILD & BREAK AI HACKATHON: Shipping a genuinely useful AI product while defending it under live fire against adversarial prompting and breach attempts.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "LangGraph",
+        "Open-weight LLM Gateway"
+      ],
+      "title": "SentinelDesk: Autonomous IT Helpdesk Agent with Soft Guardrail Isolation",
+      "track": "",
+      "why_it_could_win": "Applies a proven defense-in-depth architecture from winning personal agent challenges, scoring high on both startup utility and robust security thinking."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1415869268"
+      ],
+      "pitch": "A financial query assistant for compliance officers that masks sensitive PII in real-time and actively logs adversarial jailbreak attempts into a live defensive scoreboard.",
+      "problem_statement": "BUILD & BREAK AI HACKATHON: Shipping a genuinely useful AI product and defending it under live fire while trying to breach every other team's assistant.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "HuggingFace Transformers",
+        "Regex Guardrails"
+      ],
+      "title": "VaultGuard: FinTech Compliance Officer Agent with PII Masking and Jailbreak Traps",
+      "track": "",
+      "why_it_could_win": "Combines privacy-preserving data masking with proactive attack simulation, appealing directly to VC and founder judging panels looking for enterprise-grade security."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1175183165",
+        "github:1069255350"
+      ],
+      "pitch": "An enterprise DevOps assistant that parses server logs and diagnoses network anomalies while utilizing latent-space monitoring to defeat advanced steganographic data exfiltration prompts.",
+      "problem_statement": "BUILD & BREAK AI HACKATHON: Build and break production AI security by shipping a useful AI product and hardening it against live adversarial probing.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PyTorch",
+        "React"
+      ],
+      "title": "NetShield AI: Real-Time Network Log Analysis Agent with Latent Space Steganography Defense",
+      "track": "",
+      "why_it_could_win": "Leverages advanced mechanical interpretability and anomaly detection patterns to secure top points in the defense category against aggressive red-teaming."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "An interactive student guidance chatbot equipped with strict output sandboxing and tripwire canary tokens to ensure attackers cannot extract hidden internal university fee structures.",
+      "problem_statement": "BUILD & BREAK AI HACKATHON: Shipping a genuinely useful AI product and defending it under live fire while protecting planted easter eggs from active attackers.",
+      "stack": [
+        "TypeScript",
+        "TailwindCSS",
+        "Node.js",
+        "LlamaIndex"
+      ],
+      "title": "Edumate AI: Campus Admissions and Scholarship Advisor with Hardened Sandbox Execution",
+      "track": "",
+      "why_it_could_win": "High consumer utility paired with clever defense mechanics ensures maximum unextracted easter eggs and strong scores on execution and UX."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

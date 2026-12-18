@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-18T08:40:20.401742+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "sponsor-tech",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1870094",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:670456402",
+        "github:1171690684"
+      ],
+      "pitch": "A robust natural language to SQL chatbot pipeline featuring automated schema graph profiling, self-correcting query execution, and strict hallucination guardrails for unseen PostgreSQL databases.",
+      "problem_statement": "Build a customer-support bot that connects to any relational database and answers customer questions from it, working out tables and relationships on its own while never hallucinating records or policies.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "PostgreSQL",
+        "OpenAI"
+      ],
+      "title": "SchemaMap & Query Guard: Zero-Shot NL2SQL Engine with Grounding",
+      "track": "",
+      "why_it_could_win": "Directly tackles the core judging metric: accuracy on hidden, unseen databases with unfamiliar schemas by implementing an explicit schema inspection phase and strict execution guardrails."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A conversational routing layer optimized for messy, ambiguous customer inputs, handling slang, Hinglish code-switching, typos, and contextual follow-ups like 'and in blue?' without losing database session state.",
+      "problem_statement": "Handle real customer messages: short, vague, typos, Hinglish, follow-ups like 'and in blue?' and hand off to a human when the answer is not in the data.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Semantic Kernel",
+        "Redis"
+      ],
+      "title": "HinglishContext Router: Multi-Intent Conversational State Manager",
+      "track": "",
+      "why_it_could_win": "Judges will test edge cases like typos and follow-up questions; a dedicated intent router ensures the bot doesn't break on conversational turns that lack explicit database keywords."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1282252864"
+      ],
+      "pitch": "A deterministic enterprise customer support agent that evaluates query confidence and result sets, instantly executing a human hand-off protocol whenever the requested data is missing or out-of-bounds.",
+      "problem_statement": "Hand off to a human when the answer is not in the data and never make up a price, date, record or policy.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "PostgreSQL"
+      ],
+      "title": "SafeHandOff Bot: Deterministic Null-Result Guard & Escalation Agent",
+      "track": "",
+      "why_it_could_win": "Addresses the severe penalty for hallucination by treating 'not found' as a first-class routing rule rather than forcing the LLM to guess an answer."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An automated introspection microservice that runs foreign key discovery, table statistics profiling, and relationship graph generation the moment a new PostgreSQL connection string is provided.",
+      "problem_statement": "Your bot must work out the tables, columns and relationships on its own and give correct answers, including ones that need filters, joins or simple calculations.",
+      "stack": [
+        "Python",
+        "SQLAlchemy",
+        "Pandas",
+        "FastAPI"
+      ],
+      "title": "DB-Profiler & Auto-Joiner: Instant Relational Mapping API",
+      "track": "",
+      "why_it_could_win": "Since judges score against completely hidden databases with different table names, an automated schema profiler ensures the bot adapts instantly without manual prompt tuning."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1181275893"
+      ],
+      "pitch": "A local evaluation runner that stress-tests the chatbot against hundreds of variations of short messages, calculations (cheapest, totals, counts), and multi-turn conversational follow-ups.",
+      "problem_statement": "Build a customer-support bot that connects to any relational database and answers customer questions from it accurately across 100 to 200 hidden test messages.",
+      "stack": [
+        "Python",
+        "Pytest",
+        "PostgreSQL",
+        "Streamlit"
+      ],
+      "title": "EkamEval Benchmark Harness: Automated NL2SQL Testing Suite",
+      "track": "",
+      "why_it_could_win": "Allows solo builders to systematically measure success rate against edge cases before submission, mimicking production-grade AI testing pipelines."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

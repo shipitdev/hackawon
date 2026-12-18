@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-18T08:38:49.988534+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1844726",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1423778544"
+      ],
+      "pitch": "An AI-powered workflow automation agent that ingests messy project backlog items, automatically maps them into structured execution steps, and updates tracking tools without manual friction.",
+      "problem_statement": "AI / Workflow Automation",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "TypeScript"
+      ],
+      "title": "AutoSprint Workflow Bot",
+      "track": "",
+      "why_it_could_win": "Directly targets the hackathon's core motto of finding a task worth automating, featuring a polished live demo showing real task creation and execution mapping."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1207207353"
+      ],
+      "pitch": "An automated pipeline that converts complex engineering design documents and unstructured SOP PDFs into executable workflow scripts and test definitions.",
+      "problem_statement": "AI / Workflow Automation",
+      "stack": [
+        "Python",
+        "Embeddings",
+        "FastAPI",
+        "React"
+      ],
+      "title": "DocuFlow AI",
+      "track": "",
+      "why_it_could_win": "Solves a tedious real-world problem faced by academic and corporate engineering departments alike, matching the automation theme cleanly."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181275893"
+      ],
+      "pitch": "An automated QA agent that spins up ephemeral code test routes, navigates user journeys inside a freshly deployed app instance, and reports broken UI elements before merging.",
+      "problem_statement": "AI / Workflow Automation",
+      "stack": [
+        "TypeScript",
+        "Playwright",
+        "OpenAI API",
+        "Docker"
+      ],
+      "title": "StagingAgent Q-Labs",
+      "track": "",
+      "why_it_could_win": "Delivers genuine technical depth and a high-impact live demo that immediately impresses judges looking for robust engineering solutions."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A training-free, self-improving semantic router that routes incoming unstructured user requests to specialized automation micro-agents with low latency and high accuracy.",
+      "problem_statement": "AI / Workflow Automation",
+      "stack": [
+        "Python",
+        "Semantic Router",
+        "Qwen",
+        "FastAPI"
+      ],
+      "title": "SmartRoute Semantic Dispatch",
+      "track": "",
+      "why_it_could_win": "Features clever optimization algorithms and measurable cost-efficiency improvements that appeal directly to technical judges."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1339696654"
+      ],
+      "pitch": "A unified campus administrative process automator that handles event registrations, venue allocation conflicts, and approval workflows seamlessly using structured AI state machines.",
+      "problem_statement": "AI / Workflow Automation",
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "LangChain",
+        "PostgreSQL"
+      ],
+      "title": "Campus Automation Assistant",
+      "track": "",
+      "why_it_could_win": "Solves an organizational pain point felt directly by college event organizers and committee members present at the venue."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

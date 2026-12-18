@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-18T08:39:18.133898+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1861107",
+  "ideas": [
+    {
+      "build_hours": 12,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An AI-powered client brief analyzer that automatically highlights hidden operational holes, missing parameters, and edge cases before a developer starts coding.",
+      "problem_statement": "ShipFast: What the Client Forgot to Mention - Handling ambiguous client briefs with missing operational details.",
+      "stack": [
+        "TypeScript",
+        "FastAPI",
+        "LangGraph",
+        "TailwindCSS"
+      ],
+      "title": "BriefStressTest: Ambiguity Auditor for Client Incomplete Specs",
+      "track": "",
+      "why_it_could_win": "Directly attacks the core thesis of the hackathon by automating the exact skill judges are looking for: spotting hidden real-world edge cases in incomplete requirements."
+    },
+    {
+      "build_hours": 14,
+      "inspired_by": [
+        "github:1423778544",
+        "github:1351321536"
+      ],
+      "pitch": "A self-healing runner wrapper that intercepts runtime exceptions, diagnoses root causes using local context logs, and automatically patches flaky API calls during rapid prototyping.",
+      "problem_statement": "ShipFast: What the Client Forgot to Mention - Building a functional prototype that handles realistic failure cases under extreme time constraints.",
+      "stack": [
+        "TypeScript",
+        "Claude Code",
+        "Python"
+      ],
+      "title": "AgentOpsGuard: Autonomous Failure Recovery for 15-Hour Sprints",
+      "track": "",
+      "why_it_could_win": "Leverages agentic coding workflows to ensure the prototype does not break during the live stress-test demonstration."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [],
+      "pitch": "A rapid documentation pipeline that records live application state, logs simulated failure-case stress tests, and formats them directly into a professional Word document submission.",
+      "problem_statement": "ShipFast: What the Client Forgot to Mention - Submitting a Word document containing repository links, 90-second demo details, and edge case breakdowns.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pandoc"
+      ],
+      "title": "EdgeCaseDoc: Automated 3-Page Submission & Stress-Test Generator",
+      "track": "",
+      "why_it_could_win": "Solves the submission bottleneck in a 15-hour sprint, ensuring teams present a pristine, professional final deliverable without wasting last-minute hours formatting documents."
+    },
+    {
+      "build_hours": 13,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "A testing utility that simulates unpredictable client feedback loops, injecting vague requirements mid-sprint to test how resilient an application's architecture is to scope changes.",
+      "problem_statement": "ShipFast: What the Client Forgot to Mention - Zero hand-holding and ambiguous client briefs with hidden operational details.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "OpenAI API"
+      ],
+      "title": "MockClient: Real-Time Ambiguity Injector and Stress Tester",
+      "track": "",
+      "why_it_could_win": "Demonstrates advanced software engineering resilience by showing judges how the prototype gracefully adapts to sudden changes in requirements."
+    },
+    {
+      "build_hours": 11,
+      "inspired_by": [
+        "github:1207207353"
+      ],
+      "pitch": "An automated schema and state integrity validator that checks edge cases like missing database migrations, null pointer exceptions, and concurrent state corruption under load.",
+      "problem_statement": "ShipFast: What the Client Forgot to Mention - Proving the prototype won't break under pressure during live stress-tests.",
+      "stack": [
+        "Python",
+        "MariaDB",
+        "SQLAlchemy"
+      ],
+      "title": "SprintSchema: Zero-Config Database & State Validator",
+      "track": "",
+      "why_it_could_win": "Proves deep technical rigor and defensive engineering, satisfying judges who prioritize robust backend reliability over superficial UI wrappers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

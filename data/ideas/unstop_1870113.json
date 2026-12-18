@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-18T08:40:24.277861+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1870113",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1282252864",
+        "github:1181028879"
+      ],
+      "pitch": "A visual BPMN-orchestrated multi-agent workflow builder with human-in-the-loop governance specifically designed for enterprise compliance tasks.",
+      "problem_statement": "Agentic AI track",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "React",
+        "Bpmn-js"
+      ],
+      "title": "AgentFlow BPMN",
+      "track": "Agentic AI",
+      "why_it_could_win": "Leverages the Agentic AI track focus while incorporating complex workflow orchestration similar to winning UiPath AgentHack projects, appealing directly to enterprise judges."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A training-free, self-improving semantic router using kNN over an exemplar index with LLM-judge writeback to dynamically route prompts across heterogeneous LLMs at half the cost.",
+      "problem_statement": "Agentic AI track",
+      "stack": [
+        "Python",
+        "Superlinked",
+        "Qwen",
+        "FastAPI"
+      ],
+      "title": "SemanticRoute Engine",
+      "track": "Agentic AI",
+      "why_it_could_win": "Directly targets LLM cost-efficiency and performance routing, mirroring the exact technical architecture that won the Superlinked x Qwen Hackathon."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An engineering team lifecycle intelligence platform that automatically captures codebase context, architecture decisions, and tribal knowledge before developers leave and delivers it during onboarding.",
+      "problem_statement": "Full-Stack Product Engineering track",
+      "stack": [
+        "Python",
+        "Chroma",
+        "FastAPI",
+        "LangGraph",
+        "Next.js"
+      ],
+      "title": "DevLifecycle Intel",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Solves a painful developer and engineering management problem that judges personally experience daily, following the exact formula of the Northeastern AI Hackathon winner."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An interactive data profiling full-stack application that performs automated EDA, evaluates data integrity ratings, and provides an OSS LLM-powered assistant to query data quality metrics.",
+      "problem_statement": "Full-Stack Product Engineering track",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Streamlit",
+        "FastAPI",
+        "OpenAI API"
+      ],
+      "title": "AutoSchema DataVeritas",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Combines robust data engineering with an intuitive full-stack dashboard, matching the runner-up pattern from DataVeritas for practical enterprise utility."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1207207353"
+      ],
+      "pitch": "An automatic embedding and RAG toolkit native to MariaDB that streamlines document ingestion, chunking, and vector indexing for full-stack applications.",
+      "problem_statement": "Full-Stack Product Engineering track",
+      "stack": [
+        "Python",
+        "MariaDB",
+        "Embeddings",
+        "FastAPI"
+      ],
+      "title": "AutoRAG Toolkit for MariaDB",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Provides ready-to-use infrastructure tooling for developers, aligning with winning database-native toolkit patterns from recent database hackathons."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
