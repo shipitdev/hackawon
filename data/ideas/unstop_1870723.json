@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-19T08:21:46.615194+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1870723",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1423778544",
+        "github:1138792186"
+      ],
+      "pitch": "An AI agent skill that parses messy client feedback, groups duplicates, links comments to a checklist, and explicitly flags contradictory requests for human clarification.",
+      "problem_statement": "Imagine a designer sorting through 37 client comments. Your tool groups duplicates and turns the feedback into a checklist linked to the original comments. Now the client says Remove pricing in one message and Move pricing to the top in another. Does your tool quietly pick one? Or does it flag the conflict and draft the one question the designer needs to ask?",
+      "stack": [
+        "TypeScript",
+        "Claude API",
+        "Agent Skill",
+        "MCP server"
+      ],
+      "title": "FeedbackConflictResolver Agent Skill",
+      "track": "",
+      "why_it_could_win": "Directly implements the exact scenario described in the challenge brief, showing it works twice with messy, contradictory inputs, perfectly matching what the Atypikal studio judges are looking for."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "An n8n automation workflow that scans overdue invoices, drafts polite reminder emails with context, and holds them in a review queue before anything goes out.",
+      "problem_statement": "I have three overdue invoices. Find me an n8n workflow that drafts the reminders and lets me check them before anything goes out.",
+      "stack": [
+        "n8n",
+        "Node.js",
+        "OpenAI API",
+        "Stripe API"
+      ],
+      "title": "InvoiceChaser n8n Workflow",
+      "track": "",
+      "why_it_could_win": "Solves an immediately relatable administrative headache for freelancers and small agency owners, making it extremely easy for judges to understand and value instantly."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1351321536",
+        "github:1138792186"
+      ],
+      "pitch": "An MCP server that connects directly to Cursor or Claude Desktop to automatically catch missing disclosures and broken formatting in client contracts before export.",
+      "problem_statement": "A small tool that catches one costly mistake can win. Turn a recurring manual review process into an Agent Skill, MCP server or n8n workflow.",
+      "stack": [
+        "TypeScript",
+        "MCP SDK",
+        "Python",
+        "FastAPI"
+      ],
+      "title": "DocuClean MCP Server",
+      "track": "",
+      "why_it_could_win": "Leverages the hot MCP ecosystem (similar to top Cursor hackathon entries) and solves a high-stakes professional error that judges fear making themselves."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated AI agent skill that reviews messy weekly pull requests and commit messages, summarising them into clean stakeholder changelogs without manual editing.",
+      "problem_statement": "What did you do by hand last week that you’ll have to do all over again on Monday? Turn it into an Agent Skill, MCP server or n8n workflow someone else can use.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "GitHub API",
+        "Agent Skill"
+      ],
+      "title": "CommitDigest Agent Skill",
+      "track": "",
+      "why_it_could_win": "Targets a universally loathed developer chore, mirroring the engineering lifecycle intelligence patterns of recent hackathon winners."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "An n8n workflow that ingests messy photos and PDFs of receipts, extracts tax categories, flags missing receipts, and populates accounting software.",
+      "problem_statement": "What did you do by hand last week that you’ll have to do all over again on Monday? Turn it into an Agent Skill, MCP server or n8n workflow someone else can use.",
+      "stack": [
+        "n8n",
+        "Tesseract OCR",
+        "OpenAI Vision API",
+        "Google Sheets API"
+      ],
+      "title": "ReceiptSort n8n Expense Tagger",
+      "track": "",
+      "why_it_could_win": "Extremely practical, highly demonstrable live with messy inputs during the second run, scoring high on utility for the WEFARO creator marketplace."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

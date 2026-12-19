@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-19T08:21:54.899502+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1871073",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A decentralized local-first file compilation and compute offloading network utilizing idle club members' laptops over peer-to-peer WebRTC connections.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "WebRTC",
+        "Rust",
+        "Node.js"
+      ],
+      "title": "OpenPeerCompute",
+      "track": "",
+      "why_it_could_win": "Targeting the open-source community focus of JODC, this project showcases deep systems engineering skill and clean GitHub execution rather than just another wrapper API."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An interactive AST-powered visualizer that turns complex multi-branch open-source repositories into animated, story-driven architectural timelines.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Tree-sitter",
+        "React",
+        "D3.js"
+      ],
+      "title": "GitHistoryTimeline",
+      "track": "",
+      "why_it_could_win": "JODC emphasizes open-source shipping and clean code; a tool built specifically to analyze and appreciate open-source contribution patterns directly appeals to reviewing club members."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1192028384",
+        "github:1329458499"
+      ],
+      "pitch": "A local RAG-powered automated release note and documentation generator that monitors club GitHub organizations and drafts concise digest updates.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "GitHub API"
+      ],
+      "title": "CampusPulse AI",
+      "track": "",
+      "why_it_could_win": "Directly benefits the organizing communities (JODC, CICE, GDG 128) by solving a real workflow bottleneck for maintainers managing active student repos."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1431462057"
+      ],
+      "pitch": "Turn physical club hardware inventories or makerspace components into a searchable vector database via smartphone snapshot and zero-shot object detection.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "YOLOv8",
+        "ChromaDB",
+        "FastAPI",
+        "React"
+      ],
+      "title": "RoomCanvas DB",
+      "track": "",
+      "why_it_could_win": "Leverages computer vision for a surprising, highly functional real-world utility that easily passes the originality and execution criteria."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1283554494"
+      ],
+      "pitch": "A route and resource optimizer for campus delivery runners and club event material transport, calculating real-time carbon offsets and optimal transit paths.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Leaflet.js",
+        "Next.js",
+        "TailwindCSS"
+      ],
+      "title": "EcoLogistics Campus",
+      "track": "",
+      "why_it_could_win": "Delivers concrete measurable impact with clear environmental metrics that appeal strongly to judges looking for useful, surprising real-world utility."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

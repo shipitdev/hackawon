@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-19T08:21:10.125331+00:00",
+  "grounding": {
+    "domains": [
+      "healthtech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "devfolio:77e6c4f6d9d54ce6beb8da79fd86f784",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1199751414"
+      ],
+      "pitch": "A privacy-preserving clinical data federation agent designed to map decentralized hospital databases for global health researchers.",
+      "problem_statement": "What if your next idea could change the way we approach healthcare?",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Next.js",
+        "Docker",
+        "Kubernetes"
+      ],
+      "title": "Atlas Research Federated Agent",
+      "track": "Research Opportunity with Med4All Atlas",
+      "why_it_could_win": "Directly targets the primary sponsor track (Research Opportunity with Med4All Atlas) by solving data interoperability, which is a major bottleneck for clinical researchers."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1185527998"
+      ],
+      "pitch": "A rapid contactless triage tool using computer vision for heart rate sensing and instant multi-language symptom pre-screening.",
+      "problem_statement": "What if your next idea could change the way we approach healthcare?",
+      "stack": [
+        "JavaScript",
+        "OpenCV",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "MediScan rPPG Triage",
+      "track": "Research Opportunity with Med4All Atlas",
+      "why_it_could_win": "Employs a live-working demo with OpenCV and rPPG sensor technology, replicating a proven hackathon-winning architecture that judges can test instantly on their own webcams."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:925972165"
+      ],
+      "pitch": "A local LLM clinical report generator that processes unstructured emergency room notes into structured summaries without sending PHI to third-party servers.",
+      "problem_statement": "What if your next idea could change the way we approach healthcare?",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Llama 3.3",
+        "Ollama"
+      ],
+      "title": "AcuteReport Local GenAI",
+      "track": "Research Opportunity with Med4All Atlas",
+      "why_it_could_win": "Addresses data privacy compliance in medicine head-on by running entirely locally, appealing strongly to clinical researchers worried about HIPAA and data leakage."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1182199849"
+      ],
+      "pitch": "An interactive browser-based clinical training simulator leveraging pose detection for real-time camera-based CPR coaching and automated rubric scoring.",
+      "problem_statement": "What if your next idea could change the way we approach healthcare?",
+      "stack": [
+        "TypeScript",
+        "MediaPipe",
+        "Next.js",
+        "Gemini API"
+      ],
+      "title": "Clinical Simulation CPR Coach",
+      "track": "Research Opportunity with Med4All Atlas",
+      "why_it_could_win": "Combines computer vision with automated medical scoring, delivering an engaging, high-energy live demonstration that stands out among text-heavy healthcare pitches."
+    },
+    {
+      "build_hours": 34,
+      "inspired_by": [
+        "github:1353074073"
+      ],
+      "pitch": "A multi-agent AI system that audits automated insurance prior-authorization decisions in clinical workflows to flag algorithmic healthcare bias.",
+      "problem_statement": "What if your next idea could change the way we approach healthcare?",
+      "stack": [
+        "Python",
+        "Google GenAI SDK",
+        "FastAPI",
+        "Streamlit"
+      ],
+      "title": "ClaimBias Clinical Auditor",
+      "track": "Research Opportunity with Med4All Atlas",
+      "why_it_could_win": "Applies advanced multi-agent evaluation techniques to a major pain point in healthcare administration, aligning with high-level AI safety and ethics criteria."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-19T08:21:37.324060+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1862660",
+  "ideas": [
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1171690684",
+        "github:938030912"
+      ],
+      "pitch": "A streamlined Vibe-Coding progress and state tracker with auto-generated README Vibe Logs and code-diff visualizers for rapid hackathon submissions.",
+      "problem_statement": "Round 1 & 2 Vibe-Coding workflow requirement to build a frontend module with an AI action trigger and submit a detailed README Vibe Log.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "OpenAI API",
+        "Vercel"
+      ],
+      "title": "VibeLogix AI",
+      "track": "",
+      "why_it_could_win": "Directly targets the specific submission requirements of the Vibe-A-Thon by automating the tedious Vibe Log creation, making life easier for both the builders and the judges reviewing GitHub repositories."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:938030912",
+        "github:1296916648"
+      ],
+      "pitch": "An AI-powered IDE sidebar extension optimized for rapid prototyping that features instant component generation, bug diagnosis, and one-click Vercel deployment triggers.",
+      "problem_statement": "General Vibe-Coding developer productivity challenge for building functional software solutions using modern AI-powered coding workflows.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "VS Code API",
+        "Groq API"
+      ],
+      "title": "CodeVibe Assistant",
+      "track": "",
+      "why_it_could_win": "Mirrors the success of developer-tooling entries by solving a meta-problem: helping developers write and deploy code faster during high-stress 18-hour sprints."
+    },
+    {
+      "build_hours": 17,
+      "inspired_by": [
+        "github:1282252864",
+        "github:1334000568"
+      ],
+      "pitch": "A visual orchestrator for chaining AI action triggers, allowing non-technical users to design agentic logic through drag-and-drop UI components and deploy them instantly.",
+      "problem_statement": "Requirement to integrate at least one AI action trigger into a responsive frontend module deployed on Vercel.",
+      "stack": [
+        "Next.js",
+        "React Flow",
+        "Python",
+        "FastAPI",
+        "Vercel"
+      ],
+      "title": "AgentVibe Workflow Engine",
+      "track": "",
+      "why_it_could_win": "Leverages the proven agent-orchestration pattern that wins hackathons by presenting complex LLM agent flows through a highly polished, intuitive user interface."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1171690684"
+      ],
+      "pitch": "An intelligent knowledge management platform that indexes hackathon codebases and team chats in real-time, instantly answering technical queries during the offline finale sprint.",
+      "problem_statement": "Executing an intense 18-hour continuous build sprint where team knowledge retention and rapid onboarding are critical.",
+      "stack": [
+        "Next.js",
+        "ChromaDB",
+        "LangGraph",
+        "FastAPI",
+        "Tailwind CSS"
+      ],
+      "title": "DocVibe Knowledge Hub",
+      "track": "",
+      "why_it_could_win": "Solves team coordination and knowledge loss under extreme time constraints, a pain point deeply familiar to hackathon judges and student developers."
+    },
+    {
+      "build_hours": 17,
+      "inspired_by": [
+        "github:1334000568",
+        "github:1296916648"
+      ],
+      "pitch": "A lightweight semantic router and prompt optimizer that dynamically routes user actions to the most cost-effective and accurate LLM backend in real time.",
+      "problem_statement": "Optimizing AI action triggers for speed and reliability within high-performance frontend applications built during the qualifier.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Next.js",
+        "Superlinked",
+        "Vercel"
+      ],
+      "title": "VibeRoute Semantics",
+      "track": "",
+      "why_it_could_win": "Demonstrates advanced systems engineering and cost optimization rather than just wrapping a basic API call, standing out in technical depth."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
