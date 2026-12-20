@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-20T08:36:37.740967+00:00",
+  "grounding": {
+    "domains": [
+      "sustainability",
+      "hardware",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "sponsor-tech",
+      "technical-depth"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "devfolio:263e42ae62e2417d9d14a6d8aab21328",
+  "ideas": [
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A lightweight web-based quantum circuit simulator that visualizes gate error propagation and decoherence in real time.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Qiskit",
+        "TypeScript",
+        "React"
+      ],
+      "title": "QuantumCircuitFaultVisualizer",
+      "track": "Quantum and Emerging Technologies",
+      "why_it_could_win": "Targets the Quantum track with a clear, browser-rendered physics visualization that physics jury members can immediately understand and interact with."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "An automated pipeline to ingest raw telescope light curve data, apply box least squares algorithms, and flag candidate exoplanet transits.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "NumPy",
+        "Astropy",
+        "Streamlit"
+      ],
+      "title": "ExoTransitFinder",
+      "track": "Cosmos: Space and Astrophysics",
+      "why_it_could_win": "Directly hits the Cosmos track by processing real NASA/open-source astronomical datasets with genuine mathematical filtering."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1010199928",
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based low-cost P-wave and S-wave vibration detector that calculates local magnitude and triggers rapid local alerts over Wi-Fi.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MPU6050",
+        "Arduino"
+      ],
+      "title": "SeismicMicroAlert",
+      "track": "Energy and Earth Systems",
+      "why_it_could_win": "Fulfills the physical hardware build pattern seen in previous winning projects, offering a tangible, soldered prototype that works live."
+    },
+    {
+      "build_hours": 19,
+      "inspired_by": [
+        "github:1010199928"
+      ],
+      "pitch": "A physical simulation and small-scale physical prototype model measuring kinetic energy capture from vehicular load using piezoelectric transducers.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Arduino",
+        "Python",
+        "Chart.js",
+        "C++"
+      ],
+      "title": "PiezoRoadHarvest",
+      "track": "Energy and Earth Systems",
+      "why_it_could_win": "Combines a working hardware sensor circuit with real-time electrical power output graphs, satisfying judges looking for rigorous applied physics."
+    },
+    {
+      "build_hours": 21,
+      "inspired_by": [
+        "github:1325616578"
+      ],
+      "pitch": "A finite-element diffraction and thermal lensing simulation tool for high-power laser optics in experimental physics setups.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "SciPy",
+        "Matplotlib",
+        "Flask"
+      ],
+      "title": "AeroThermalOptic",
+      "track": "Open Innovation in Physics",
+      "why_it_could_win": "Leverages difficult engineering math and physics modeling, appealing directly to a jury of expert physicists judging the Open Innovation track."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

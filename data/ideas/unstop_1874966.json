@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-20T08:37:04.960897+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact",
+      "judge-pain",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874966",
+  "ideas": [
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A multilingual AI assistant and preventive health tracker designed for Indian university campuses to monitor outbreaks and provide vaccination schedules.",
+      "problem_statement": "Multilingual AI chatbot for student and public health awareness, offering preventive care, symptom info, and vaccination schedules.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Transformers",
+        "SQLite"
+      ],
+      "title": "CampusPulse",
+      "track": "AI/ML",
+      "why_it_could_win": "Directly targets health awareness in Indian academic institutions and mirrors the winning pattern of multilingual accessibility seen in SAGACITY."
+    },
+    {
+      "build_hours": 11,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated engineering knowledge management platform that captures critical code repository context before a student developer or team member leaves.",
+      "problem_statement": "Engineering team lifecycle intelligence platform — captures knowledge before engineers leave, delivers it when new ones join.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ChromaDB",
+        "LangChain",
+        "Next.js"
+      ],
+      "title": "DevOffboard",
+      "track": "Web & App Development",
+      "why_it_could_win": "Solves a pain point familiar to student developer clubs and tech teams working on collaborative codebases, leveraging the devflow winning pattern."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1283554494"
+      ],
+      "pitch": "A dashboard utilizing route emission analytics and vendor performance metrics to optimize carbon footprints for campus-level delivery networks.",
+      "problem_statement": "Carbon footprint optimization in logistics, featuring transport analysis, route emissions, and interactive dashboards.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "Plotly",
+        "PostgreSQL"
+      ],
+      "title": "GreenLogistics Carbon Tracker",
+      "track": "Open Innovation",
+      "why_it_could_win": "Aligns with sustainability metrics and uses clear visualization templates proven successful in IBM hackathon entries."
+    },
+    {
+      "build_hours": 11,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based microcontroller setup simulating real-time CO2 emission detection on campus with automated alert triggers and immutable logging.",
+      "problem_statement": "ESP32-based carbon emission monitoring and mitigation system featuring real-time CO2 detection, alerts, and automated response.",
+      "stack": [
+        "C++",
+        "Arduino",
+        "ESP32",
+        "Node.js",
+        "Firebase"
+      ],
+      "title": "SmartCampus Carbon Node",
+      "track": "Open Innovation",
+      "why_it_could_win": "Features an unusual physical hardware component which naturally stands out in a standard room of purely software-based web applications."
+    },
+    {
+      "build_hours": 11,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An explainable risk-detection platform that analyzes transaction graphs for anomalous smart contract behaviors and potential compliance flags.",
+      "problem_statement": "AML risk detection and investigation platform combining graph intelligence and explainable risk scoring.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "NetworkX",
+        "LightGBM"
+      ],
+      "title": "SafeChain AML Auditor",
+      "track": "Blockchain & Web3",
+      "why_it_could_win": "Brings rigorous data science and explainable security metrics to the blockchain track, matching the technical depth of the Bito win."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

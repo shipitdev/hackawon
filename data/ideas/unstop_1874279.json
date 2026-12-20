@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-20T08:36:45.803198+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "polish"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874279",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A localized IDE extension and CLI tool for rapidly scaffolding boilerplate and optimized data structure templates during high-intensity 24-hour coding competitions.",
+      "problem_statement": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027: Attempting 200 DSA questions in 24 hours requires minimizing boilerplate writing and syntax overhead.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "VSCode API",
+        "Electron"
+      ],
+      "title": "DangalFlash: High-Speed DSA Template Generator & Snippet Manager",
+      "track": "",
+      "why_it_could_win": "Targeting the core judging criteria of time taken and code optimization by reducing repetitive typing overhead across 200 questions."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A static analysis tool that parses submitted Python or C++ DSA solutions to instantly flag suboptimal time and space complexities before final submission.",
+      "problem_statement": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027: Judging criteria explicitly emphasize code optimization alongside questions solved and time taken.",
+      "stack": [
+        "Python",
+        "AST",
+        "FastAPI",
+        "React"
+      ],
+      "title": "OptiGraph: DSA Solution Complexity Analyzer",
+      "track": "",
+      "why_it_could_win": "Directly tackles the code optimization judging metric by catching inefficient loops, redundant memory allocations, and bad algorithmic choices locally."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1492272585"
+      ],
+      "pitch": "A personalized progress tracker and priority queue built specifically for navigating 200 questions across a 24-hour window without burning out.",
+      "problem_statement": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027: Managing time and pacing effectively across 200 questions during a 24-hour open submission window.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "TailwindCSS",
+        "PostgreSQL"
+      ],
+      "title": "DangalTracker: 200-Question Strategy & Pacing Dashboard",
+      "track": "",
+      "why_it_could_win": "Solvers competing in high-volume individual contests struggle with question triage; this gives participants a deterministic resource allocation strategy."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1370167028"
+      ],
+      "pitch": "A lightweight visualizer that instantly renders complex graph, tree, and dynamic programming state tables from code inputs to debug edge cases instantly.",
+      "problem_statement": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027: Solving hard algorithmic problems quickly under intense time pressure and individual constraints.",
+      "stack": [
+        "JavaScript",
+        "Canvas API",
+        "WebAssembly",
+        "React"
+      ],
+      "title": "BitWiseMemo: Offline Graph & Tree Visualizer for DSA Contests",
+      "track": "",
+      "why_it_could_win": "Leverages the winning pattern of a live, highly polished working demo that instantly proves functionality over abstract concepts."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A local batch-testing utility allowing solo participants to run multiple custom test cases concurrently against multiple solution files to avoid compilation errors.",
+      "problem_statement": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027: Handling rapid submission verification and minimizing penalty time due to silly runtime errors across 200 problems.",
+      "stack": [
+        "Python",
+        "Docker",
+        "FastAPI",
+        "SQLite"
+      ],
+      "title": "DangalSubmit: Local Sandbox and Test Case Runner",
+      "track": "",
+      "why_it_could_win": "Focuses on minimizing 'time taken' by catching failing test cases locally before making formal platform submissions."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

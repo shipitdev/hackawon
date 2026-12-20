@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-20T08:36:49.671393+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874325",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1143576965"
+      ],
+      "pitch": "An interactive web-based DSA problem simulator and visualizer focusing on arrays, strings, and linked list manipulations.",
+      "problem_statement": "CyberHub Club, SVCE DSA Challenge 2026 focusing on Arrays, Strings, Searching, Sorting, and Linked Lists.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "Canvas API"
+      ],
+      "title": "AlgoVisualizer DSA Solver",
+      "track": "",
+      "why_it_could_win": "Demonstrates a fully working, real-time live execution demo of complex pointer and array operations rather than static code."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A terminal-based visual memory tracer for tracking stack and queue internal pointer updates and algorithmic overhead.",
+      "problem_statement": "CyberHub Club, SVCE DSA Challenge 2026 focusing on Stack and Queue operations.",
+      "stack": [
+        "Python",
+        "Rich",
+        "Curses"
+      ],
+      "title": "StackQueue Memory Inspector",
+      "track": "",
+      "why_it_could_win": "Leverages genuinely hard engineering around custom low-level memory inspection for abstract data types."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "A comparative execution analyzer that pits different searching and sorting algorithms against custom edge-case datasets in real time.",
+      "problem_statement": "CyberHub Club, SVCE DSA Challenge 2026 focusing on Searching and Sorting topics.",
+      "stack": [
+        "TypeScript",
+        "Web Workers",
+        "Chart.js"
+      ],
+      "title": "SortingComplexity Benchmark Lab",
+      "track": "",
+      "why_it_could_win": "Provides a robust, rock-solid live demo with empirical benchmarking metrics that appeals directly to algorithmic judges."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1192028384"
+      ],
+      "pitch": "A lightweight pattern-matching engine implementing advanced string algorithms with step-by-step state visualization.",
+      "problem_statement": "CyberHub Club, SVCE DSA Challenge 2026 focusing on Arrays and Strings.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "D3.js"
+      ],
+      "title": "StringPattern Automaton Engine",
+      "track": "",
+      "why_it_could_win": "Solves a technically rigorous algorithmic sub-domain with a polished, zero-latency user interface."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1214808895"
+      ],
+      "pitch": "An automated cycle detection and pointer-reversal debugger for complex linked list structures.",
+      "problem_statement": "CyberHub Club, SVCE DSA Challenge 2026 focusing on Linked Lists and Basic Problem Solving.",
+      "stack": [
+        "TypeScript",
+        "Vis.js",
+        "React"
+      ],
+      "title": "LinkedPointer Inspector",
+      "track": "",
+      "why_it_could_win": "Focuses intensely on edge-case handling and rigorous algorithmic logic verification."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

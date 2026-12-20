@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-20T08:36:54.343701+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874819",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1282252864"
+      ],
+      "pitch": "An autonomous agent evaluator that runs multi-step code tasks in a sandboxed environment to objectively rank applicants for paid internships.",
+      "problem_statement": "Top 3 teams: Paid internship opportunities",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Docker",
+        "React"
+      ],
+      "title": "AgenticInternEval",
+      "track": "Agentic AI",
+      "why_it_could_win": "Directly aligns with the organizing sponsor's goal of identifying top talent for paid internships by automating the screening workflow."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1169394966",
+        "github:1351321536"
+      ],
+      "pitch": "A full-stack project generator agent that takes natural language requirements and provisions a complete boilerplate with frontend, backend, and database schema.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "LangChain",
+        "TailwindCSS"
+      ],
+      "title": "StackFlow Agents",
+      "track": "Full Stack Development",
+      "why_it_could_win": "Targets the Full Stack Development track by showcasing how agents can write end-to-end production code rather than simple chat snippets."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A self-improving semantic router that dynamically directs incoming user queries to smaller, cheaper models or frontier models based on real-time semantic caching.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Superlinked",
+        "Qwen",
+        "Redis"
+      ],
+      "title": "RouteLLM Cost-Optimizer",
+      "track": "Agentic AI",
+      "why_it_could_win": "Directly adapts a proven winning pattern from elite hackathons to optimize API cost and latency for modern applications."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1282252864"
+      ],
+      "pitch": "A compliance and risk diagnosis agent that translates business process diagrams into executable verification checks to flag security and logic flaws before deployment.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "BPMN.io",
+        "LangGraph",
+        "Streamlit"
+      ],
+      "title": "BPMN-Audit Agent",
+      "track": "Agentic AI",
+      "why_it_could_win": "Leverages advanced workflow governance patterns that heavily impress technical judges looking for enterprise-grade architecture."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated engineering team lifecycle platform that ingests repository activity and pull requests to build a searchable architectural knowledge base for onboarding.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ChromaDB",
+        "React",
+        "LangChain"
+      ],
+      "title": "DevKnowledge Sync",
+      "track": "Full Stack Development",
+      "why_it_could_win": "Solves a painful developer workflow problem familiar to every technical judge in the room using practical full-stack and AI tooling."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
