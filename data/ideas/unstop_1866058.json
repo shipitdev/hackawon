@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-21T09:27:15.784725+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1866058",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1226951926"
+      ],
+      "pitch": "An agentic workflow that ingests abnormal signals from live pipelines, classifies severity, traces dependencies, and prepares human-approval remediation packages.",
+      "problem_statement": "IITM FedEx SMART Center Hackathon Level 01 and Level 02: Build an AI-driven Incident Intelligence Agentic framework for self-healing platforms.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Chroma",
+        "PostgreSQL"
+      ],
+      "title": "AegisLog: Autonomous Incident Intelligence Agent",
+      "track": "Level 02: Complete Solution",
+      "why_it_could_win": "Directly hits the core hackathon prompt by focusing on strict non-operator safety bounds and structured approval packages that appeal directly to enterprise evaluators."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "A specialized debugging agent that turns runtime platform anomalies into structured causal chains, confidence scores, and evidence timelines.",
+      "problem_statement": "IITM FedEx SMART Center Hackathon Level 01: Incident Detection and Root Cause Diagnosis (Observe -> Detect -> Diagnose).",
+      "stack": [
+        "Python",
+        "LangChain",
+        "NetworkX",
+        "Streamlit",
+        "Docker"
+      ],
+      "title": "CausalTrace: Multi-File Root Cause Diagnostic Engine",
+      "track": "Level 01: Incident Detection and Root Cause Diagnosis",
+      "why_it_could_win": "Solves the exact fatigue of manual log-searching by delivering an instant, highly visual timeline reconstruction that makes live demo judging completely bulletproof."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1282252864"
+      ],
+      "pitch": "A workflow orchestrator that maps incident investigations and proposed remediations onto visual BPMN decision gates for engineering sign-off.",
+      "problem_statement": "IITM FedEx SMART Center Hackathon Level 02: Propose a remediation with risks, impact, validation approach and rollback considerations for human approval.",
+      "stack": [
+        "Python",
+        "ai-agents",
+        "BPMN engine",
+        "FastAPI",
+        "React"
+      ],
+      "title": "SafeGuard BPMN: Orchestrated Pre-Deployment Risk & Remediation Agent",
+      "track": "Level 02: Complete Solution",
+      "why_it_could_win": "Leverages the winning pattern of human-in-the-loop workflow governance, assuring judges that the agent acts safely as an advisor rather than an uncontrolled operator."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "A real-time signal triage agent that filters noisy alerts, identifies false positives, and categorizes failure domains across microservices and data pipelines.",
+      "problem_statement": "IITM FedEx SMART Center Hackathon Observe and Detect: Decide whether a signal is a real incident or false alarm and classify failure domain and severity.",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "FastAPI",
+        "Redis",
+        "TailwindCSS"
+      ],
+      "title": "SignalSentinel: False Alarm Filter & Failure Domain Classifier",
+      "track": "Level 01: Incident Detection and Root Cause Diagnosis",
+      "why_it_could_win": "Focuses intensely on the first step of the problem statement, tackling alert fatigue which is a universal pain point for on-call engineers."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1255987686"
+      ],
+      "pitch": "An assistant that synthesizes investigation findings, risk assessments, validation strategies, and rollback plans into an immutable markdown handover package.",
+      "problem_statement": "IITM FedEx SMART Center Hackathon Prepare the Approval Package: Hand over an evidence-backed package for a human engineer to approve, reject or send back.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "LangChain.js",
+        "PostgreSQL"
+      ],
+      "title": "RollbackReady: Automated Approval Package Generator",
+      "track": "Level 02: Complete Solution",
+      "why_it_could_win": "Provides an impeccably clean audit trail and hand-off interface that directly satisfies the constraint that the agent must remain an advisor without touching production code."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

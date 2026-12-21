@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-21T09:27:44.374779+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "unique-data",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874967",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1196410850"
+      ],
+      "pitch": "An automated open-source intelligence pipeline that cross-references metadata, shadows, and architectural features in images to pinpoint geolocation.",
+      "problem_statement": "OSINT Sprint challenges involving open-source intelligence, geolocation, metadata analysis, and public-source research.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "OpenCV",
+        "ExifTool",
+        "React"
+      ],
+      "title": "GeoTrace-AI",
+      "track": "",
+      "why_it_could_win": "Directly tackles the core OSINT and geolocation domain of the event, showcasing a working live demo rather than a concept."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1069255350"
+      ],
+      "pitch": "Real-time network attack simulation and threat visualization dashboard for digital forensics and network security.",
+      "problem_statement": "Cyber Gauntlet offline final challenges spanning web security, digital forensics, cryptography, reverse engineering, and network security.",
+      "stack": [
+        "Python",
+        "Three.js",
+        "FastAPI",
+        "Scapy",
+        "WebSockets"
+      ],
+      "title": "NetPulse-3D",
+      "track": "",
+      "why_it_could_win": "Mirrors the success of GraphGuard by offering a high-impact, visual demonstration of network attacks and threat detection that appeals to cybersecurity judges."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [],
+      "pitch": "A rapid digital forensics toolkit designed to uncover hidden steganography, digital tampering, and EXIF metadata inconsistencies.",
+      "problem_statement": "OSINT Sprint and Cyber Gauntlet challenges involving metadata analysis and digital investigations.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pillow",
+        "Steghide"
+      ],
+      "title": "ExifForensics-Suite",
+      "track": "",
+      "why_it_could_win": "Provides an immediately practical utility for CTF participants handling digital forensics and metadata extraction tasks."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1415869268"
+      ],
+      "pitch": "An automated redaction and PII-masking browser extension designed to protect investigator identities during online open-source research.",
+      "problem_statement": "OSINT Sprint challenges involving public-source research and open-source intelligence.",
+      "stack": [
+        "JavaScript",
+        "TypeScript",
+        "WebExtensions API",
+        "Python"
+      ],
+      "title": "PrivaMask-OSINT",
+      "track": "",
+      "why_it_could_win": "Focuses on operational security (OPSEC) for OSINT investigators, solving a real-world privacy challenge encountered during digital investigations."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1208011447"
+      ],
+      "pitch": "A multi-agent assistant for analyzing suspicious smart contracts and captured network traffic for cryptographic anomalies.",
+      "problem_statement": "Cyber Gauntlet challenges in cryptography, reverse engineering, and web security.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Docker"
+      ],
+      "title": "CryptoAnalyze-Agent",
+      "track": "",
+      "why_it_could_win": "Leverages multi-agent pipelines to automate complex triage, matching the technical depth seen in winning competition entries."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-21T09:27:41.800390+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "sponsor-tech",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874965",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1171690684",
+        "github:1011077693"
+      ],
+      "pitch": "Automated exploratory data analysis and predictive health rating for tabular datasets in 24 hours.",
+      "problem_statement": "Tabular data problem from ML-Open dataset collection.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Scikit-Learn",
+        "Pandas-Profiling"
+      ],
+      "title": "TabularLens EDA Engine",
+      "track": "",
+      "why_it_could_win": "Combines automated EDA with robust machine learning pipelines, directly addressing the technical approach and engineering quality criteria."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "Detecting and explaining hidden bias and fairness issues in computer vision datasets and models.",
+      "problem_statement": "Computer vision problem from ML-Open dataset collection.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "FastAPI",
+        "React"
+      ],
+      "title": "VisionAudit AI Bias Detector",
+      "track": "",
+      "why_it_could_win": "Solves an advanced aspect of machine learning evaluation that most competitors ignore, showcasing superior technical depth."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:435231380",
+        "github:147707253"
+      ],
+      "pitch": "Classifying and extracting actionable insights from complex consumer text feedback datasets.",
+      "problem_statement": "Natural language processing problem from ML-Open dataset collection.",
+      "stack": [
+        "Python",
+        "HuggingFace Transformers",
+        "Flask",
+        "Jupyter Notebook"
+      ],
+      "title": "NLP Complaint Sentiment Analyzer",
+      "track": "",
+      "why_it_could_win": "Replicates proven 1st-place winning architecture for text classification challenges with optimized inference pipelines."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:680478376"
+      ],
+      "pitch": "Predicting workforce and human capital attrition using tabular ML models and explainable AI.",
+      "problem_statement": "Tabular data problem from ML-Open dataset collection.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Streamlit"
+      ],
+      "title": "AttritionRisk Predictor",
+      "track": "",
+      "why_it_could_win": "Focuses heavily on feature engineering and interpretability, which appeals directly to judges looking for robust engineering quality."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "Automated geospatial land compliance and monitoring system using satellite imagery classification.",
+      "problem_statement": "Computer vision problem from ML-Open dataset collection.",
+      "stack": [
+        "Python",
+        "Rasterio",
+        "OpenCV",
+        "PyTorch"
+      ],
+      "title": "SatelliteLand Monitor",
+      "track": "",
+      "why_it_could_win": "Leverages complex domain-specific image processing that stands out drastically against generic classification scripts."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

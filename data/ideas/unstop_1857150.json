@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-21T09:26:30.173801+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unusual-hardware",
+      "working-demo",
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1857150",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1366845488",
+        "github:1474478943"
+      ],
+      "pitch": "Real-time crop loss detection and field monitoring system combining an ESP32 robot with YOLO computer vision and web telemetry.",
+      "problem_statement": "Hardware Dimension – Open Innovation",
+      "stack": [
+        "C++",
+        "Python",
+        "ESP32",
+        "YOLO",
+        "React"
+      ],
+      "title": "AgriVision Harvest Guard",
+      "track": "Hardware Dimension – Open Innovation",
+      "why_it_could_win": "Follows a proven winning formula by featuring an unusual physical build and a live-working hardware prototype that directly addresses agricultural loss, which immediately stands out against standard web apps in a crowded room."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "ESP32-based local carbon emission monitoring unit featuring real-time gas sensing, automated ventilation control, and decentralized audit logging.",
+      "problem_statement": "Hardware Dimension – Open Innovation",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MQTT",
+        "Solidity",
+        "Node.js"
+      ],
+      "title": "SmartEdge Carbon Sentinel",
+      "track": "Hardware Dimension – Open Innovation",
+      "why_it_could_win": "Leverages the winning pattern of a physical IoT environmental sensor build with automated physical actuation that judges can interact with and test live on campus."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1259981732",
+        "github:1066546613"
+      ],
+      "pitch": "Compact indoor autonomous rover equipped with edge-AI object detection and SLAM mapping for automated campus logistics.",
+      "problem_statement": "Hardware Dimension – Open Innovation",
+      "stack": [
+        "Python",
+        "C++",
+        "ROS2",
+        "OpenCV",
+        "Jetson Nano"
+      ],
+      "title": "Autonomous Campus Nav-Bot",
+      "track": "Hardware Dimension – Open Innovation",
+      "why_it_could_win": "Aligns with award-winning autonomous rover and robotics projects by delivering a flashy, highly visual moving demo that captivates judges during the live walkthrough."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "Autonomous multi-agent diagnostic platform powered by LLMs and time-series anomaly detection to monitor smart building IoT device health.",
+      "problem_statement": "Software Track - AI / ML",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LangGraph",
+        "Qdrant",
+        "TimescaleDB"
+      ],
+      "title": "Multi-Agent IoT SecOps & Anomaly Watch",
+      "track": "Software Track",
+      "why_it_could_win": "Directly adapts an architecture that won at a major IoT hackathon, bringing a sophisticated multi-agent system design that appeals to industry experts looking for production-grade software."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "Real-time network traffic analyzer and automated threat mitigation dashboard specialized for detecting enterprise intrusion attempts.",
+      "problem_statement": "Software Track - Cybersecurity",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Scapy",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "Resilient Packet Guard",
+      "track": "Software Track",
+      "why_it_could_win": "Fits the rigorous requirements of the cybersecurity track by providing a fully functional, deployable security monitoring tool built for live defensive demonstrations."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

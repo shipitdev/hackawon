@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-21T09:26:25.674574+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1829233",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An emergency off-grid communication bridge utilizing ESP32, LoRa, and BLE mesh for seamless disaster recovery communication when cell towers fail.",
+      "problem_statement": "Embedded systems and IoT / Communication and wireless systems",
+      "stack": [
+        "ESP32",
+        "C++",
+        "Arduino IDE",
+        "LoRa SX1276",
+        "BLE"
+      ],
+      "title": "LoRaMesh-Guard: Offline Disaster Mesh Network",
+      "track": "Embedded systems and IoT",
+      "why_it_could_win": "Directly mirrors a proven winner by building a tangible, mission-critical off-grid communication bridge that judges can physically test in the room during the live hardware demo."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based air quality and carbon emission monitoring system featuring real-time CO2 detection, GSM alerts, and automated airflow control relays.",
+      "problem_statement": "Smart energy and green electronics / Sensors and biomedical electronics",
+      "stack": [
+        "ESP32",
+        "MQ-135 Sensor",
+        "C++",
+        "Relay Module",
+        "GSM Module"
+      ],
+      "title": "EcoBreathe: Carbon Emission Monitor & Automated Mitigation",
+      "track": "Smart energy and green electronics",
+      "why_it_could_win": "Combines environmental sensor readings with immediate physical actuation (relays/fans), satisfying hardware hackathon judges who love to see real-world physical responses to environmental thresholds."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "An edge-computing anomaly detection node running lightweight isolation forest algorithms on an Arduino/ESP32 hardware stack to predict industrial motor failures.",
+      "problem_statement": "AI, edge computing and intelligent electronics",
+      "stack": [
+        "ESP32",
+        "TensorFlow Lite for Microcontrollers",
+        "Python",
+        "Accelerometer Sensor"
+      ],
+      "title": "EdgeGuard: AI-Powered Autonomous IoT Diagnostic Node",
+      "track": "AI, edge computing and intelligent electronics",
+      "why_it_could_win": "Brings genuine edge-AI intelligence to a compact microcontroller, showing technical depth that stands out against basic sensor display boards."
+    },
+    {
+      "build_hours": 34,
+      "inspired_by": [
+        "github:1010199928"
+      ],
+      "pitch": "A robotic sorting arm powered by an ESP32-CAM module running quantized computer vision models to sort recyclables from general waste autonomously.",
+      "problem_statement": "Robotics and automation",
+      "stack": [
+        "ESP32-CAM",
+        "Servo Motors",
+        "Python",
+        "OpenCV",
+        "C++"
+      ],
+      "title": "SmartSort: Edge-CV Waste Classification Robot Arm",
+      "track": "Robotics and automation",
+      "why_it_could_win": "Features an exciting, moving mechanical demo (robotic arm sorting objects) which is guaranteed to grab judge attention in a crowded room of static prototypes."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1144331507"
+      ],
+      "pitch": "A low-latency acoustic mesh network using custom transceivers for ultra-fast offline packet transmission over sound waves when traditional RF bands are jammed.",
+      "problem_statement": "Communication and wireless systems",
+      "stack": [
+        "Arduino Nano",
+        "Electret Microphone",
+        "Audio Amplifier",
+        "C++"
+      ],
+      "title": "AeroMesh: Acoustic Walkie-Talkie Mesh Relay",
+      "track": "Communication and wireless systems",
+      "why_it_could_win": "Tackles an unconventional hardware medium (audio/acoustic signaling) that demonstrates deep systems-level engineering and creative outside-the-box thinking."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
