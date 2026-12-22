@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-22T09:25:06.629284+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact",
+      "sponsor-tech",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874095",
+  "ideas": [
+    {
+      "build_hours": 11,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A localized IoT sensor node and mobile web app system that monitors micro-climate humidity and leaf wetness to predict fungal outbreaks hours before symptoms appear.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "C++",
+        "ESP32",
+        "React",
+        "FastAPI"
+      ],
+      "title": "AgriSENSE Regional Crop Disease Early Warning Network",
+      "track": "",
+      "why_it_could_win": "Combines unusual physical build using low-cost microcontrollers with a clear measurable impact for local agriculture, appealing directly to technical judges looking beyond standard web apps."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [],
+      "pitch": "A crowdsourced and sensor-assisted real-time bus crowding and delay estimator built specifically for regional transit patterns in Pune.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "React Native",
+        "PostgreSQL"
+      ],
+      "title": "SmartTransit Pune Commuter Load Predictor",
+      "track": "",
+      "why_it_could_win": "Solves a hyper-local, highly relatable real-world problem for judges and attendees living in Pune, giving the pitch immediate contextual relevance."
+    },
+    {
+      "build_hours": 11,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An edge-computed power consumption monitoring prototype using current sensors to track and flag phantom electrical loads across institutional buildings.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "Python",
+        "ESP8266",
+        "MQTT",
+        "Streamlit"
+      ],
+      "title": "CampusPulse Real-Time Energy Audit Dashboard",
+      "track": "",
+      "why_it_could_win": "Demonstrates genuine hard engineering and physical hardware integration within a tight 12-hour build window, capturing attention in a room full of standard software prototypes."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "An offline-first voice symptom intake tool that translates local regional languages into structured triage notes for rural health workers.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Whisper API",
+        "FastAPI",
+        "React"
+      ],
+      "title": "MedicoVoice Multilingual Triage Assistant",
+      "track": "",
+      "why_it_could_win": "Taps into a proven winning formula of localized social impact and multilingual accessibility addressing community healthcare challenges."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer vision-powered civic issue reporting app that automatically categorizes potholes and broken streetlights from dashcam photos and logs them onto a municipal GIS map.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Flask",
+        "Leaflet.js",
+        "SQLite"
+      ],
+      "title": "CivicFix Geo-Tagged Infrastructure Reporter",
+      "track": "",
+      "why_it_could_win": "Features an automated image classification pipeline combined with clear municipal utility, hitting high marks for practical execution and impact."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

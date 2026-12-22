@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-22T09:25:09.947138+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "working-demo",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874207",
+  "ideas": [
+    {
+      "build_hours": 6,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A local command-line assistant optimized for rapid reconnaissance during beginner CTFs.",
+      "problem_statement": "Training by industry professionals. Beginner-friendly but competitive. Event Details: Challenges: 20 beginner challenges across web, crypto, forensics, OSINT, password, network, linux, reverse, and phishing, worth 1220 points in total.",
+      "stack": [
+        "Python",
+        "Click",
+        "Rich"
+      ],
+      "title": "CTF-Helper CLI",
+      "track": "",
+      "why_it_could_win": "Since tie-breaks are determined strictly by submission time, having a local utility that instantly automates common decryption, hash-identification, and encoding/decoding loops cuts down critical seconds per challenge."
+    },
+    {
+      "build_hours": 5,
+      "inspired_by": [
+        "github:1022783746"
+      ],
+      "pitch": "A lightweight web app for dissecting email headers and simulated phishing lures to extract hidden flags.",
+      "problem_statement": "Training by industry professionals. Beginner-friendly but competitive. Event Details: Challenges: 20 beginner challenges across web, crypto, forensics, OSINT, password, network, linux, reverse, and phishing, worth 1220 points in total.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Streamlit"
+      ],
+      "title": "PhishID: Rapid Email Header & Phishing Analyzer",
+      "track": "",
+      "why_it_could_win": "Directly targets the phishing and forensics categories in the 20-challenge lineup by instantly parsing raw headers and highlighting suspicious sender anomalies."
+    },
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:642839338"
+      ],
+      "pitch": "An in-browser image and file forensics tool designed to quickly uncover hidden strings and LSB data.",
+      "problem_statement": "Training by industry professionals. Beginner-friendly but competitive. Event Details: Challenges: 20 beginner challenges across web, crypto, forensics, OSINT, password, network, linux, reverse, and phishing, worth 1220 points in total.",
+      "stack": [
+        "JavaScript",
+        "React",
+        "Canvas API"
+      ],
+      "title": "StegnoScope Web",
+      "track": "",
+      "why_it_could_win": "Forensics challenges often require checking EXIF data, base64 strings, and color planes repeatedly; a dedicated local GUI speeds up flag hunting significantly."
+    },
+    {
+      "build_hours": 4,
+      "inspired_by": [],
+      "pitch": "An offline interactive cheat sheet and modular decoder for classical ciphers, XOR, and beginner crypto puzzles.",
+      "problem_statement": "Training by industry professionals. Beginner-friendly but competitive. Event Details: Challenges: 20 beginner challenges across web, crypto, forensics, OSINT, password, network, linux, reverse, and phishing, worth 1220 points in total.",
+      "stack": [
+        "Python",
+        "PyCryptodome"
+      ],
+      "title": "CryptoCheatSheet & Solver",
+      "track": "",
+      "why_it_could_win": "Beginners frequently waste time searching for cipher types manually; a fast local lookup script guarantees rapid identification under strict time limits."
+    },
+    {
+      "build_hours": 5,
+      "inspired_by": [],
+      "pitch": "A structured checklist and metadata extractor tailored for fictional OSINT and geolocation challenges.",
+      "problem_statement": "Training by industry professionals. Beginner-friendly but competitive. Event Details: Challenges: 20 beginner challenges across web, crypto, forensics, OSINT, password, network, linux, reverse, and phishing, worth 1220 points in total.",
+      "stack": [
+        "JavaScript",
+        "TailwindCSS"
+      ],
+      "title": "OSINT-Map Navigator",
+      "track": "",
+      "why_it_could_win": "Keeps track of extracted image markers, reverse-image search links, and metadata fields without violating rules against real-person OSINT."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

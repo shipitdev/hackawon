@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-22T09:23:44.504204+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1810554",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1226951926"
+      ],
+      "pitch": "An AI-powered codebase archaeology tool that automatically generates architectural flowcharts and maps execution traces for unfamiliar legacy repositories.",
+      "problem_statement": "Round 2: AI Code Comprehension Challenge - analysing an unfamiliar codebase, understanding its architecture and execution flow.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Tree-sitter",
+        "React"
+      ],
+      "title": "LegacyLens",
+      "track": "",
+      "why_it_could_win": "Directly targets the core evaluation metric of Mantrastra's Round 2, allowing judges to test code comprehension and AI suggestion evaluation instantly."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An agentic debugging assistant that takes raw runtime exceptions and stack traces from legacy projects, traces root causes across multiple files, and drafts localized fixes.",
+      "problem_statement": "Round 2: AI Code Comprehension Challenge - identify and fix bugs in an unfamiliar codebase using AI tools.",
+      "stack": [
+        "Python",
+        "ai-agents",
+        "fastapi",
+        "Docker"
+      ],
+      "title": "AutoDoctor Agent",
+      "track": "",
+      "why_it_could_win": "Mirrors the success of workflow automation tools like bobthebuilder by showing a live, working debugging cycle from error log to verified patch."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:938030912"
+      ],
+      "pitch": "An IDE extension that evaluates AI-generated code suggestions for performance bottlenecks and security smells, providing side-by-side human-in-the-loop validation.",
+      "problem_statement": "Round 2: AI Code Comprehension Challenge - evaluate AI-generated suggestions and explain technical decisions.",
+      "stack": [
+        "TypeScript",
+        "VS Code API",
+        "OpenAI API"
+      ],
+      "title": "RefactorPilot",
+      "track": "",
+      "why_it_could_win": "Appeals directly to AI software engineering judges by emphasizing rigorous evaluation and governance over blind code generation."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated engineering knowledge extraction agent that converts legacy pull requests and commit histories into structured onboarding documentation.",
+      "problem_statement": "Round 2: AI Code Comprehension Challenge - understand architecture and execution flow of unfamiliar codebases.",
+      "stack": [
+        "Python",
+        "Chroma",
+        "LangChain",
+        "FastAPI"
+      ],
+      "title": "CommitDigest",
+      "track": "",
+      "why_it_could_win": "Leverages the exact lifecycle intelligence pattern that won top prizes at previous developer-tool hackathons."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1282252864"
+      ],
+      "pitch": "A pre-deployment risk diagnosis tool that checks agentic workflows against architectural guardrails and flags unauthorized multi-file modifications.",
+      "problem_statement": "Round 2: AI Code Comprehension Challenge - software development optimisation and code comprehension.",
+      "stack": [
+        "Python",
+        "ai-governance",
+        "Streamlit"
+      ],
+      "title": "TraceEval",
+      "track": "",
+      "why_it_could_win": "Demonstrates advanced agentic governance and safety checks, addressing the exact complexities judges face when evaluating AI-assisted software engineering."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

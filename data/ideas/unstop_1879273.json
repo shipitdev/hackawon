@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-22T09:26:00.247928+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1879273",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A multi-agent developer tool that intercepts failed CI/CD pipeline logs, diagnoses the root cause using code context, and automatically pushes a fix branch.",
+      "problem_statement": "AI & Intelligent Automation: Practical LLM applications, developer tools, and workflow automation.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "LangGraph",
+        "Docker",
+        "GitHub Actions API"
+      ],
+      "title": "AutoCI-Fixer: Automated PR Feedback and Incident Remediation Agent",
+      "track": "AI & Intelligent Automation",
+      "why_it_could_win": "Aligns with HackHire's focus on industry-grade engineering workflows and practical developer tools, appealing directly to technical judges looking for production readiness rather than toy prototypes."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An automated monitoring platform that analyzes periodic satellite imagery to detect unauthorized industrial land expansion and environmental dumping.",
+      "problem_statement": "Full-Stack & Cloud Systems / FinTech & Digital Public Goods: Scalable web/mobile apps, SaaS tools, and developer infrastructure.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostGIS",
+        "SentinelHub API"
+      ],
+      "title": "ComplianceLens: Satellite-Based Industrial Waste & Land Use Monitoring",
+      "track": "Full-Stack & Cloud Systems",
+      "why_it_could_win": "Follows the proven pattern of solving technically difficult spatial data challenges that win complex infrastructure tracks."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An AML risk-scoring engine that combines graph neural networks and gradient boosting on transaction ledgers to flag multi-hop laundering chains.",
+      "problem_statement": "FinTech & Digital Public Goods: Solutions addressing payments, financial literacy, healthcare, or civic infrastructure.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "NetworkX",
+        "LightGBM",
+        "PostgreSQL"
+      ],
+      "title": "RiskGraph AML: Transaction Graph Intelligence for Digital Assets",
+      "track": "FinTech & Digital Public Goods",
+      "why_it_could_win": "Directly tackles complex institutional financial compliance challenges using high-grade analytics, making it stand out among standard CRUD apps."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer vision platform that analyzes patient physiotherapy movement videos using pose estimation to calculate joint angles and recovery progress.",
+      "problem_statement": "FinTech & Digital Public Goods: Solutions addressing payments, financial literacy, healthcare, or civic infrastructure.",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "FastAPI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "PoseCare: Biomechanical Kinetic Recovery Tracker",
+      "track": "FinTech & Digital Public Goods",
+      "why_it_could_win": "Leverages robust computer vision pipelines with confidence gating, bringing clinical-grade precision to a healthcare application track."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [],
+      "pitch": "A developer infrastructure tool that monitors live cloud resource allocation graphs, detects idle Kubernetes pods or unattached volumes, and executes automated downsizing policies.",
+      "problem_statement": "Full-Stack & Cloud Systems: Scalable web/mobile apps, SaaS tools, and developer infrastructure.",
+      "stack": [
+        "TypeScript",
+        "Go",
+        "Next.js",
+        "Kubernetes Client SDK",
+        "ClickHouse"
+      ],
+      "title": "CloudCostGuard: Multi-Cloud Real-Time Resource Optimization SaaS",
+      "track": "Full-Stack & Cloud Systems",
+      "why_it_could_win": "Focuses strictly on operational cost-saving infrastructure, a high-value category for industry-grade software engineering evaluations."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-22T09:24:51.677599+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unique-data",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1866684",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A localized security benchmarking sandbox designed to train teams on real-time binary exploitation and reverse engineering challenges.",
+      "problem_statement": "Welcome to DEAD NOCTIS – Enter the Dimension: solve security challenges inspired by real-world cybersecurity scenarios, reverse engineer applications, and decode hidden messages.",
+      "stack": [
+        "Python",
+        "Docker",
+        "Flask",
+        "GDB",
+        "Radare2"
+      ],
+      "title": "CryptoScope CTF Platform Sandbox",
+      "track": "",
+      "why_it_could_win": "Targeting the cybersecurity and reverse-engineering focus of the event with practical tooling. It matches the pattern of genuinely hard engineering by implementing low-level binary analysis."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1188643990"
+      ],
+      "pitch": "A zero-knowledge encrypted personal data vault using biometric authentication and localized client-side encryption tailored for security competitions.",
+      "problem_statement": "Welcome to DEAD NOCTIS – Enter the Dimension: investigate vulnerabilities, uncover digital evidence, and solve security challenges inspired by real-world cybersecurity scenarios.",
+      "stack": [
+        "Dart",
+        "Flutter",
+        "AES-256",
+        "LocalAuth",
+        "SQLite"
+      ],
+      "title": "ZeroGuard Biometric Vault",
+      "track": "",
+      "why_it_could_win": "Leverages heavy cryptography and zero-knowledge principles, aligning with the winning pattern of a genuinely hard engineering build in a national-level cyber event."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A defense-in-depth security proxy intercepting LLM agent tool calls and preventing advanced prompt-injection exploits during AI security capture-the-flag matches.",
+      "problem_statement": "Welcome to DEAD NOCTIS – Enter the Dimension: explore AI security, penetration testing, and ethical hacking in real-world scenarios.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Vercel AI SDK",
+        "Zod"
+      ],
+      "title": "PromptShield Agent Guard",
+      "track": "",
+      "why_it_could_win": "Addresses the specific 'AI security' mention in the prompt text while applying robust security hardening principles directly useful to CTF platforms."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1077481559"
+      ],
+      "pitch": "An immutable evidence logging and digital forensics chain-of-custody tracker utilizing lightweight local cryptographic hashing and DID concepts.",
+      "problem_statement": "Welcome to DEAD NOCTIS – Enter the Dimension: uncover digital evidence and investigate vulnerabilities under strict data integrity rules.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "SQLite",
+        "CryptoJS",
+        "React"
+      ],
+      "title": "ForensicTrace Chain",
+      "track": "",
+      "why_it_could_win": "Focuses on digital forensics and evidence handling, matching the judging criteria for technical depth and real-world cybersecurity utility."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1196410850"
+      ],
+      "pitch": "An autonomous multi-agent packet inspection pipeline that parses PCAP files, detects anomalous exfiltration patterns, and generates automated exploit reports.",
+      "problem_statement": "Welcome to DEAD NOCTIS – Enter the Dimension: investigate vulnerabilities, decode hidden messages, and perform penetration testing.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Scapy",
+        "Claude API"
+      ],
+      "title": "PacketSleuth AI",
+      "track": "",
+      "why_it_could_win": "Combines multi-agent architectures with networking security, mirroring winning automated investigation patterns from successful hackathon entries."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

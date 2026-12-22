@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-22T09:23:54.179343+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1845929",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1011077693",
+        "github:1228328106"
+      ],
+      "pitch": "A rigorous Python-based machine learning pipeline utilizing hyperparameter-tuned LightGBM, XGBoost, and CatBoost models with advanced feature engineering to maximize private leaderboard AUC/Accuracy scores.",
+      "problem_statement": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, specifically targeting structured tabular data and classification metrics.",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "XGBoost",
+        "LightGBM",
+        "Pandas",
+        "Jupyter Notebook"
+      ],
+      "title": "Ensemble Stacking Engine for Shinkansen Satisfaction",
+      "track": "",
+      "why_it_could_win": "Targeting the core evaluation metric by implementing robust cross-validation, target encoding, and automated hyperparameter optimization via Optuna to beat baseline leaderboard entries."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "An end-to-end data pipeline and Streamlit dashboard that predicts patient readmission risks using tabular health metrics, accompanied by SHAP values to explain individual predictions for clinical validation.",
+      "problem_statement": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Streamlit",
+        ",Pandas"
+      ],
+      "title": "Clinical Readmission Risk Predictor with SHAP Explainability",
+      "track": "",
+      "why_it_could_win": "Combines high predictive accuracy on tabular data with model interpretability using SHAP, fulfilling the data analysis and model building requirements exceptionally well."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:435231380"
+      ],
+      "pitch": "A text classification model leveraging TF-IDF and transformer embeddings to categorize consumer complaints into appropriate operational departments for automated routing.",
+      "problem_statement": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment.",
+      "stack": [
+        "Python",
+        ",Jupyter Notebook",
+        "Scikit-learn",
+        "Pandas",
+        "NLTK"
+      ],
+      "title": "Consumer Complaint NLP Vectorizer & Classifier",
+      "track": "",
+      "why_it_could_win": "Utilizes rigorous text preprocessing, vectorization, and fast inference models to secure reliable predictions formatted directly into the required CSV submission format."
+    },
+    {
+      "build_hours": 25,
+      "inspired_by": [
+        "github:1341712439",
+        "github:985196561"
+      ],
+      "pitch": "An Isolation Forest and Autoencoder-based anomaly detection script designed to parse multivariate telemetry logs and output high-precision anomaly probability scores into the required CSV structure.",
+      "problem_statement": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment.",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "PyTorch",
+        "Pandas",
+        "NumPy"
+      ],
+      "title": "Anomaly Detection Engine for IoT Sensor Time-Series",
+      "track": "",
+      "why_it_could_win": "Applies unsupervised and semi-supervised machine learning techniques well-suited for catching edge-case outliers in private test sets, securing higher leaderboard placement."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "A streamlined Jupyter-based automated pipeline that executes missing value imputation, automated scaling, feature cross-generation, and model selection to rapidly generate a submission CSV.",
+      "problem_statement": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment.",
+      "stack": [
+        "Python",
+        "Jupyter Notebook",
+        "Pandas",
+        "Scikit-learn",
+        "Optuna"
+      ],
+      "title": "Automated Feature Engineering & AutoML Pipeline",
+      "track": "",
+      "why_it_could_win": "Addresses the competition tie-breaker rule where early submissions gain preference by automating the entire experiment lifecycle to push a strong baseline CSV within hours of dataset release."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
