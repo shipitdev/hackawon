@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-23T08:59:26.456761+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "impact",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1868404",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A multilingual AI voice and text agent providing localized symptom triage, vaccination scheduling, and real-time outbreak alerts for rural communities.",
+      "problem_statement": "Real-world challenges in public health and accessibility.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "OpenAI Whisper",
+        "PostgreSQL"
+      ],
+      "title": "MorphixHealth: Multilingual Rural Preventive Health Agent",
+      "track": "",
+      "why_it_could_win": "Directly mirrors a proven winner by solving a high-impact social problem with a working conversational interface tailored for accessibility."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-based real-time industrial carbon emission monitor with automated IoT airflow control and local logging to optimize urban air quality.",
+      "problem_statement": "Real-world challenges in environmental sustainability and IoT solutions.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MQTT",
+        "Node.js",
+        "InfluxDB"
+      ],
+      "title": "AeroGuard: IoT Carbon Emission & Airflow Mitigation System",
+      "track": "",
+      "why_it_could_win": "Features an unusual physical build and embedded sensor integration that instantly stands out among standard web app submissions."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1182199849"
+      ],
+      "pitch": "A computer vision and generative AI-driven clinical simulation tool offering real-time camera-based CPR coaching and automated rubric scoring.",
+      "problem_statement": "Real-world challenges in emergency response training and healthcare education.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "MediaPipe",
+        "Gemini API",
+        "TailwindCSS"
+      ],
+      "title": "SimuMedic: AI-Powered CPR & Clinical Triage Coach",
+      "track": "",
+      "why_it_could_win": "Demonstrates complex technical integration of computer vision and LLMs into a compelling, highly polished live demo."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An autonomous agent that detects data pipeline failures, runs evidence gates, verifies repairs, and generates automated pull requests.",
+      "problem_statement": "Real-world challenges in enterprise data reliability and automated operations.",
+      "stack": [
+        "Python",
+        "Claude API",
+        "LangChain",
+        "PostgreSQL",
+        "GitHub API"
+      ],
+      "title": "DataLine: Autonomous Data Incident Response Agent",
+      "track": "",
+      "why_it_could_win": "Tackles a genuinely hard engineering problem with a complete, functional loop from detection to verified code repair."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1492272585"
+      ],
+      "pitch": "A hyper-local campus platform matching students for collaborative projects, hackathon teams, and shared extracurricular interests using intelligent embeddings.",
+      "problem_statement": "Real-world challenges in student community engagement and networking.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Supabase",
+        "PostgreSQL",
+        "OpenAI Embeddings"
+      ],
+      "title": "CampusPulse: AI-Driven Activity & Interest Connector",
+      "track": "",
+      "why_it_could_win": "Delivers an exceptionally polished, end-to-end user experience with immediate utility for student communities."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

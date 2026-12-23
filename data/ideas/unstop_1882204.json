@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-23T09:00:28.138027+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1882204",
+  "ideas": [
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An offline-first mobile AI assistant that parses handwritten rural doctor prescriptions and performs drug interaction checks.",
+      "problem_statement": "Healthcare domain under Vertex Innovate 2027",
+      "stack": [
+        "Flutter",
+        "Python",
+        "FastAPI",
+        "TensorFlow Lite"
+      ],
+      "title": "AuraCare AI: Rural Telehealth & Prescription Scanner",
+      "track": "Healthcare",
+      "why_it_could_win": "Targeting the Healthcare track with a mobile-first UI solves an immediate rural accessibility problem in Tamil Nadu, appealing directly to local judges."
+    },
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An IoT and computer vision web tool for local farmers to detect crop blight from leaf photos and automate water pump triggers.",
+      "problem_statement": "Agriculture domain under Vertex Innovate 2027",
+      "stack": [
+        "React",
+        "Python",
+        "OpenCV",
+        "Node.js"
+      ],
+      "title": "AgriCrop Smart Irrigation & Disease Early Warning",
+      "track": "Agriculture",
+      "why_it_could_win": "Leverages the Agriculture domain with an extremely practical, localized demo showing instant value for regional farmers."
+    },
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A smart city dashboard optimizing local bus congestion and estimating carbon emission offsets for commuter routes.",
+      "problem_statement": "Smart City domain under Vertex Innovate 2027",
+      "stack": [
+        "Next.js",
+        "TailwindCSS",
+        "Leaflet.js",
+        "Express"
+      ],
+      "title": "SmartTransit Coimbatore: Real-time Carbon & Crowd Tracker",
+      "track": "Smart City",
+      "why_it_could_win": "Fits the Smart City domain by featuring hyper-local Coimbatore transit data, making the demo instantly relatable to event judges."
+    },
+    {
+      "build_hours": 6,
+      "inspired_by": [],
+      "pitch": "A lightweight browser extension and backend scanner that flags malicious phishing links targeting student login portals.",
+      "problem_statement": "Cybersecurity domain under Vertex Innovate 2027",
+      "stack": [
+        "JavaScript",
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "title": "PhishShield: Real-time Campus Wi-Fi Threat Interceptor",
+      "track": "Cybersecurity",
+      "why_it_could_win": "Directly addresses the Cybersecurity domain by solving a relatable campus problem with a working browser extension live demo."
+    },
+    {
+      "build_hours": 7,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "An AI-powered ticketing system that categorizes, translates, and routes student administrative complaints automatically.",
+      "problem_statement": "AI/ML domain under Vertex Innovate 2027",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "HuggingFace Transformers"
+      ],
+      "title": "CampusPulse AI: Multilingual Student Grievance & Routing Engine",
+      "track": "AI/ML",
+      "why_it_could_win": "Aligns with the AI/ML domain and offers a ready-to-deploy utility that college administration boards can immediately pilot."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

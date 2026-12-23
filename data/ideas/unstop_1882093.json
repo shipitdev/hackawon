@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-23T09:00:14.276970+00:00",
+  "grounding": {
+    "domains": [
+      "data",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1882093",
+  "ideas": [
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An automated data profiling dashboard built for rapid EDA, data integrity grading, and automated transformation pipelines designed for live datathon missions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "Plotly"
+      ],
+      "title": "DataVeritas-X: Automated Data Profiling & Integrity Engine",
+      "track": "Data Quality & Visualization",
+      "why_it_could_win": "Directly targets the judging parameters of data cleaning accuracy and dashboard visualization by automating the tedious data profiling steps that consume most of a 24-hour datathon."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "A computer vision platform that ingests unstructured image or video datasets during a datathon mission and extracts tabular, structured features for downstream ML modeling.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "FastAPI",
+        "React"
+      ],
+      "title": "VisionInspect: CV-Driven Quality Assessment for Real-World Datasets",
+      "track": "Computer Vision & Deep Learning",
+      "why_it_could_win": "Utilizes computer vision and deep learning data transformation which are specifically highlighted in the judging parameters, standing out from standard tabular ML approaches."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "An auditing tool that evaluates machine learning models on live leaderboards for disparate impact, bias, and data drift, providing instant mitigation strategies.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Scikit-Learn",
+        "Next.js"
+      ],
+      "title": "FairLens ML: Bias Detection & Mitigation Suite for Datathon Predictions",
+      "track": "Machine Learning & AI",
+      "why_it_could_win": "Addresses analytical creativity and model consistency by auditing machine learning models beyond simple accuracy metrics, capturing judges' attention with responsible AI practices."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:985196561"
+      ],
+      "pitch": "An AI-powered system that ingests server or operational log data during a live datathon mission, performs instant NLP parsing, and visualizes anomalies on a live dashboard.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "FastAPI",
+        "Google Gemini API",
+        "Next.js",
+        "TailwindCSS"
+      ],
+      "title": "LogLens AI: Real-Time Log Analysis and Anomaly Detection Dashboard",
+      "track": "Real-World Analytics",
+      "why_it_could_win": "Emphasises a fully working live demo with anomaly detection, matching the proven winning pattern of real-time operational analytics dashboards."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1026027777"
+      ],
+      "pitch": "An AI agent pipeline that converts raw text prompts and dataset schemas into fully structured Tableau-compatible dashboards or interactive visualization specs in seconds.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "OpenAI API",
+        "Tableau REST API",
+        "Streamlit"
+      ],
+      "title": "Text2Tableau: Natural Language to Dynamic Interactive Dashboards",
+      "track": "Dashboard & Data Visualization",
+      "why_it_could_win": "Directly targets dashboard visualization and quality of insights by accelerating the reporting phase of the datathon mission through AI-driven generation."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

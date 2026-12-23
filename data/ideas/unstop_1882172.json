@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-23T09:00:18.317305+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain",
+      "working-demo",
+      "polish"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1882172",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1391289010",
+        "github:1181028879"
+      ],
+      "pitch": "A collaborative terminal wrapper and state visualizer designed specifically for multi-person coding relays on HackerRank.",
+      "problem_statement": "A team of four takes turns at a single keyboard on HackerRank, each picking up where the last left off, climbing from basic coding through algorithms, debugging, and optimisation.",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "FastAPI",
+        "WebSockets"
+      ],
+      "title": "RelaySync",
+      "track": "",
+      "why_it_could_win": "Targets Team Coordination & Relay Compliance (10% of score) and direct judging priorities by giving teams an edge in seamless handoffs and visual progress tracking."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1226951926",
+        "github:1329458499"
+      ],
+      "pitch": "An automated root-cause tracing assistant tailored for compressed debugging rounds, mapping runtime exceptions to exact line fixes.",
+      "problem_statement": "A team of four takes turns at a single keyboard on HackerRank, each picking up where the last left off, climbing from basic coding through algorithms, debugging, and optimisation.",
+      "stack": [
+        "Python",
+        "FastAPI"
+      ],
+      "title": "DebugTrace Relay",
+      "track": "",
+      "why_it_could_win": "Directly attacks the correctness (60%) and efficiency (15%) judging criteria by minimizing wasted time during the debugging round handover."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1391289010",
+        "github:1214808895"
+      ],
+      "pitch": "A dependency-aware code optimization profiler that highlights performance bottlenecks and suggests algorithmic improvements before the optimization round timer expires.",
+      "problem_statement": "A team of four takes turns at a single keyboard on HackerRank, each picking up where the last left off, climbing from basic coding through algorithms, debugging, and optimisation.",
+      "stack": [
+        "Python",
+        "Graph Algorithms"
+      ],
+      "title": "OptiCode DAG",
+      "track": "",
+      "why_it_could_win": "Focuses intensely on the efficiency criterion (15% runtime and edge cases) using graph algorithms inspired by proven winning patterns."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A structured changeover note generator that captures quick intent, edge-case warnings, and variable states during the permitted baton-passing window.",
+      "problem_statement": "A team of four takes turns at a single keyboard on HackerRank, each picking up where the last left off, climbing from basic coding through algorithms, debugging, and optimisation.",
+      "stack": [
+        "JavaScript",
+        "Python"
+      ],
+      "title": "HandoffNotes",
+      "track": "",
+      "why_it_could_win": "Maximizes Team Coordination & Relay Compliance points by eliminating communication gaps during strict changeover periods."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1391289010"
+      ],
+      "pitch": "A simulated multi-round training platform modeled precisely on HackerRank relay rules to help teams practice handoffs, syntax switching, and time management.",
+      "problem_statement": "A team of four takes turns at a single keyboard on HackerRank, each picking up where the last left off, climbing from basic coding through algorithms, debugging, and optimisation.",
+      "stack": [
+        "Python",
+        "JavaScript"
+      ],
+      "title": "RelayBench",
+      "track": "",
+      "why_it_could_win": "Provides an immediate, highly polished utility for every competitor in the room, satisfying the judges through direct relevance and practical utility."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

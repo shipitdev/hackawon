@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-23T09:00:09.192983+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1881636",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1282252864",
+        "github:1181028879"
+      ],
+      "pitch": "A visual drag-and-drop builder that compiles BPMN diagrams directly into autonomous multi-agent Python workflows with pre-deployment risk checks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "React",
+        "Bpmn-js"
+      ],
+      "title": "AgentFlow BPMN: Visual Agentic Pipeline & Guardrail Generator",
+      "track": "Agentic AI",
+      "why_it_could_win": "Directly targets the Agentic AI track by moving beyond simple chatbots to production-grade orchestration and governance, similar to a winning UiPath AgentHack project."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A lightweight, training-free semantic routing layer that optimizes LLM calls by caching and matching intents via kNN exemplar indexes.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Superlinked",
+        "Inkloom AI API"
+      ],
+      "title": "InkRoute: Self-Improving Semantic Router using Inkloom AI Credits",
+      "track": "Agentic AI",
+      "why_it_could_win": "Utilizes the hackathon's provided Inkloom AI credits and replicates the winning strategy of the Superlinked x Qwen hackathon by slashing API costs and improving routing accuracy."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1207207353"
+      ],
+      "pitch": "An automated RAG indexing and documentation query toolkit designed to turn unstructured relational database schemas into searchable vector stores using Adaption AI credits.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "MariaDB",
+        "HNSWLib",
+        "FastAPI",
+        "Adaption AI API"
+      ],
+      "title": "AdaptIndex: Auto-Embedding MariaDB RAG Toolkit",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Combines full-stack product engineering with the provided Adaption AI credits to solve a real developer knowledge-management bottleneck, mirroring successful data hackathon entries."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An agentic workspace tracker that captures tribal knowledge, open PR contexts, and architectural decisions from Slack and Git before an engineer leaves the company.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "Chroma",
+        "FastAPI",
+        "React"
+      ],
+      "title": "DevHandover Agent: Engineering Team Lifecycle Intelligence",
+      "track": "Agentic AI",
+      "why_it_could_win": "Tackles a painful problem that developer judges experience firsthand daily, leveraging the Agentic AI track to deliver actionable lifecycle intelligence."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An interactive full-stack automated data profiling and integrity rating web application that checks datasets for cardinality, consistency, and anomalies instantly.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Pandas",
+        "FastAPI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "DataVeritas Full-Stack EDA & Integrity Suite",
+      "track": "Full-Stack Product Engineering",
+      "why_it_could_win": "Fits neatly into the Full-Stack Product Engineering track by offering polished UI visualizations paired with automated backend data engineering checks."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

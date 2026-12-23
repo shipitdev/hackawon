@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-23T09:00:06.358444+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unique-data",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1881178",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A defense-in-depth prompt injection hardening proxy and evaluation harness designed specifically for AI Hacking challenges.",
+      "problem_statement": "AI Hacking challenges target AI/LLM systems (e.g., prompt injection); the strict No-AI policy still applies.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "FastAPI"
+      ],
+      "title": "LLMSecGuard",
+      "track": "AI Hacking",
+      "why_it_could_win": "Directly targets the specialized AI Hacking category of the CTF, leveraging defense-in-depth patterns proven in past security hackathons."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1069255350"
+      ],
+      "pitch": "An automated relationship mapper for digital forensics and OSINT challenges that correlates disparate public data points into an interactive investigation graph.",
+      "problem_statement": "Covers Web Exploitation, Cryptography, Forensics, OSINT and AI Hacking",
+      "stack": [
+        "Python",
+        "React",
+        "NetworkX"
+      ],
+      "title": "OSINT-Grapher",
+      "track": "OSINT",
+      "why_it_could_win": "Automates tedious manual tracking steps required in competitive OSINT and Forensics CTF challenges, giving solvers a speed advantage."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A specialized cryptographic flaw analyzer and automated decryption workbench for custom RSA, padding oracle, and XOR cipher challenges.",
+      "problem_statement": "Covers Web Exploitation, Cryptography, Forensics, OSINT and AI Hacking",
+      "stack": [
+        "Python",
+        "SageMath",
+        "FastAPI"
+      ],
+      "title": "CryptAnalysis Toolkit",
+      "track": "Cryptography",
+      "why_it_could_win": "Built for speed during a tight 4-hour CTF window, providing instant script templates for common jeopardy crypto attacks."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:985196561"
+      ],
+      "pitch": "A local containerized testing harness and request-smuggling inspector tailored for rapid web vulnerability discovery and payload crafting.",
+      "problem_statement": "Covers Web Exploitation, Cryptography, Forensics, OSINT and AI Hacking",
+      "stack": [
+        "TypeScript",
+        "Docker",
+        "Express"
+      ],
+      "title": "WebExploit Sandbox",
+      "track": "Web Exploitation",
+      "why_it_could_win": "Focuses heavily on hard engineering constraints, giving participants an edge in discovering obscure web flaws under time pressure."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1068831827"
+      ],
+      "pitch": "A memory dump and disk image artifact parser that extracts hidden flags, anomalous registry entries, and deleted files into a unified timeline view.",
+      "problem_statement": "Covers Web Exploitation, Cryptography, Forensics, OSINT and AI Hacking",
+      "stack": [
+        "Python",
+        "Volatility",
+        "Streamlit"
+      ],
+      "title": "ForensicTimeline",
+      "track": "Digital Forensics",
+      "why_it_could_win": "Solves the exact bottleneck of forensic investigations in CTFs by replacing manual hex-searching with automated artifact indexing."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
