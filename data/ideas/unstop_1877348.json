@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-24T09:10:19.067473+00:00",
+  "grounding": {
+    "domains": [
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "unique-data",
+      "working-demo",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1877348",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "A Python CLI utility that parses erroneous Plotly and Bokeh interactive visualization code snippets and prints corrective syntax patterns.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 4 (Interactive Visualization), Set A.",
+      "stack": [
+        "Python",
+        "Plotly",
+        "Bokeh",
+        "AST"
+      ],
+      "title": "Interactive Plotly Bug Analyzer",
+      "track": "",
+      "why_it_could_win": "Directly targets the exact curriculum and debugging format of the academic test by automating code pattern verification for interactive data viz libraries."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:562215361"
+      ],
+      "pitch": "A local Streamlit web application designed for students to practice interactive visualization debugging problems with live standard input/output simulation.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 4 (Interactive Visualization), Set A.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "Streamlit Unit 4 Test Sandbox",
+      "track": "",
+      "why_it_could_win": "Provides a practical, working live demo interface that matches the exact auto-graded test environment constraints."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "A specialized Python linter targeting common runtime exceptions in Bokeh CustomJS and Python callback handlers during interactive data rendering.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 4 (Interactive Visualization), Set A.",
+      "stack": [
+        "Python",
+        "Bokeh",
+        "Regex"
+      ],
+      "title": "Bokeh Callback Inspector",
+      "track": "",
+      "why_it_could_win": "Addresses the specific error-prone pain points of Unit 4 interactive visualization modules where standard linters fail."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A standalone Python testing framework that executes buggy interactive plotting scripts against standard input/output assertions under strict time limits.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 4 (Interactive Visualization), Set A.",
+      "stack": [
+        "Python",
+        "Subprocess",
+        "PyTest"
+      ],
+      "title": "Auto-Graded IO Test Runner",
+      "track": "",
+      "why_it_could_win": "Replicates the exact auto-grading mechanism mentioned in the assessment rules, allowing students to verify edge cases."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [],
+      "pitch": "A rule-based fixer for Altair and Vega-Lite chart declarations that resolves common JSON schema mismatch errors in interactive dashboard scripts.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 4 (Interactive Visualization), Set A.",
+      "stack": [
+        "Python",
+        "Altair",
+        "JSON"
+      ],
+      "title": "Altair Syntax Error Corrector",
+      "track": "",
+      "why_it_could_win": "Focuses on declarative visualization correctness which is a primary evaluation vector in Unit 4 coursework."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

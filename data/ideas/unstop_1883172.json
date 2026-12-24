@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-24T09:10:59.004749+00:00",
+  "grounding": {
+    "domains": [
+      "data",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "sponsor-tech",
+      "unique-data"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1883172",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "A specialized tool that takes buggy Plotly scatter, bar, and line chart snippets, parses standard input, and applies automated AST transformations to fix common syntax and data mapping bugs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Plotly",
+        "AST"
+      ],
+      "title": "Plotly Debugging Sandbox & Auto-Fixer",
+      "track": "",
+      "why_it_could_win": "Directly targets the core topics of the debugging test by providing an interactive utility to understand and solve Plotly state errors rapidly."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A linter and visual test runner specifically designed for Dash fundamentals, layouts, and callback functions, ensuring IO components are properly linked without state exceptions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Dash",
+        "Flask",
+        "pytest"
+      ],
+      "title": "Dash Layout & Callback Auto-Validator",
+      "track": "",
+      "why_it_could_win": "Focuses on hard engineering aspects of Dash framework debugging, appealing to evaluators looking for deep framework comprehension."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "A diagnostic assistant that runs live performance profiling and exception tracking for real-time Streamlit data streams and API integrations.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "Requests"
+      ],
+      "title": "Streamlit Real-Time Dashboard Debugger",
+      "track": "",
+      "why_it_could_win": "Demonstrates live working functionality and addresses real-time dashboard bottlenecks common in competitive data visualization challenges."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A debugging utility that bridges Python data structures to D3.js visual templates, catching JSON serialization errors and DOM binding bugs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "D3.js",
+        "Flask"
+      ],
+      "title": "Interactive D3.js and Python Bridge Inspector",
+      "track": "",
+      "why_it_could_win": "Tackles advanced visualization concepts including D3.js integration, which carries high point weight and technical complexity."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "An automated testing suite for frame-by-frame animation and time-series visual transformations using Python, ensuring correct standard input parsing and display output.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Plotly",
+        "NumPy",
+        "Pandas"
+      ],
+      "title": "Business Data Animation & Time-Series Inspector",
+      "track": "",
+      "why_it_could_win": "Aligns with the business data case study track by ensuring animation logic executes smoothly without memory leaks or rendering freezes."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

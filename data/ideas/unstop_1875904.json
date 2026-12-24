@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-24T09:10:07.191403+00:00",
+  "grounding": {
+    "domains": [
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "unique-data",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1875904",
+  "ideas": [
+    {
+      "build_hours": 12,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A Python utility that automatically parses broken matplotlib/seaborn visualization scripts from Unit 5 case studies, detects layout or data-mapping exceptions, and outputs both the fixed code and a rendered image diff.",
+      "problem_statement": "Debugging assessment for Data Visualization using Python covering Unit 5 Set A case studies and best practices.",
+      "stack": [
+        "Python",
+        "Matplotlib",
+        "Seaborn",
+        "Sys"
+      ],
+      "title": "Visualization Case Study Auto-Debugger and Visualizer",
+      "track": "",
+      "why_it_could_win": "Directly tackles the exact constraints and core focus of the academic assessment by ensuring clean Python 3 plotting code runs without standard input/output execution errors."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "A static analysis linter script tailored to detect common visualization anti-patterns (such as missing labels, dual-axis misuse, or poor color choices) in Python plotting scripts.",
+      "problem_statement": "Debugging assessment for Data Visualization using Python covering Unit 5 Set A case studies and best practices.",
+      "stack": [
+        "Python",
+        "Ast"
+      ],
+      "title": "Unit 5 Best Practices Linter for Python Visualization",
+      "track": "",
+      "why_it_could_win": "Focuses heavily on the best practices theme of Unit 5, helping students catch silent semantic bugs in data visualization scripts before evaluation."
+    },
+    {
+      "build_hours": 8,
+      "inspired_by": [],
+      "pitch": "A lightweight CLI test runner tailored for debugging auto-graded standard input and standard output Python programs under strict test constraints.",
+      "problem_statement": "Debugging assessment for Data Visualization using Python covering Unit 5 Set A case studies and best practices.",
+      "stack": [
+        "Python",
+        "Subprocess"
+      ],
+      "title": "Interactive Standard IO Python Test Runner",
+      "track": "",
+      "why_it_could_win": "Replicates the exact automated grading harness environment, preventing edge-case failures on standard input/output handling."
+    },
+    {
+      "build_hours": 10,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A script that validates data consistency and schema constraints for real-world visualization datasets used in Unit 5 case studies.",
+      "problem_statement": "Debugging assessment for Data Visualization using Python covering Unit 5 Set A case studies and best practices.",
+      "stack": [
+        "Python",
+        "Pandas"
+      ],
+      "title": "Real Case Study Data Integrity Checker",
+      "track": "",
+      "why_it_could_win": "Leverages data-profiling patterns from winning projects to ensure inputs to plotting functions match expected constraints."
+    },
+    {
+      "build_hours": 6,
+      "inspired_by": [],
+      "pitch": "A wrapper tool that catches messy matplotlib and pandas plotting exceptions during debugging and outputs concise, actionable correction hints for students.",
+      "problem_statement": "Debugging assessment for Data Visualization using Python covering Unit 5 Set A case studies and best practices.",
+      "stack": [
+        "Python",
+        "Traceback"
+      ],
+      "title": "Matplotlib Exception Traceback Simplifier",
+      "track": "",
+      "why_it_could_win": "Drastically cuts down debugging time during a timed 10-question evaluation by translating cryptic error logs into immediate fixes."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

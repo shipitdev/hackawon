@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-24T09:11:20.750074+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "web3"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1883949",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:489929946"
+      ],
+      "pitch": "A decentralized security gateway for campus IoT devices providing hardware-level authentication and cryptographic key generation.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Arduino",
+        "Solidity",
+        "Node.js"
+      ],
+      "title": "ChainGuard-IoT",
+      "track": "security",
+      "why_it_could_win": "Targets the core cybersecurity focus of Cipher club by combining hardware security with distributed ledger verification, mimicking a proven hackathon winner."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1188682384",
+        "github:614169755"
+      ],
+      "pitch": "A zero-knowledge credential verification platform allowing students to prove eligibility criteria without revealing sensitive underlying personal data.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Noir",
+        "Solidity",
+        "React"
+      ],
+      "title": "ZeroTruth-Campus",
+      "track": "Web3",
+      "why_it_could_win": "Aligns directly with the event's dual focus on Web3 and security, utilizing cryptographic proofs to solve a real privacy problem."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1317530638"
+      ],
+      "pitch": "A peer-to-peer decentralized communication application operating via Bluetooth mesh for offline campus messaging during network outages.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Kotlin",
+        "Bluetooth Low Energy",
+        "Android"
+      ],
+      "title": "MeshComm-LNMIIT",
+      "track": "security",
+      "why_it_could_win": "Demonstrates genuine hard engineering and low-level protocol implementation, standing out from standard web app prototypes."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:776580131"
+      ],
+      "pitch": "A secure multi-party computation collaboration platform built on decentralized storage to protect private AI model training data.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Rust",
+        "Filecoin SDK",
+        "Python"
+      ],
+      "title": "SecureMP-AI",
+      "track": "Web3",
+      "why_it_could_win": "Combines cutting-edge privacy tech with decentralized storage, appealing to judges looking for advanced cryptographic implementations."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:783172279"
+      ],
+      "pitch": "A cryptographically secure student election and voting system leveraging blockchain technology to guarantee tamper-proof auditability.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "Solidity",
+        "Ethereum",
+        "MetaMask"
+      ],
+      "title": "Decentralized-Secure-Poll",
+      "track": "Web3",
+      "why_it_could_win": "Addresses an evergreen campus problem with a robust blockchain implementation proven successful in prior academic hackathons."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

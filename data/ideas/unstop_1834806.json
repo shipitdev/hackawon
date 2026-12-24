@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-24T09:09:58.490869+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1834806",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An interactive data profiling tool built for datathons that instantly executes deep cardinality, consistency, and validity audits while rating dataset integrity.",
+      "problem_statement": "Data cleaning accuracy",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "OpenAI API"
+      ],
+      "title": "Automated EDA & Data Integrity Scoring Platform",
+      "track": "",
+      "why_it_could_win": "Directly targets the 'Data cleaning accuracy' judging parameter using techniques proven by the runner-up project DataVeritas."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:985196561"
+      ],
+      "pitch": "A real-time telemetry and log analysis dashboard designed to parse incoming mission datasets, surface hidden anomalies, and track metrics on a live leaderboard interface.",
+      "problem_statement": "Analytical creativity",
+      "stack": [
+        "TypeScript",
+        "FastAPI",
+        "Next.js",
+        "Gemini API"
+      ],
+      "title": "Multimodal Mission Log Anomaly Detector",
+      "track": "",
+      "why_it_could_win": "Aligns with the live leaderboard track and leverages proven anomaly detection architectures from winning hackathon solutions."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1026027777"
+      ],
+      "pitch": "An AI agent pipeline that accepts raw tabular mission inputs and instantly generates polished, interactive dashboard visualizations via natural language commands.",
+      "problem_statement": "Dashboard visualization",
+      "stack": [
+        "Python",
+        "Tableau REST API",
+        "OpenAI API",
+        "Streamlit"
+      ],
+      "title": "Text-to-Dashboard Rapid Visualization Engine",
+      "track": "",
+      "why_it_could_win": "Wins points on the explicit 'Dashboard visualization' judging parameter by automating the most time-consuming part of a 24-hour datathon."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "A rapid evaluation tool that detects, explains, and mitigates demographic and statistical bias in machine learning and deep learning models built during datathon missions.",
+      "problem_statement": "Machine learning",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Scikit-learn",
+        "Pandas"
+      ],
+      "title": "ML Model Bias & Fairness Auditor",
+      "track": "",
+      "why_it_could_win": "Judges in datathons heavily reward robust validation metrics; this adds a rigorous bias-detection safety layer to standard ML/DL pipelines."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "A computer vision platform transforming unstructured visual datasets from datathon missions into fully searchable and quantifiable telemetry streams.",
+      "problem_statement": "Computer vision",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "HTML5"
+      ],
+      "title": "Unstructured Video Intelligence Extractor",
+      "track": "",
+      "why_it_could_win": "Covers the 'Computer vision' and 'Deep learning' testing missions with a working, highly visual end-to-end product demo."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

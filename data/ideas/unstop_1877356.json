@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-24T09:10:22.465731+00:00",
+  "grounding": {
+    "domains": [
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "impact",
+      "unique-data"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1877356",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A Python debugging utility specifically tailored for tracking down silent state-mutation bugs in Plotly and Dash callbacks.",
+      "problem_statement": "Data Visualization using Python - Debugging Test (Unit 4 Set B: Interactive Visualization): Fix errors in short Python programs involving interactive visualization.",
+      "stack": [
+        "Python",
+        "Plotly",
+        "Dash",
+        "Ast"
+      ],
+      "title": "Interactive Plotly Bug Hunter",
+      "track": "",
+      "why_it_could_win": "Directly targets the core competency tested in the unit exam by providing automated syntax and runtime checks for interactive visualization libraries."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:562215361"
+      ],
+      "pitch": "A command-line tool that parses faulty Streamlit script blocks, isolates widget state errors, and suggests immediate code corrections.",
+      "problem_statement": "Data Visualization using Python - Debugging Test (Unit 4 Set B: Interactive Visualization): Fix errors in short Python programs involving interactive visualization.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Inspect"
+      ],
+      "title": "Streamlit Interactive Debugger Assistant",
+      "track": "",
+      "why_it_could_win": "Aligns with the evaluation framework of auto-graded interactive visualization debugging tasks by identifying common state-rerun pitfalls."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [],
+      "pitch": "A static analysis script designed to find scope and binding errors in Matplotlib interactive canvas event handlers.",
+      "problem_statement": "Data Visualization using Python - Debugging Test (Unit 4 Set B: Interactive Visualization): Fix errors in short Python programs involving interactive visualization.",
+      "stack": [
+        "Python",
+        "Matplotlib",
+        "Pylint"
+      ],
+      "title": "Matplotlib Event Handler Linter",
+      "track": "",
+      "why_it_could_win": "Focuses on high-frequency student error patterns in event-driven plotting code."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An automated testing harness that executes Bokeh server scripts in a sandbox to catch JS-to-Python CustomJS callback runtime failures.",
+      "problem_statement": "Data Visualization using Python - Debugging Test (Unit 4 Set B: Interactive Visualization): Fix errors in short Python programs involving interactive visualization.",
+      "stack": [
+        "Python",
+        "Bokeh",
+        "Subprocess"
+      ],
+      "title": "Bokeh Callback Exception Inspector",
+      "track": "",
+      "why_it_could_win": "Solves complex debugging scenarios involving multi-language execution environments typical of advanced interactive viz modules."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A diagnostic script for tracing data schema mismatches and invalid selection bindings in Altair interactive charts.",
+      "problem_statement": "Data Visualization using Python - Debugging Test (Unit 4 Set B: Interactive Visualization): Fix errors in short Python programs involving interactive visualization.",
+      "stack": [
+        "Python",
+        "Altair",
+        "Pandas"
+      ],
+      "title": "Altair Selection Error Profiler",
+      "track": "",
+      "why_it_could_win": "Provides precise tracebacks for declarative grammar-of-graphics errors that standard error handlers obscure."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

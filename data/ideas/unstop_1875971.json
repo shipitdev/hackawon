@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-24T09:10:11.732388+00:00",
+  "grounding": {
+    "domains": [
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "unique-data",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1875971",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A Python-based test runner and mock environment specifically tailored for debugging data visualization case studies in Matplotlib and Seaborn.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set B.",
+      "stack": [
+        "Python",
+        "Matplotlib",
+        "Seaborn",
+        "Pytest"
+      ],
+      "title": "DataViz Unit 5 Case Study Automated Verification Suite",
+      "track": "",
+      "why_it_could_win": "Directly targets the exact curriculum and constraints of the academic assessment by ensuring syntactic and semantic correctness for visualization code snippets."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A static analysis tool that scans Python visualization scripts for anti-patterns covered in Unit 5, such as dual-axis confusion, bad color palettes, and cluttered layouts.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set B.",
+      "stack": [
+        "Python",
+        "Ast",
+        "Pandas"
+      ],
+      "title": "Visualization Best Practices Linting Utility",
+      "track": "",
+      "why_it_could_win": "Addresses the underlying theoretical concepts of Unit 5 by programmatically catching best practice violations in student code."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A robust data parsing utility designed to handle malformed standard inputs typical in auto-graded Python visualization test cases.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set B.",
+      "stack": [
+        "Python",
+        "Sys",
+        "Io"
+      ],
+      "title": "Real Case Study Data Cleaner and Formatter",
+      "track": "",
+      "why_it_could_win": "Solves common I/O mismatch bugs that cause auto-graded scripts to fail even when the core visualization logic is correct."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "A lightweight terminal-based debugger that traces object states in Matplotlib figure and axes hierarchies during execution failures.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set B.",
+      "stack": [
+        "Python",
+        "Matplotlib",
+        "Traceback"
+      ],
+      "title": "Interactive Plot Spec Debugger",
+      "track": "",
+      "why_it_could_win": "Provides hard technical utility for isolating silent rendering errors common in automated grading platforms."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:562215361"
+      ],
+      "pitch": "A local evaluation harness that mimics the online testing platform, allowing single participants to run complete timed test runs against 10 sample debugging problems.",
+      "problem_statement": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set B.",
+      "stack": [
+        "Python",
+        "Subprocess",
+        "Json"
+      ],
+      "title": "Set B Visualization Test Simulator",
+      "track": "",
+      "why_it_could_win": "Directly prepares the individual participant for the exact constraints and format of the 10-question auto-graded test window."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

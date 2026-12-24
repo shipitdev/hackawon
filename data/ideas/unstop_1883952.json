@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-24T09:11:26.147746+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1883952",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A specialized tool suite designed to automate cryptanalysis of weak RSA, custom XOR, and AES CBC padding oracle challenges common in jeopardy-style CTFs.",
+      "problem_statement": "Jeopardy-style CTF with challenges across multiple categories - Cryptography category",
+      "stack": [
+        "Python",
+        "SageMath",
+        "Pwntools",
+        "Cryptography"
+      ],
+      "title": "CryptoFlag: Custom Automated Cryptographic CTF Solver Suite",
+      "track": "Cryptography",
+      "why_it_could_win": "Addresses a specific category within the jeopardy CTF format by streamlining the solver workflow for rapid flag extraction under strict time constraints."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A reverse engineering assistant that parses ELF binaries, identifies missing mitigations (NX, PIE, Canary), and automatically drafts ROP chain skeletons.",
+      "problem_statement": "Jeopardy-style CTF with challenges across multiple categories - Reverse Engineering category",
+      "stack": [
+        "Python",
+        "Capstone",
+        "Rope",
+        "Pwntools"
+      ],
+      "title": "BinInspect: Automated Binary Vulnerability and ROP Gadget Finder",
+      "track": "Reverse Engineering",
+      "why_it_could_win": "Employs genuine hard engineering by automating complex assembly analysis and exploit chain generation, a winning pattern in technical hackathons."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1069255350"
+      ],
+      "pitch": "A targeted web exploitation proxy extension that detects hidden endpoints, SQL injection vectors, and weak JSON Web Token signatures.",
+      "problem_statement": "Jeopardy-style CTF with challenges across multiple categories - Web Exploitation category",
+      "stack": [
+        "Python",
+        "Flask",
+        "Requests",
+        "BeautifulSoup"
+      ],
+      "title": "WebInspector: Automated Payload Fuzzer and JWT Misconfiguration Tester",
+      "track": "Web Exploitation",
+      "why_it_could_win": "Provides immediate competitive utility during a live security sprint by cutting down manual request manipulation overhead."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A streamlined digital forensics triage script that rapidly extracts hidden flags from memory dumps, alternate data streams, and deleted file headers.",
+      "problem_statement": "Jeopardy-style CTF with challenges across multiple categories - Digital Forensics category",
+      "stack": [
+        "Python",
+        "Volatility3",
+        "Pillow",
+        "ExifRead"
+      ],
+      "title": "ForensicTimeline: Automated Memory and Disk Image Artifact Extractor",
+      "track": "Digital Forensics",
+      "why_it_could_win": "Targeted specifically at accelerating digital forensics investigation workflows during a high-speed online CTF event."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1069255350"
+      ],
+      "pitch": "An internal dashboard and chat-integrated multi-agent system that tracks category progress, parses challenge descriptions, and distributes exploitation tasks among team members.",
+      "problem_statement": "Hunt the exploit. Capture every flag. A cybersecurity sprint you can play from anywhere in the country.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "React",
+        "WebSocket"
+      ],
+      "title": "CTF-Intel: Real-time Multi-Agent Team Flag Coordination Platform",
+      "track": "",
+      "why_it_could_win": "Mirrors advanced multi-agent coordination patterns seen in recent hackathon winners to maximize team efficiency in a 36-hour sprint."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

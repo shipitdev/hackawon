@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-24T09:09:49.288591+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1652247",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A cloud-native research knowledge aggregator that ingests repository workflows, indexes them via Adaption Labs platform credits, and compiles structured compendium chapters automatically.",
+      "problem_statement": "National Research & Cloud Innovation Challenge Season 4 by 3SVK | Adaption Labs",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Adaption Platform APIs",
+        "ChromaDB",
+        "React"
+      ],
+      "title": "AdaptionCloud Research Graph & Automated Compendium",
+      "track": "Research & Cloud Innovation",
+      "why_it_could_win": "Directly integrates with Adaption Platform credits and targets the exact academic compendium workflows referenced in 3SVK Season 3/4 logistics."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "An autonomous agentic code auditor designed to verify GitHub workflow repositories in the 3SVK-Research hub and generate live compliance telemetry.",
+      "problem_statement": "National Research & Cloud Innovation Challenge Season 4 by 3SVK | Adaption Labs",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "Claude API",
+        "GitHub REST API"
+      ],
+      "title": "3SVK Workflow Audit Agent",
+      "track": "Cloud Innovation",
+      "why_it_could_win": "Automates the exact manual code audit and evaluation bottlenecks faced by the 3SVK core engineering team during season transitions."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A micro-credential verification and portfolio generator that indexes participant projects and exports them directly into the Curated Technical Talent Dossier format.",
+      "problem_statement": "National Research & Cloud Innovation Challenge Season 4 by 3SVK | Adaption Labs",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL",
+        "TailwindCSS"
+      ],
+      "title": "Adaption Credential Verifier and Talent Dossier",
+      "track": "Talent Dossier Integration",
+      "why_it_could_win": "Aligns with the strategic goal of producing top-performing prototypes for enterprise networks and technical talent dossiers."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "A real-time telemetry dashboard that tracks participant profile statuses, masterclass attendance, and cloud credit utilization across the Adaption platform.",
+      "problem_statement": "National Research & Cloud Innovation Challenge Season 4 by 3SVK | Adaption Labs",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Adaption API",
+        "Redis"
+      ],
+      "title": "CloudOps Live Operations Tracker for 3SVK Cohorts",
+      "track": "Live Operations",
+      "why_it_could_win": "Solves an immediate operational visibility problem for hackathon organizers managing 5K+ registrations."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1207207353"
+      ],
+      "pitch": "An interactive retrieval-augmented generation assistant trained exclusively on early masterclass recordings, workflow repositories, and 3SVK documentation.",
+      "problem_statement": "National Research & Cloud Innovation Challenge Season 4 by 3SVK | Adaption Labs",
+      "stack": [
+        "Python",
+        "MariaDB",
+        "HNSWEmbeddings",
+        "FastAPI"
+      ],
+      "title": "Adaption-RAG Masterclass Knowledge Assistant",
+      "track": "Research & Cloud Innovation",
+      "why_it_could_win": "Provides immediate value to the 5K+ registered builders trying to navigate early orientation materials and masterclasses."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
