@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-25T09:22:38.309436+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact",
+      "working-demo",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1886554",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1170846981",
+        "github:945008026"
+      ],
+      "pitch": "A localized multilingual voice and SMS agent that aggregates symptom reports from rural clinics to predict regional disease outbreaks before formal clinical reporting.",
+      "problem_statement": "Official BlinkPals real-world problem statement targeting community welfare and public health infrastructure in India.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "Twilio",
+        "React"
+      ],
+      "title": "RuralPulse AI Health Outbreak Early-Warning System",
+      "track": "",
+      "why_it_could_win": "Combines public health utility with strong multilingual accessibility, directly mirroring winning patterns from social-impact health hacks like SAGACITY."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1194555365"
+      ],
+      "pitch": "A secure ride-sharing and resource-pooling platform exclusively verified via academic credentials to simplify daily commutes for inter-college and inter-specialization students.",
+      "problem_statement": "Official BlinkPals real-world problem statement addressing student mobility and collaboration logistics across diverse university campuses.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "TailwindCSS",
+        "PostgreSQL",
+        "Supabase"
+      ],
+      "title": "CampusCarPool Trust Graph",
+      "track": "",
+      "why_it_could_win": "Targets a pain familiar to every student and judge in the room (daily commuting and campus logistics), ensuring immediate relatability."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An intelligent matching system that pairs engineering, design, and business students across different years and colleges to form interdisciplinary project squads.",
+      "problem_statement": "Official BlinkPals problem statement focused on collaborative problem-solving and cross-disciplinary teamwork among students across India.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "OpenAI API",
+        "NetworkX"
+      ],
+      "title": "SkillBridge AI Peer Mentorship Matchmaker",
+      "track": "",
+      "why_it_could_win": "Directly supports the hackathon's core ethos of inter-college and inter-specialization collaboration, appealing directly to the event organizers."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1431462057"
+      ],
+      "pitch": "A computer vision mobile web tool that allows students to photograph lab components and instantly catalogs them into a searchable local database with stock alerts.",
+      "problem_statement": "Official BlinkPals problem statement addressing campus resource optimization and digital asset management.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Roboflow",
+        "TailwindCSS"
+      ],
+      "title": "SmartShelf: Instant Visual Inventory for Student Labs",
+      "track": "",
+      "why_it_could_win": "Employs a live, working computer-vision demo that clearly solves a tangible inventory headache faced by university workshops."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:945008026",
+        "github:1170846981"
+      ],
+      "pitch": "An offline-first voice and image diagnostic assistant for regional farmers to detect crop blights and instantly access localized government subsidy schemes.",
+      "problem_statement": "Official BlinkPals real-world problem statement targeting agricultural challenges and rural economic empowerment.",
+      "stack": [
+        "Python",
+        "Flask",
+        "Llama3",
+        "FAISS",
+        "React Native"
+      ],
+      "title": "AgriSathi Multilingual Crop Disease Diagnostic RAG",
+      "track": "",
+      "why_it_could_win": "Offers clear, measurable socio-economic impact with a high-utility RAG architecture that resonates strongly with judges looking for real-world India use cases."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

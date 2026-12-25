@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-25T09:23:09.995479+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1888373",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1208011447",
+        "github:1004582948"
+      ],
+      "pitch": "An AI-assisted multi-agent pipeline that ingests source code drops or compiled binaries, rapidly fuzzes inputs, and surfaces high-confidence exploit paths for CTF players.",
+      "problem_statement": "0xTi CTF 2027 challenge domains involving Web Exploitation, Reverse Engineering, and Binary Exploitation.",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "Vercel AI SDK",
+        "Radare2",
+        "Docker"
+      ],
+      "title": "CTF-Scope: Automated Binary & Web Vuln Triaging Agent",
+      "track": "Pwn / Binary Exploitation",
+      "why_it_could_win": "Leverages the defense-in-depth and AI agent hardening patterns to build an offensive analysis assistant, aligning directly with the core CTF tracks of the competition."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1068831827"
+      ],
+      "pitch": "A forensic dashboard designed to instantly detect LSB steganography, corrupted headers, and hidden data payloads in suspicious media files submitted during CTF forensics rounds.",
+      "problem_statement": "0xTi CTF 2027 challenge domains involving Digital Forensics and Steganography.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "FastAPI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "StegoTrace: Deep Learning Forensics & Steganography Inspector",
+      "track": "Digital Forensics",
+      "why_it_could_win": "Solves a mechanically tedious part of CTF challenges with an automated, lightning-fast dashboard that works reliably live during judging."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An offline-capable graph intelligence tool that aggregates social footprints, metadata traces, and public records into an interactive investigation graph for OSINT challenges.",
+      "problem_statement": "0xTi CTF 2027 challenge domains involving OSINT (Open Source Intelligence).",
+      "stack": [
+        "TypeScript",
+        "Neo4j",
+        "Next.js",
+        "Python",
+        "BeautifulSoup"
+      ],
+      "title": "OSINT-Mesh: Local-First Entity Linker & Investigator",
+      "track": "OSINT (Open Source Intelligence)",
+      "why_it_could_win": "Combines robust graph intelligence with an intuitive visual node-graph interface, demonstrating complex data correlation that judges love to see."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1004582948",
+        "github:1068831827"
+      ],
+      "pitch": "A specialized web security tool that identifies common OWASP vulnerabilities in target web apps and automatically generates proof-of-concept exploits and secure patches.",
+      "problem_statement": "0xTi CTF 2027 challenge domains involving Web Exploitation.",
+      "stack": [
+        "Python",
+        "Node.js",
+        "AST Parser",
+        "Playwright"
+      ],
+      "title": "PatchPilot: Automated Web Exploit Remediation & PoC Generator",
+      "track": "Web Exploitation",
+      "why_it_could_win": "Showcases end-to-end security utility by bridging the gap between identifying vulnerabilities and demonstrating their fixes, hitting high technical difficulty marks."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "A collaborative reverse-engineering workspace that hooks into disassemblers to map control flow graphs, annotate functions, and track flag-hunting progress across team members.",
+      "problem_statement": "0xTi CTF 2027 challenge domains involving Reverse Engineering.",
+      "stack": [
+        "TypeScript",
+        "WebAssembly",
+        "Rust",
+        "React",
+        "WebSockets"
+      ],
+      "title": "ReDecomp: Interactive Assembly & Deobfuscation Visualizer",
+      "track": "Reverse Engineering",
+      "why_it_could_win": "Directly targets the collaborative workflow of multi-member CTF teams during intense 24-hour rounds by solving real coordination friction."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

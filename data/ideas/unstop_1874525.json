@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-25T09:22:06.084268+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "impact",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1874525",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1213911408",
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered multi-agent healthcare platform that coordinates patient intake, cross-references symptoms with local clinical availability, and automates preliminary diagnostics.",
+      "problem_statement": "Healthcare Technology: AI-powered diagnostics, telemedicine, and patient-care innovations.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "LangGraph",
+        "Gemini API",
+        "PostgreSQL"
+      ],
+      "title": "MediGraph AI: Autonomous Multi-Agent Patient Triage and Referral Engine",
+      "track": "Healthcare Technology",
+      "why_it_could_win": "Leverages a multi-agent orchestration architecture proven in winning AI hackathons, providing judges with a clear, automated workflow rather than a simple chatbot interface."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A real-time financial compliance platform that visualizes complex transaction loops, flags suspicious money-laundering patterns using LightGBM, and generates audit-ready explainability reports.",
+      "problem_statement": "FinTech: Financial technology, intelligent applications, and automated risk systems.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LightGBM",
+        "NetworkX",
+        "React",
+        "FastAPI"
+      ],
+      "title": "FinGuard: Explainable Graph-Based AML Risk Detection Platform",
+      "track": "FinTech",
+      "why_it_could_win": "Adapts proven architecture from financial AML hackathon winners, directly addressing institutional demand for explainable AI in regulatory compliance."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An ESP32-linked environmental monitoring system that detects local CO2 threshold breaches, triggers physical ventilation controls, and securely logs tamper-proof audit trails.",
+      "problem_statement": "Artificial Intelligence and Emerging Technology domains focusing on practical, scalable solutions for real-world environmental challenges.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MQTT",
+        "Node.js",
+        "React"
+      ],
+      "title": "EcoSensor Ledger: IoT Carbon Emission Monitoring with Automated Mitigation",
+      "track": "Artificial Intelligence",
+      "why_it_could_win": "Combines physical hardware sensing with secure data logging, mirroring top-tier eco-hackathon winners that impress judges with tangible real-world deployments."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1194555365"
+      ],
+      "pitch": "An automated matching application that groups nearby isolated seniors with verified volunteer drivers for local community outings and grocery runs.",
+      "problem_statement": "Real-world social impact and accessibility challenges addressed through emerging technology solutions.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "TailwindCSS",
+        "PostgreSQL",
+        "Google Maps API"
+      ],
+      "title": "SeniorLink: Community Mobility and Social Outing Coordination Platform",
+      "track": "",
+      "why_it_could_win": "Targets clear social impact metrics with a tightly scoped scheduling algorithm, a strategy that consistently captures grand prizes in global good competitions."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "An AI-powered video indexing platform that ingests unstructured lectures or compliance recordings, transcribes and segments them, and delivers instant semantic search.",
+      "problem_statement": "Artificial Intelligence: AI models, LLMs, intelligent applications, and machine learning solutions.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API",
+        "Vector Database",
+        "TailwindCSS"
+      ],
+      "title": "VisionVault: Multimodal Unstructured Video Intelligence for Archives",
+      "track": "Artificial Intelligence",
+      "why_it_could_win": "Solves a universal data retrieval pain point with a polished UI and working pipeline, echoing previous data hackathon audience favorites."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

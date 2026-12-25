@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-25T09:23:25.810755+00:00",
+  "grounding": {
+    "domains": [
+      "sustainability",
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1888478",
+  "ideas": [
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A real-time digital twin and optimization dashboard for biodiesel transesterification reactors, balancing temperature gradients and reactant ratios.",
+      "problem_statement": "THERMA – Sustainable Energy Saving: Green hydrogen, biofuels, biodiesel optimization and waste-heat recovery",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "NumPy",
+        "SciPy"
+      ],
+      "title": "BioTwin-Opt",
+      "track": "THERMA",
+      "why_it_could_win": "Directly targets the THERMA domain with a functioning process simulation, echoing the deterministic resource governor approach that won the Fincantieri Maritime Hackathon."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An IoT-based membrane filtration and Zero Liquid Discharge (ZLD) effluent recovery monitoring prototype using ESP32 and flow sensors.",
+      "problem_statement": "HYDROX – Water Recovery & Effluent Engineering: Zero Liquid Discharge (ZLD), membrane separation, solvent recovery and water quality monitoring",
+      "stack": [
+        "C++",
+        "Arduino",
+        "ESP32",
+        "Node.js"
+      ],
+      "title": "ZLD-Flow Monitor",
+      "track": "HYDROX",
+      "why_it_could_win": "Leverages working hardware sensors to prove effluent recovery rates live, matching the live-demo and hardware focus of the Ecotronics 2026 winning project."
+    },
+    {
+      "build_hours": 14,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An automated micro-adsorption tower prototype with real-time VOC and CO2 gas detection coupled with emergency ventilation actuation.",
+      "problem_statement": "ATMOS – Air Quality & Carbon Capture: CO₂ capture, VOC abatement and toxic gas detection",
+      "stack": [
+        "Python",
+        "Arduino",
+        "MQ-135 Sensor",
+        "Relay Module"
+      ],
+      "title": "NanoSorb CO2 Capture",
+      "track": "ATMOS",
+      "why_it_could_win": "Combines physical prototyping with automated feedback control loops, providing chemical engineering judges with a tangible, working carbon capture rig."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A circular chemical synthesis route planner and industrial solid-waste valorization database matching local factory waste streams to valuable catalyst precursors.",
+      "problem_statement": "CIRCULA – Waste-to-Wealth & Green Materials: Industrial solid-waste valorization, circular chemical synthesis and sustainable catalysts",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "React"
+      ],
+      "title": "Catalyst-Value AI",
+      "track": "CIRCULA",
+      "why_it_could_win": "Solves a complex matching problem in circular chemistry using constraint-satisfaction algorithms, scoring high on industrial applicability."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1179000073"
+      ],
+      "pitch": "A process safety risk assessment engine that simulates thermal runaway scenarios in exothermic batch reactors with predictive maintenance alerts.",
+      "problem_statement": "NEXUS-SIM – Digital Twins, Simulation & Process Safety: Process simulation, predictive maintenance and process safety",
+      "stack": [
+        "Python",
+        "Plotly",
+        "Pandas",
+        "Dash"
+      ],
+      "title": "SafeSim Predict",
+      "track": "NEXUS-SIM",
+      "why_it_could_win": "Provides chemical engineering judges with an intuitive safety simulation interface capable of demonstrating failure modes under stress."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

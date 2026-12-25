@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-25T09:22:34.093843+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "healthtech",
+      "fintech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1885153",
+  "ideas": [
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1289086869"
+      ],
+      "pitch": "An enterprise AI agent that audits and fights wrongful medical insurance denials by rigorously cross-referencing patient records with the insurer's exact internal policy documents.",
+      "problem_statement": "Healthcare & MedTech",
+      "stack": [
+        "TypeScript",
+        "FastAPI",
+        "Next.js",
+        "Gemini API",
+        "VectorDB"
+      ],
+      "title": "AegisPolicy: Enterprise Insurance Denial Fitter",
+      "track": "Healthcare & MedTech",
+      "why_it_could_win": "Directly applies the battle-tested architecture of Overturn (winner at RAISE Summit) to solve a painful, high-stakes operational problem in the Healthcare & MedTech track that judges immediately understand."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An AWS-powered anti-money laundering risk detection and investigation platform that combines graph intelligence with explainable machine learning for digital economy transactions.",
+      "problem_statement": "FinTech & Digital Economy",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "LightGBM",
+        "FastAPI",
+        "React"
+      ],
+      "title": "GraphAML: Graph-Powered Crypto Risk & AML Monitor",
+      "track": "FinTech & Digital Economy",
+      "why_it_could_win": "Adapts the winning formula of Bito from the DIGITIMES AI Hackathon, offering judges high technical depth through graph analytics tailored to the FinTech & Digital Economy track."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer vision platform utilizing MediaPipe Pose and classification models with confidence gating to provide real-time biomechanical feedback for sports training.",
+      "problem_statement": "AI & Intelligent Systems",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "XGBoost",
+        "OpenCV",
+        "Streamlit"
+      ],
+      "title": "BiomechCoach: Cricket Biomechanics Shot Analyzer",
+      "track": "AI & Intelligent Systems",
+      "why_it_could_win": "Replicates the winning mechanics of CricketVision_AI by delivering a flashy, highly visual computer vision demo that captivates judges during live presentation rounds."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1353074073"
+      ],
+      "pitch": "A multi-agent AI framework that automatically audits automated decision systems and prior authorization algorithms for algorithmic bias.",
+      "problem_statement": "Cybersecurity & Digital Trust",
+      "stack": [
+        "Python",
+        "Google ADK",
+        "Gemini",
+        "FastAPI",
+        "TailwindCSS"
+      ],
+      "title": "AdversarialAudit: Multi-Agent AI System Bias Inspector",
+      "track": "Cybersecurity & Digital Trust",
+      "why_it_could_win": "Leverages the multi-agent adversarial pattern proven in claim-bias-evaluator, hitting the sweet spot of the Cybersecurity & Digital Trust track with a rigorous, auditable safety mechanism."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1350419063"
+      ],
+      "pitch": "An autonomous multi-agent trading council that performs adversarial thesis falsification and deterministic risk gates to balance smart city micro-grids and reduce peak loads.",
+      "problem_statement": "Sustainability & Smart Cities",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Redis",
+        "Next.js"
+      ],
+      "title": "GridShield: Smart City Energy Load Balancer",
+      "track": "Sustainability & Smart Cities",
+      "why_it_could_win": "Combines the rigorous risk-gated architecture of Should-AI-Buy with an impactful application for the Sustainability & Smart Cities track, impressing judges with resilient backend logic."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

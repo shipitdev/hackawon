@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-25T09:23:36.381275+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "unique-data",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1888814",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1196410850"
+      ],
+      "pitch": "An automated OSINT gathering toolkit that aggregates digital footprints from social platforms, code repositories, and metadata to unearth hidden CTF flags quickly.",
+      "problem_statement": "Event Overview: Category: Technical Event Type: Inter-College Eligibility : Open to students from all colleges Date: 21st January 2027 Time: 10:00 AM – 12:00 PM Venue: CC Lab Mode: Offline Team Size: 1–3 Members (Solo participation allowed) Registration Fee: ₹200 per team Total Prize Pool: ₹3,000 About the Event: Welcome to The Grand CTF (Capture The Flag), a thrilling, Jeopardy-style cybersecurity competition...",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "BeautifulSoup",
+        "Regex"
+      ],
+      "title": "OSINT-Automator",
+      "track": "",
+      "why_it_could_win": "Since this is a fast-paced Jeopardy-style CTF covering OSINT and digital forensics, having a customized scraping and artifact extraction pipeline drastically reduces the time spent on manual reconnaissance, mimicking the multi-agent automation seen in winning data-gathering hacks."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A high-performance cryptographic cracking and frequency analysis utility built to rapidly solve custom ciphertexts, substitution puzzles, and broken hash challenges.",
+      "problem_statement": "Event Overview: Category: Technical Event Type: Inter-College Eligibility : Open to students from all colleges Date: 21st January 2027 Time: 10:00 AM – 12:00 PM Venue: CC Lab Mode: Offline Team Size: 1–3 Members (Solo participation allowed) Registration Fee: ₹200 per team Total Prize Pool: ₹3,000 About the Event: Welcome to The Grand CTF (Capture The Flag), a thrilling, Jeopardy-style cybersecurity competition...",
+      "stack": [
+        "Python",
+        "Cryptodome",
+        "NumPy"
+      ],
+      "title": "CryptoBrute-Accelerator",
+      "track": "",
+      "why_it_could_win": "Points in a 2-hour timed CTF are fiercely contested; automating common cryptographic routines like XOR loops, RSA small-exponent attacks, and letter frequency tables secures quick points on low-to-mid tier puzzles."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A lightweight web exploitation proxy and fuzzing dashboard designed to rapidly test SQL injection, path traversal, and SSTI vectors against sandboxed CTF web targets.",
+      "problem_statement": "Event Overview: Category: Technical Event Type: Inter-College Eligibility : Open to students from all colleges Date: 21st January 2027 Time: 10:00 AM – 12:00 PM Venue: CC Lab Mode: Offline Team Size: 1–3 Members (Solo participation allowed) Registration Fee: ₹200 per team Total Prize Pool: ₹3,000 About the Event: Welcome to The Grand CTF (Capture The Flag), a thrilling, Jeopardy-style cybersecurity competition...",
+      "stack": [
+        "Python",
+        "Requests",
+        "Streamlit"
+      ],
+      "title": "WebPayload-Fuzzer",
+      "track": "",
+      "why_it_could_win": "Web exploitation challenges often rely on repetitive payload testing. A custom-built rapid request interceptor targets response anomalies much faster than heavy enterprise tools under a strict 2-hour competition window."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "An auxiliary binary analysis script wrapper that extracts strings, maps function imports, and identifies common buffer overflow patterns in reverse engineering challenges.",
+      "problem_statement": "Event Overview: Category: Technical Event Type: Inter-College Eligibility : Open to students from all colleges Date: 21st January 2027 Time: 10:00 AM – 12:00 PM Venue: CC Lab Mode: Offline Team Size: 1–3 Members (Solo participation allowed) Registration Fee: ₹200 per team Total Prize Pool: ₹3,000 About the Event: Welcome to The Grand CTF (Capture The Flag), a thrilling, Jeopardy-style cybersecurity competition...",
+      "stack": [
+        "Python",
+        "Raffia",
+        "Pwntools"
+      ],
+      "title": "BinaryHelper-Decompiler",
+      "track": "",
+      "why_it_could_win": "Reverse engineering and binary exploitation take up immense manual effort during short CTF windows; automating static analysis chores gives competitors an edge in rushing through 50-point warm-up puzzles."
+    },
+    {
+      "build_hours": 14,
+      "inspired_by": [],
+      "pitch": "A rapid digital forensics triage tool that parses memory dumps, hidden file signatures, and corrupted archive structures to retrieve concealed flag strings.",
+      "problem_statement": "Event Overview: Category: Technical Event Type: Inter-College Eligibility : Open to students from all colleges Date: 21st January 2027 Time: 10:00 AM – 12:00 PM Venue: CC Lab Mode: Offline Team Size: 1–3 Members (Solo participation allowed) Registration Fee: ₹200 per team Total Prize Pool: ₹3,000 About the Event: Welcome to The Grand CTF (Capture The Flag), a thrilling, Jeopardy-style cybersecurity competition...",
+      "stack": [
+        "Python",
+        "Pillow",
+        "Scapy"
+      ],
+      "title": "ForensicArtifact-Extractor",
+      "track": "",
+      "why_it_could_win": "Forensic file carver scripts save critical minutes when extracting embedded data from unexpected file formats, directly aligning with the competition goal of maximizing accumulated points before the clock runs out."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

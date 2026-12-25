@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-25T09:21:56.482872+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "healthtech",
+      "agritech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "technical-depth",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1866332",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1366845488",
+        "github:1101795832"
+      ],
+      "pitch": "An autonomous edge-AI monitoring system using a Raspberry Pi rover and computer vision for real-time crop disease detection inside smart agricultural polyhouses.",
+      "problem_statement": "Smart Agriculture under IoT & Smart Systems",
+      "stack": [
+        "JavaScript",
+        "Python",
+        "FastAPI",
+        "React",
+        "OpenCV"
+      ],
+      "title": "AgroSense Polyhouse AI",
+      "track": "IoT & Smart Systems",
+      "why_it_could_win": "Combines physical IoT sensors with computer vision, following the winning pattern of an unusual physical build and working live demo that stands out against purely software-based web apps."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "An autonomous multi-agent IoT diagnostic and closed-loop operations platform that detects edge device anomalies in industrial environments using local lightweight ML.",
+      "problem_statement": "Industrial Automation under IoT & Smart Systems",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LangGraph",
+        "TimescaleDB",
+        "Scikit-Learn"
+      ],
+      "title": "AegisNode IoT Ops",
+      "track": "IoT & Smart Systems",
+      "why_it_could_win": "Solves genuinely hard engineering problems in automated plant monitoring, appealing directly to industrial automation judges looking for fault tolerance and reliability."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1366845488"
+      ],
+      "pitch": "A real-time civic safety and infrastructure anomaly detector using edge video streams to flag urban hazards and unsafe public pathways automatically.",
+      "problem_statement": "CivicTech under Open Innovation",
+      "stack": [
+        "Python",
+        "YOLOv8",
+        "Node.js",
+        "Leaflet.js",
+        "PostgreSQL"
+      ],
+      "title": "SafeGrid Civic Sentinel",
+      "track": "Open Innovation",
+      "why_it_could_win": "Delivers clear measurable social impact with immediate visualization on a map dashboard, targeting the Open Innovation track with a highly practical civic utility."
+    },
+    {
+      "build_hours": 34,
+      "inspired_by": [
+        "github:1140260754"
+      ],
+      "pitch": "A prototype biomedical IoT system for post-operative patient monitoring that streams edge-computed vital signs to a secure local dashboard with predictive alerts.",
+      "problem_statement": "Healthcare under IoT & Smart Systems",
+      "stack": [
+        "JavaScript",
+        "ESP32",
+        "MQTT",
+        "Node.js",
+        "InfluxDB"
+      ],
+      "title": "BioSync Post-Op Telemetry",
+      "track": "IoT & Smart Systems",
+      "why_it_could_win": "Implements critical health tech telemetry that resonates with institutional judges, matching the winning architecture of previous biomedical hackathon entries."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "An enterprise-grade internal talent allocation and skills gap analyzer using advanced data analytics and automated workflow pipelines.",
+      "problem_statement": "HRTech under Enterprise Innovation",
+      "stack": [
+        "Python",
+        "Pandas",
+        "FastAPI",
+        "Next.js",
+        "TailwindCSS"
+      ],
+      "title": "SkillFlow Enterprise HR Analytics",
+      "track": "Enterprise Innovation",
+      "why_it_could_win": "Focuses squarely on business automation and concrete cost savings for enterprises, a high priority for judges evaluating the Enterprise Innovation track."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
