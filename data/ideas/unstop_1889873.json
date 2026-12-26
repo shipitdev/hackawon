@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-26T08:55:47.034210+00:00",
+  "grounding": {
+    "domains": [
+      "devtools",
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1889873",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:965357458"
+      ],
+      "pitch": "A B2B SaaS dashboard that tracks active enterprise user sessions, flags anomalous access patterns, and lets IT admins immediately revoke tokens issued via SSOJet.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Express",
+        "@ssojet/react",
+        "@ssojet/express",
+        "PostgreSQL"
+      ],
+      "title": "SSOAudit: Enterprise Access Governance and Session Monitor",
+      "track": "",
+      "why_it_could_win": "Directly showcases the official SSOJet SDK in action for security management, appealing strongly to the enterprise-focused judging criteria of the sponsor."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A workspace provisioner that uses SSOJet enterprise sign-in to automatically assign department-specific permissions and auto-generate client onboarding checklists.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "Next.js",
+        "TailwindCSS",
+        "@ssojet/react",
+        "Prisma"
+      ],
+      "title": "OnboardFlow: Role-Based Access and Provisioning Portal for B2B Teams",
+      "track": "",
+      "why_it_could_win": "Solves an immediate operational pain point for internal tools and customer portals, aligning precisely with the organiser's suggested B2B SaaS use cases."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [],
+      "pitch": "A white-labelled B2B customer portal where companies log in via their respective corporate SSOJet endpoints to view custom invoices, project metrics, and support tickets.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "@ssojet/express"
+      ],
+      "title": "MultiTenant CRM Portal with Granular SSO Billing and Access",
+      "track": "",
+      "why_it_could_win": "Demonstrates deep integration of multi-tenant enterprise sign-in patterns, proving both technical competence with the SDK and commercial viability."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A B2B document sharing portal where external vendors must authenticate via enterprise SSOJet to access restricted technical specifications, complete with automated audit logs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "@ssojet/react",
+        "SQLite"
+      ],
+      "title": "VendorShield: Secure Partner Access Gateway and Document Vault",
+      "track": "",
+      "why_it_could_win": "Addresses critical B2B security compliance needs, featuring a robust, demonstrable workflow that judges can test live during evaluation."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1282252864"
+      ],
+      "pitch": "An internal tool for corporate procurement and expense approvals guarded by SSOJet sign-in, featuring automated routing rules and role-based clearance checks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL",
+        "@ssojet/react",
+        "Prisma"
+      ],
+      "title": "WorkflowApproval: Multi-Stage Enterprise Request Hub",
+      "track": "",
+      "why_it_could_win": "Targeting internal tools and approval workflows directly mirrors the examples given in the hackathon brief, making it instantly relatable to judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

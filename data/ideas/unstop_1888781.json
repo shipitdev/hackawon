@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-26T08:55:38.269770+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "polish",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1888781",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1492272585",
+        "github:1391289010"
+      ],
+      "pitch": "A real-time coordination dashboard built specifically for hybrid treasure hunts and scavenger style coding events, optimizing communication between basecamp and field runners.",
+      "problem_statement": "Round 2 – The BitChase (Offline): Coding-based treasure hunt where one member operates from a War Room and teammates explore campus solving challenges.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "WebSockets",
+        "TailwindCSS"
+      ],
+      "title": "WarRoomSync",
+      "track": "",
+      "why_it_could_win": "Directly targets the unique mechanics of Round 2 at IIT Dharwad, giving teams an unfair logistical and collaborative advantage during the treasure hunt."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A dependency-aware puzzle and riddle path visualizer for campus treasure hunts that prevents dead-ends and maps out prerequisite coding tasks.",
+      "problem_statement": "Round 2 – The BitChase (Offline): Solving coding problems unlocks clues that guide teammates to locations on campus and progress through the hunt.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React Flow",
+        "NetworkX"
+      ],
+      "title": "ClueGraph",
+      "track": "",
+      "why_it_could_win": "Leverages graph algorithms to solve non-linear dependency problems, echoing a proven grand-prize-winning architecture adapted for scavenger hunts."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1492272585"
+      ],
+      "pitch": "An online competitive programming and aptitude practice portal tailored for rapid-fire quiz rounds with instant analytics.",
+      "problem_statement": "Round 1 – Online DSA + Aptitude Quiz: 30 questions covering Data Structures and Algorithms (DSA) and Aptitude in 30 minutes.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL",
+        "Monaco Editor"
+      ],
+      "title": "BitTrainer",
+      "track": "",
+      "why_it_could_win": "Focuses on the high-pressure filtering criteria of Round 1, ensuring teams have the exact tooling needed to drill down on speed and accuracy."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1492272585"
+      ],
+      "pitch": "An offline-first progressive web app for scanning and validating checkpoint QR codes with encrypted token verification for treasure hunts.",
+      "problem_statement": "Round 2 – The BitChase (Offline): Teams must collaborate, solve challenges, locate QR codes, and progress through the hunt.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Service Workers",
+        "Supabase"
+      ],
+      "title": "CampusQR-Relay",
+      "track": "",
+      "why_it_could_win": "Addresses the reliability issues of campus Wi-Fi during crowded offline events by utilizing local storage and cryptographic token validation."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "An offline LLM-powered hint generator that parses difficult coding problems and dispenses tiered, penalty-aware clues for field agents.",
+      "problem_statement": "Round 2 – The BitChase (Offline): Teams participate in a series of coding challenges and clue-based tasks requiring real-time collaboration.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Ollama",
+        "Streamlit"
+      ],
+      "title": "CodeClue AI",
+      "track": "",
+      "why_it_could_win": "Demonstrates practical local AI agent integration that helps teams balance speed with hint penalties during high-stakes physical puzzle games."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-26T08:55:42.708778+00:00",
+  "grounding": {
+    "domains": [
+      "healthtech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "impact",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1889657",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "A community-driven physical activity and habit-formation platform that synchronizes micro-workout challenges across local friendship circles using real-time device sensors.",
+      "problem_statement": "Movement – Fitness & Activity",
+      "stack": [
+        "React Native",
+        "Node.js",
+        "Socket.io",
+        "MongoDB"
+      ],
+      "title": "HabitPulse Community Sync",
+      "track": "Student Track",
+      "why_it_could_win": "Aligns directly with the partner Habuild's focus on everyday habits and community-driven habit formation, appealing directly to what the organizers care about most."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1275874285",
+        "github:1370167028"
+      ],
+      "pitch": "An AI-powered nutrition scanner fine-tuned to recognize traditional and regional everyday meals from camera input to instantly evaluate macro-nutrients and dietary balance.",
+      "problem_statement": "Nutrition – Diet & Eating Habits",
+      "stack": [
+        "Flutter",
+        "Python",
+        "FastAPI",
+        "TensorFlow Lite"
+      ],
+      "title": "NutriLens Regional Plate",
+      "track": "Student Track",
+      "why_it_could_win": "Directly borrows the live-demo and computer-vision model pattern from successful food and fitness hackathon winners like E-Foodiee and Fit-sense-ai."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [],
+      "pitch": "A smart sleep-quality tracker using ambient audio analysis to detect sleep disruptions and provide gentle, non-intrusive soundscapes for better mental relaxation.",
+      "problem_statement": "Sleep and Mental Relaxation",
+      "stack": [
+        "React",
+        "Web Audio API",
+        "Python",
+        "Flask"
+      ],
+      "title": "SnoozeCycle Audio Companion",
+      "track": "Student Track",
+      "why_it_could_win": "Addresses the neglected sleep and mental relaxation themes with a working prototype that judges can test live using their phone microphones."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1170846981",
+        "github:1185527998"
+      ],
+      "pitch": "A multilingual voice-first preventive healthcare assistant designed for semi-urban users to assess everyday wellness risks and receive localized care steps.",
+      "problem_statement": "Preventive healthcare and personal wellness",
+      "stack": [
+        "Next.js",
+        "Web Speech API",
+        "Gemini API",
+        "TailwindCSS"
+      ],
+      "title": "Arogya Voice Triage",
+      "track": "Student Track",
+      "why_it_could_win": "Replicates the proven multilingual public health awareness pattern from SAGACITY and mediscan-ai which consistently wins social impact hackathons."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1185527998",
+        "github:1182199849"
+      ],
+      "pitch": "A camera-based rPPG heart rate estimation tool combined with a posture check to give instant wellness metrics during short home stretching routines.",
+      "problem_statement": "Movement – Fitness & Activity",
+      "stack": [
+        "React",
+        "TypeScript",
+        "MediaPipe",
+        "OpenCV.js"
+      ],
+      "title": "PulseGuard Vital Vision",
+      "track": "Student Track",
+      "why_it_could_win": "Demonstrates genuinely hard engineering by utilizing client-side camera processing, following the exact winning formula of mediscan-ai and Clinical-Simulator."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

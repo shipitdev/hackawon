@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-26T08:55:24.652245+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1850696",
+  "ideas": [
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A real-time security analytics platform that ingests multi-source threat logs and correlates anomalies using graph intelligence to visualize attack vectors.",
+      "problem_statement": "Cybersecurity & Automated Threat Correlation",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "FastAPI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "AegisCore: Automated Cyber Threat Correlation & Incident Graph",
+      "track": "Cybersecurity & Automated Threat Correlation",
+      "why_it_could_win": "Combines graph intelligence and explainable machine learning inspired by Bito, directly addressing the core domain requirement with a robust, production-like live demo."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1087704265",
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered clinical intelligence dashboard that forecasts patient deterioration risks using statistical time-series models and explainable confidence bounds.",
+      "problem_statement": "Predictive Healthcare Intelligence",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "VitalPulse: Predictive Triage & Patient Risk Forecasting",
+      "track": "Predictive Healthcare Intelligence",
+      "why_it_could_win": "Leverages rigorous statistical forecasting techniques and calibrated prediction intervals proven successful in predictive modeling hackathons."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1388327521"
+      ],
+      "pitch": "A computer vision and simulation tool that dynamically adjusts city traffic lights to clear lanes for emergency vehicles in real-time congestion scenarios.",
+      "problem_statement": "Autonomous Urban Traffic & Emergency Mobility",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Flask",
+        "JavaScript",
+        "Leaflet.js"
+      ],
+      "title": "TransitFlow: Autonomous Urban Traffic Signal & Emergency Preemption",
+      "track": "Autonomous Urban Traffic & Emergency Mobility",
+      "why_it_could_win": "Features an instantly understandable live simulation that demonstrates immediate practical value for urban emergency response logistics."
+    },
+    {
+      "build_hours": 25,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "A decentralized flood prediction platform backed by low-cost sensor node simulation and mesh network failover protocols for disaster zones.",
+      "problem_statement": "Hyperlocal Flood Prediction & Disaster Response",
+      "stack": [
+        "Node.js",
+        "MQTT",
+        "React",
+        "TailwindCSS",
+        "Python"
+      ],
+      "title": "HydroMesh: Hyperlocal Flood Early Warning & Offline Relay",
+      "track": "Hyperlocal Flood Prediction & Disaster Response",
+      "why_it_could_win": "Solves resilient offline communication and environmental forecasting challenges directly inspired by award-winning disaster response builds."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "An AI dashboard that predicts peak micro-grid energy loads and automates distribution suggestions to prevent blackouts and optimize renewable usage.",
+      "problem_statement": "AI-Driven Smart Energy Grids",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Plotly",
+        "FastAPI",
+        "Next.js"
+      ],
+      "title": "GridAI: Smart Energy Demand Forecasting & Load Balancing",
+      "track": "AI-Driven Smart Energy Grids",
+      "why_it_could_win": "Addresses pressing infrastructure challenges with a clean, data-heavy dashboard and reliable regression backtesting that appeals to technical judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

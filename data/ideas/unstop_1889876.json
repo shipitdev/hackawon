@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-26T08:55:52.564380+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1889876",
+  "ideas": [
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1208011447",
+        "github:1068831827"
+      ],
+      "pitch": "A dual-layer security gateway that intercepts corporate LLM calls and API endpoints to detect sophisticated prompt injections, indirect data exfiltration, and zero-day phishing payloads.",
+      "problem_statement": "CodeStorm X AI Cybersecurity Open Innovation - Real-world threat mitigation using AI",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "Vercel AI SDK",
+        "Transformers"
+      ],
+      "title": "PhishGuard AI: Real-Time Enterprise Prompt Injection & Credential Harvester Detector",
+      "track": "",
+      "why_it_could_win": "Directly aligns with the core thesis of CodeStorm X by using advanced defense-in-depth architecture to stop emerging AI-specific cyber threats like prompt injection, mimicking successful patterns from production-grade security challenge winners."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated threat intelligence graph platform that maps suspicious smart contract transactions and malicious wallet behavior using graph neural networks and explainable machine learning.",
+      "problem_statement": "CodeStorm X AI Cybersecurity Open Innovation - Scalable solutions to real-world cybersecurity challenges using Artificial Intelligence",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "NetworkX",
+        "LightGBM",
+        "TailwindCSS"
+      ],
+      "title": "SecGraph AML: AI-Driven Fraud and Crypto-Heist Trail Tracer",
+      "track": "",
+      "why_it_could_win": "Leverages graph intelligence and explainable AI which heavily impressed judges in past financial and security hackathon winning entries."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1246961537"
+      ],
+      "pitch": "A zero-knowledge portable memory layer for enterprise AI agents that ensures sensitive internal logs and telemetry data remain encrypted and segregated during multi-agent orchestration.",
+      "problem_statement": "CodeStorm X AI Cybersecurity Open Innovation - Practical, innovative, and scalable solutions to real-world cybersecurity challenges",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "AES-256",
+        "LangChain",
+        "React"
+      ],
+      "title": "ZeroTrust Agent Memory: Encrypted Local Context Vault for Secure Enterprise AI",
+      "track": "",
+      "why_it_could_win": "Combines agentic workflows with strict data privacy and encryption, a winning recipe demonstrated at recent security-focused hackathons."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1068831827"
+      ],
+      "pitch": "An automated security tool that deploys AI-generated honeytokens, fake API keys, and canary documents across cloud infrastructure to trap lateral-moving attackers and alert security teams.",
+      "problem_statement": "CodeStorm X AI Cybersecurity Open Innovation - Develop practical and scalable solutions to real-world cybersecurity challenges",
+      "stack": [
+        "Go",
+        "Python",
+        "Docker",
+        "FastAPI",
+        "React"
+      ],
+      "title": "DeceptionMesh: Dynamic AI Honeytoken & Canary Deployment Orchestrator",
+      "track": "",
+      "why_it_could_win": "Applies proactive cyber defense tactics rather than passive defense, providing a high-impact demo for the 5-minute final pitch presentation."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1161237076"
+      ],
+      "pitch": "A static analysis companion that parses raw SAST and container security scanner outputs, uses local LLMs to reason about vulnerabilities, and automatically opens verified, secure code patch pull requests.",
+      "problem_statement": "CodeStorm X AI Cybersecurity Open Innovation - Practical and scalable solutions to real-world cybersecurity challenges using Artificial Intelligence",
+      "stack": [
+        "TypeScript",
+        "GitHub API",
+        "Python",
+        "LangChain",
+        "Docker"
+      ],
+      "title": "AutoPatch AI: Automated Vulnerability Remediation & Pull Request Generator",
+      "track": "",
+      "why_it_could_win": "Solves an immediate, painful bottleneck for DevSecOps teams, offering clear market potential and high technical feasibility within a 24-hour sprint."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

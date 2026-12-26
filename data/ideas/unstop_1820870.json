@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-26T08:55:20.023737+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "sponsor-tech",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1820870",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A web app built on AWS where students drag-and-drop cloud services to design an architecture, automatically generating Terraform code and real-time AWS pricing estimates.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS Lambda",
+        "Amazon DynamoDB",
+        "React",
+        "AWS Pricing API",
+        "Terraform"
+      ],
+      "title": "AWS Cloud Architecture Visualizer & Cost Estimator",
+      "track": "",
+      "why_it_could_win": "Directly targets the main challenge of building an AWS website while showing mastery of core developer tooling and AWS pricing APIs."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A portfolio hosting web app for student developers that automatically ingests GitHub activity and AWS certification badges to generate a dynamic, cloud-native resume site.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS S3",
+        "AWS CloudFront",
+        "Amazon Cognito",
+        "AWS Lambda",
+        "GitHub API"
+      ],
+      "title": "Serverless Student Portfolio & Resume Builder",
+      "track": "",
+      "why_it_could_win": "Appeals directly to the student demographic of the Winter League by solving a problem every participant faces: showcasing their developer journey."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "A verification portal where students can securely display and verify their AWS certifications and Winter League challenge progress using cryptographic proof of completion.",
+      "problem_statement": "Challenge 1: AWS Builder Center Registration & Student Verification",
+      "stack": [
+        "AWS Amplify",
+        "Amazon DynamoDB",
+        "AWS Lambda",
+        "TailwindCSS"
+      ],
+      "title": "AWS Skill Badge & Certificate Verify Hub",
+      "track": "",
+      "why_it_could_win": "Ties directly into the student verification and Builder Center theme of the league's opening stages."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A blogging and milestone-tracking web platform designed specifically for AWS Winter League participants to document their daily build progress and syndicate updates to LinkedIn.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS AppSync",
+        "Amazon DynamoDB",
+        "Next.js",
+        "LinkedIn API"
+      ],
+      "title": "AWS Community Project Journey Log",
+      "track": "",
+      "why_it_could_win": "Aligns with the LinkedIn professional engagement and project journey sharing components required by the hackathon organisers."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:754481130"
+      ],
+      "pitch": "A lightweight serverless monitoring web dashboard that tracks AWS Free Tier limits and sends instant alerts when students approach cost thresholds during hackathon development.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS CloudWatch",
+        "AWS Lambda",
+        "Amazon SNS",
+        "Vue.js",
+        "AWS Cost Explorer API"
+      ],
+      "title": "Serverless Cloud Cost Alarm & Dashboard",
+      "track": "",
+      "why_it_could_win": "Solved a pain point experienced by every student builder working with cloud credits or free tiers during a hackathon."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

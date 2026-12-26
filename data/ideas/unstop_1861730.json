@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-26T08:55:33.947265+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "impact"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1861730",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:988515862"
+      ],
+      "pitch": "An AI-powered tool built with computer vision and LLMs to analyze industrial wafer inspection images and pinpoint manufacturing defects.",
+      "problem_statement": "Innov-AI-thon in collaboration with KLA industrial real-world problem domain",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "FastAPI",
+        "Next.js"
+      ],
+      "title": "KLA-Inspector: AI Semiconductor Defect Root Cause Analyzer",
+      "track": "",
+      "why_it_could_win": "Since KLA is a primary collaborator for the hackathon, building a domain-specific industrial computer vision and root cause analysis tool directly appeals to KLA judges."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "An autonomous AI assistant for Elan & nVision that helps attendees navigate events, discover schedules, and handles ticketing inquiries.",
+      "problem_statement": "Elan & nVision, IIT Hyderabad festival engagement and coordination",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Vercel AI SDK",
+        "Supabase"
+      ],
+      "title": "CampusPulse: IIT Hyderabad Real-Time Event & Fest Companion Agent",
+      "track": "",
+      "why_it_could_win": "Directly targets the organizing body (Elan & nVision, IIT Hyderabad) with a hyper-local solution that could be immediately deployed for their festival attendees."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:988515862",
+        "github:1504158336"
+      ],
+      "pitch": "A privacy-first browser extension using MediaPipe pose estimation to monitor remote examination compliance without heavy cloud costs.",
+      "problem_statement": "Online examination monitoring and automated anti-cheating infrastructure",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "MediaPipe",
+        "Chrome Extension APIs"
+      ],
+      "title": "ProctorGuard: Lightweight Edge AI Proctoring Extension",
+      "track": "",
+      "why_it_could_win": "Leverages proven computer-vision model patterns from past winning hacks while solving a concrete institutional problem with local processing."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1068856633"
+      ],
+      "pitch": "An AI-powered document processing tool that parses complex Indian legal agreements and local startup regulatory compliance notices into plain-language summaries.",
+      "problem_statement": "Simplifying complex legal documents and contract review for non-legal individuals",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "LangChain",
+        "PostgreSQL"
+      ],
+      "title": "LegalLens India: Plain-Language Indian Contract & Regulatory Decoders",
+      "track": "",
+      "why_it_could_win": "Follows the architecture of successful legal tech projects while tailoring its document understanding specifically to regional regulatory frameworks."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1207592104"
+      ],
+      "pitch": "An interactive desktop overlay assistant that floats next to your IDE cursor to explain live code errors and guide debugging step-by-step.",
+      "problem_statement": "Real-time developer assistance and interactive coding education",
+      "stack": [
+        "Python",
+        "PyQt5",
+        "OpenAI API",
+        "PyAutoGUI"
+      ],
+      "title": "CursorCoach: Open-Source AI IDE Overlay for Interactive Coding Tutorials",
+      "track": "",
+      "why_it_could_win": "Focuses on high-utility developer tooling with a flashy, working desktop user interface that guarantees a strong live demo."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
