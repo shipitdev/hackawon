@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-27T09:17:31.644935+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "healthtech",
+      "edtech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1892683",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1185527998",
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered clinical triage app that analyzes voice inputs in regional Indian languages and performs basic physiological checks via video to prioritize patient queues in low-resource clinics.",
+      "problem_statement": "Health",
+      "stack": [
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "OpenAI Whisper",
+        "Gemini API"
+      ],
+      "title": "ArogyaVoice: Multi-Language Clinical Triage for Rural Bharat",
+      "track": "Health",
+      "why_it_could_win": "Targets the Health track directly and directly addresses the 'Best Idea for Bharat' special award by focusing heavily on local linguistic support and accessibility."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1234067949"
+      ],
+      "pitch": "A mobile-first web platform that takes user-uploaded smartphone images of crop leaves and leverages local weather data to predict and prevent pest infestations 3 days in advance.",
+      "problem_statement": "Farming & Food",
+      "stack": [
+        "React Native",
+        "Python",
+        "TensorFlow Lite",
+        "FastAPI"
+      ],
+      "title": "KrishiVision: AI Early-Warning for Crop Pest Outbreaks",
+      "track": "Farming & Food",
+      "why_it_could_win": "Fits the Farming & Food track and targets the 'Best Idea for Bharat' prize by solving a real-world agrarian problem with a working computer vision demo."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1245565654",
+        "github:1213911408"
+      ],
+      "pitch": "A resume-driven mock interview simulator optimized for tier-2/tier-3 Indian job seekers, allowing users to practice interviews in regional languages with real-time feedback.",
+      "problem_statement": "Learning & Skills",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Gemini API",
+        "Web Speech API"
+      ],
+      "title": "BhashaSkill: AI Regional Vernacular Interview Coach",
+      "track": "Learning & Skills",
+      "why_it_could_win": "Aligns with the Learning & Skills track and replicates a proven hackathon runner-up architecture while tailoring it specifically to the Indian employment market context."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1353074073",
+        "github:1213911408"
+      ],
+      "pitch": "An AI agent platform that scans freelance and creator contracts for predatory clauses, delayed payment penalties, and missing legal compliance provisions under Indian jurisdiction.",
+      "problem_statement": "Commerce & Creators",
+      "stack": [
+        "Next.js",
+        "Python",
+        "LangChain",
+        "PostgreSQL"
+      ],
+      "title": "GigSahi: Automated Micro-Contract & Compliance Auditor for Creators",
+      "track": "Commerce & Creators",
+      "why_it_could_win": "Pertains to the Commerce & Creators track, solving a tangible pain point for the booming Indian creator economy with an investor-ready business case."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1234067949"
+      ],
+      "pitch": "A dashboard web application that uses local solar irradiance data and machine learning to forecast micro-grid energy generation and local consumption spikes 24 hours ahead.",
+      "problem_statement": "Climate & Energy",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Scikit-Learn",
+        "Streamlit",
+        "TailwindCSS"
+      ],
+      "title": "UrjaMeter: Smart Micro-Grid Renewable Energy Forecasting",
+      "track": "Climate & Energy",
+      "why_it_could_win": "Addresses the Climate & Energy track with a forecasting system that appeals strongly to institutional and investor judges looking for scalable green tech solutions."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

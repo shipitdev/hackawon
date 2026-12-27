@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-27T09:15:44.526855+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1881640",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "An offline analytics platform designed for Jadavpur University's Instrumentation & Electronics labs to automatically parse HackerRank and Codeforces submission histories, breaking down penalty time patterns and logical blunders.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pandas",
+        "Streamlit"
+      ],
+      "title": "Competitive Programming Penalty & Blunder Analyzer",
+      "track": "",
+      "why_it_could_win": "Targets a pain directly familiar to the student organisers and participants in the room competing in the offline competitive programming rounds."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "A local-first incident response and logging tool specifically tailored for departmental hardware labs to track sensor malfunctions, power surges, and calibration drift.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "Chart.js"
+      ],
+      "title": "Instrumentation Lab Equipment Log & Anomaly Tracker",
+      "track": "",
+      "why_it_could_win": "Built specifically for the Department of Instrumentation & Electronics Engineering context, directly addressing local department hardware management pain points."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [],
+      "pitch": "A lightweight, air-gapped contest runner that simulates both HackerRank and Codeforces scoring systems for campus practice sessions without requiring stable internet connectivity.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Docker"
+      ],
+      "title": "Offline Competitive Programming Mock Contest Orchestrator",
+      "track": "",
+      "why_it_could_win": "Solves infrastructure reliability issues common in campus labs during multi-round offline competitive programming contests."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "A fast AST-based static code analysis tool designed for offline hackathons and coding contests to instantly flag code sharing and structural plagiarism between team submissions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "AST",
+        "FastAPI",
+        "TailwindCSS"
+      ],
+      "title": "Campus Plagiarism and Code Similarity Sentinel",
+      "track": "",
+      "why_it_could_win": "Directly appeals to the organising committee's stated strict rules regarding plagiarism and external assistance."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [],
+      "pitch": "A predictive analytics dashboard that ingests a team's contest history and practice metrics to recommend exact time-allocation strategies for Division 1 versus Division 2 problems.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "Streamlit",
+        "Requests"
+      ],
+      "title": "Codeforces Division Jump Simulator",
+      "track": "",
+      "why_it_could_win": "Appeals directly to the competitive mindset of the participants navigating the two divisions and strict penalty systems of the event."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

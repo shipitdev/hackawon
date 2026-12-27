@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-27T09:15:40.630791+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1879484",
+  "ideas": [
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1068831827"
+      ],
+      "pitch": "Automated pipeline for detecting hidden payloads in corporate image and audio assets using deep learning entropy analysis.",
+      "problem_statement": "Steganography",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "OpenCV",
+        "React.js"
+      ],
+      "title": "StegoAudit",
+      "track": "Steganography",
+      "why_it_could_win": "Addresses a specialized CTF domain with an automated utility tool, aligning well with the technical depth judges look for in cybersecurity events."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1246961537",
+        "github:1068831827"
+      ],
+      "pitch": "Real-time firewall proxy intercepting and neutralizing jailbreak attempts and prompt injections for LLM-integrated applications.",
+      "problem_statement": "AI Security",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "Docker"
+      ],
+      "title": "PromptShield AI",
+      "track": "AI Security",
+      "why_it_could_win": "Focuses on emerging AI security vulnerabilities, a hot topic for judges looking for cutting-edge defense mechanisms."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "Automated intelligence gathering tool that correlates public social footprints and metadata into a unified investigative link graph.",
+      "problem_statement": "Open-Source Intelligence (OSINT)",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Neo4j",
+        "TailwindCSS"
+      ],
+      "title": "OSINT-Grapher",
+      "track": "Open-Source Intelligence (OSINT)",
+      "why_it_could_win": "Combines graph intelligence with practical threat investigation, directly mirroring the architecture of past winning platforms like Bito."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [],
+      "pitch": "Lightweight dynamic binary instrumentation tool for rapidly visualizing control flow execution and spotting memory corruption bugs.",
+      "problem_statement": "Binary Exploitation",
+      "stack": [
+        "Python",
+        "C++",
+        "Capstone",
+        "Qt"
+      ],
+      "title": "BinaryTrace",
+      "track": "Binary Exploitation",
+      "why_it_could_win": "Builds genuinely hard engineering tooling that helps reverse engineers and CTF players analyze binaries faster during competitions."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "Automated cryptographic weakness identifier that tests RSA and custom cipher implementations for common padding and factorization flaws.",
+      "problem_statement": "Cryptography",
+      "stack": [
+        "Python",
+        "SageMath",
+        "Flask"
+      ],
+      "title": "CryptoOracle",
+      "track": "Cryptography",
+      "why_it_could_win": "Provides an instant value-add utility for CTF competitors, scoring high on live execution and practical utility."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

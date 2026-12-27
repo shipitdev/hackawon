@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-27T09:16:45.102351+00:00",
+  "grounding": {
+    "domains": [
+      "healthtech",
+      "ai-ml",
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "impact",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1891302",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1140260754"
+      ],
+      "pitch": "A localized IoT biomedical telemetry and anomaly detection unit designed for continuous post-operative patient ward monitoring in collaboration with Neotech Medical Systems.",
+      "problem_statement": "Real-world industrial, healthcare and business problems in collaboration with Neotech Medical Systems Pvt Ltd",
+      "stack": [
+        "Python",
+        "ESP32",
+        "MQTT",
+        "FastAPI",
+        "React"
+      ],
+      "title": "Neotech-Pulse: Edge IoT Post-Operative Vitals Telemetry",
+      "track": "",
+      "why_it_could_win": "Directly aligns with co-organizer Neotech Medical Systems Pvt Ltd's domain of medical hardware and leverages the proven winning pattern of unusual physical builds and edge computing from prior biomedical IoT wins."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:128498473"
+      ],
+      "pitch": "A computer-vision-driven automated pillbox status notification and verification system that ensures accurate ward-level medication dispensing for hospitals.",
+      "problem_statement": "Real-world industrial, healthcare and business problems in collaboration with Neotech Medical Systems Pvt Ltd",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Raspberry Pi",
+        "Flask",
+        "SQLite"
+      ],
+      "title": "MedVision Pillbox: CV-Driven Hospital Medication Dispatcher",
+      "track": "",
+      "why_it_could_win": "Combines physical prototyping with computer vision, directly targeting hospital workflow efficiencies demanded by medical partners."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "An autonomous multi-agent diagnostic platform powered by Isolation Forest models to prevent industrial machinery failures and streamline factory floor operations.",
+      "problem_statement": "Real-world industrial, healthcare and business problems in collaboration with Neotech Medical Systems Pvt Ltd",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LangGraph",
+        "Scikit-Learn",
+        "TimescaleDB"
+      ],
+      "title": "Industrial-Guard: Multi-Agent IoT Machinery Anomaly Detector",
+      "track": "",
+      "why_it_could_win": "Addresses industrial problem statements with robust machine learning and automated alerting, mirroring successful autonomous IoT diagnostics seen in industrial hackathon wins."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered local patient intake and consultation triage app designed to streamline front-desk operations and patient trust building for clinical businesses.",
+      "problem_statement": "Real-world industrial, healthcare and business problems in collaboration with Neotech Medical Systems Pvt Ltd",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API",
+        "TailwindCSS",
+        "PostgreSQL"
+      ],
+      "title": "ClinicTrust: AI Patient Acquisition and Trust Engine for Specialised Clinics",
+      "track": "",
+      "why_it_could_win": "Solves business and medical administrative pain points with a clean, fast-to-deploy web application backed by proven rapid-prototype templates."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A pose-estimation-based biomechanical movement analyzer that evaluates student-athlete form and flags potential musculoskeletal stress injuries using computer vision.",
+      "problem_statement": "Real-world industrial, healthcare and business problems in collaboration with Neotech Medical Systems Pvt Ltd",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "XGBoost",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "BioKinematics: Campus Biomechanical Injury Screening Tool",
+      "track": "",
+      "why_it_could_win": "Showcases advanced computer vision capabilities using MediaPipe, providing concrete measurable impact in physical health and rehabilitation screening."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

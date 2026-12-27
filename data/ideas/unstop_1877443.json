@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-27T09:15:35.621796+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1877443",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1274691349",
+        "github:1474478943"
+      ],
+      "pitch": "A robust rope-climbing robot featuring mechanical cam-cleat gripping and an ESP32-based closed-loop slip detection system to ensure reliable vertical ascent.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Arduino",
+        "IMU Sensors",
+        "DC Stepper Motors"
+      ],
+      "title": "AscentCore: Autonomous Rope-Climbing Robot with Slip-Detection Feedback",
+      "track": "",
+      "why_it_could_win": "Aligns directly with the physical rope-climbing robotics challenge and leverages a live working hardware demo that addresses the core judging criteria of mechanism, creativity, and control approach."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A specialized mechanical climber using a dual-motor differential drive system that monitors rope tension in real-time to dynamically adjust grip pressure.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Raspberry Pi Pico",
+        "Load Cells",
+        "PWM Motor Drivers"
+      ],
+      "title": "VertiGrip: Dual-Motor Differential Rope-Climber with Tension Telemetry",
+      "track": "",
+      "why_it_could_win": "Focuses heavily on clever mechanical design and reliable physical execution, which stands out during live onsite demonstrations against fragile or overly complex builds."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "An autonomous onboard controller utilizing optical flow sensors and limit switches to navigate rope obstacles and halt safely at target waypoints.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "STM32",
+        "Optical Flow Sensor",
+        "Limit Switches"
+      ],
+      "title": "ClimbOS: Autonomous Vertical Navigation and Obstacle Bypass System",
+      "track": "",
+      "why_it_could_win": "Directly targets the control approach and autonomy judging criteria by removing human intervention during the vertical ascent phase."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1273399666",
+        "github:1474478943"
+      ],
+      "pitch": "A safety-first rope-climbing robot outfitted with a centrifugal mechanical backup brake and wireless telemetry for remote emergency stops.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "ESP8266",
+        "RF Transceiver",
+        "Mechanical Spring Brakes"
+      ],
+      "title": "SafeAscent: Fail-Safe Mechanical Braking and Telemetry Rig",
+      "track": "",
+      "why_it_could_win": "Emphasizes the safety and originality of design criterion, ensuring the robot can handle mechanical failures gracefully during live judging rounds."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An ultra-lightweight friction-drive rope climber optimized for maximum vertical speed while maintaining secure purchase on varying rope diameters.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "C++",
+        "Arduino Nano",
+        "Brushless DC Motors",
+        "ESC Control"
+      ],
+      "title": "TensionTrek: Lightweight High-Speed Vertical Racer",
+      "track": "",
+      "why_it_could_win": "Wins through sheer performance on tasks completed speed metrics, offering an exciting, high-adrenaline live demonstration that appeals directly to event judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

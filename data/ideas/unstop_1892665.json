@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-27T09:17:12.167212+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1892665",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A real-time assistant for the 1.5-hour elimination round that simulates penalty risks and recommends optimal problem paths based on historical CTF data.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "Vercel AI SDK"
+      ],
+      "title": "CTF Strategy Simulator & AI Copilot",
+      "track": "",
+      "why_it_could_win": "Targeting the high-stakes elimination round where wrong answers cost flags, this gives teams a tactical edge using defensive agentic logic inspired by winning defense-in-depth frameworks."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A dual-screen companion interface for the top-8 knockout bracket that streamlines live category voting and presents real-time problem distribution for 1v1 matches.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "React",
+        "WebSockets",
+        "TailwindCSS"
+      ],
+      "title": "Head-to-Head Category Voting Visualizer",
+      "track": "",
+      "why_it_could_win": "Addresses the specific workflow of Phase 2 knockout matches, providing judges with a polished, high-production-value dashboard that makes live tournament play engaging."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A modular CLI and web utility containing pre-compiled algorithms for common mathematics and cryptography sub-problems frequently found in space-con CTF competitions.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "SymPy",
+        "CryptoDome",
+        "Streamlit"
+      ],
+      "title": "Automated Math & Crypto Solver Toolkit",
+      "track": "",
+      "why_it_could_win": "Focuses on raw execution speed, minimizing time-to-solution during high-pressure elimination rounds where tie-breakers are decided by who reaches their score first."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1208011447"
+      ],
+      "pitch": "A proxy middleware designed for CTF challenges involving AI or web exploitation, offering automated input hardening and real-time exploit detection.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Docker"
+      ],
+      "title": "Adversarial Prompt and Payload Sanitizer",
+      "track": "",
+      "why_it_could_win": "Leverages proven defense-in-depth patterns from hackathon winners to build robust security tooling suited for a competitive hacking environment."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An event-sourcing platform that records every submission, penalty, and score shift during the CTF event and renders them as replayable match graphs.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Neo4j",
+        "Chart.js"
+      ],
+      "title": "CTF Telemetry & Match Replay Engine",
+      "track": "",
+      "why_it_could_win": "Delivers a visually striking, graph-based demo that works out of the box, appealing directly to organizers and judges looking for post-event analytics."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

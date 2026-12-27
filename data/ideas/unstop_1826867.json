@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-27T09:14:54.989503+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1826867",
+  "ideas": [
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A quantitative finance platform combining simulated quantum annealers with LightGBM risk models for extreme market volatility prediction.",
+      "problem_statement": "Quant Finance: Algorithmic trading, financial modelling and risk analytics.",
+      "stack": [
+        "Python",
+        "Qiskit",
+        "LightGBM",
+        "FastAPI",
+        "Next.js"
+      ],
+      "title": "QuantumRisk-ML: Hybrid Portfolio Stress-Testing Platform",
+      "track": "Quant Finance",
+      "why_it_could_win": "Combines a frontier track (Quantum Computing/Quant Finance) with a proven architecture pattern from the winning Bito repository (Focal LightGBM combined with advanced risk modeling) that appeals directly to finance judges."
+    },
+    {
+      "build_hours": 34,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An offline, zero-infrastructure cybersecurity incident and threat intelligence mesh network for critical infrastructure defense.",
+      "problem_statement": "Cybersecurity: Cryptography, network security and threat intelligence.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "LoRa",
+        "Python",
+        "React"
+      ],
+      "title": "MeshGuardian: Decentralized Threat Intelligence Sharing via ESP-NOW and LoRa",
+      "track": "Cybersecurity",
+      "why_it_could_win": "Leverages hard engineering in edge networking inspired by the HACKATHON-prahari-link win, standing out in a cybersecurity track by solving hardware-level resilience."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "An autonomous drone telemetry and obstacle avoidance system utilizing MediaPipe Pose-derived kinematic models optimized for edge processors.",
+      "problem_statement": "Robo-Autonomics: Robotics, embedded systems and autonomous technologies.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "ROS2",
+        "PyTorch"
+      ],
+      "title": "AeroGait-CV: Edge Autonomous Drone Navigation via Biomechanical Vision",
+      "track": "Robo-Autonomics",
+      "why_it_could_win": "Translates a proven computer vision architecture from sports biomechanics (CricketVision_AI) directly into the Robo-Autonomics track for real-time edge processing."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1077481559"
+      ],
+      "pitch": "A decentralized data-ownership and monetization marketplace enforcing granular access control via Corda DIDs and Solana smart contracts.",
+      "problem_statement": "Web3: Blockchain, decentralised applications and digital identity.",
+      "stack": [
+        "TypeScript",
+        "Rust",
+        "Solana",
+        "Corda",
+        "Next.js"
+      ],
+      "title": "SolDID-DataEx: Sovereign Digital Identity Marketplaces for Generative Datasets",
+      "track": "Web3",
+      "why_it_could_win": "Directly mimics the datasov win structure by combining decentralized digital identities with verifiable data trading, providing a tangible utility for Web3 judges."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A simulation environment for evaluating lattice-based post-quantum cryptography resistance against simulated quantum algorithm attacks.",
+      "problem_statement": "Quantum Computing: Quantum algorithms, simulation and quantum information processing.",
+      "stack": [
+        "Python",
+        "Qiskit",
+        "Rust",
+        "FastAPI"
+      ],
+      "title": "Q-Inherent: Quantum-Safe Cryptographic Protocol Simulator",
+      "track": "Quantum Computing",
+      "why_it_could_win": "Bridges the gap between theoretical quantum computing and practical cybersecurity needs, ensuring high technical complexity that scores well among academic and technical judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

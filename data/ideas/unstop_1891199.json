@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-27T09:16:35.470497+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1891199",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1199751414",
+        "github:1423778544"
+      ],
+      "pitch": "A multi-agent system that runs automated security audits and architectural compliance checks directly inside pull requests using Model Context Protocol (MCP).",
+      "problem_statement": "Generative AI & Agentic AI",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "MCP",
+        "TypeScript"
+      ],
+      "title": "AgentFlow: Distributed Agentic Code Reviewer",
+      "track": "Generative AI & Agentic AI",
+      "why_it_could_win": "Aligns with the Generative AI & Agentic AI track while mirroring the exact architecture of proven hackathon winners that leverage MCP servers and coding agents."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An automated context capture tool that indexes engineering Slack threads, terminal commands, and local git diffs to generate searchable onboarding guides for new hires.",
+      "problem_statement": "Startup & Product Innovation",
+      "stack": [
+        "Python",
+        "ChromaDB",
+        "FastAPI",
+        "React"
+      ],
+      "title": "DevMemory: Engineering Knowledge Offloader",
+      "track": "Startup & Product Innovation",
+      "why_it_could_win": "Directly solves a universal engineering team pain point that judges experience daily, similar to the 1st place winner at the AI Hackathon 2026."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An AI debugging agent that intercepts server runtime exceptions, performs root-cause tracing across multiple source files, writes unit tests, and creates draft pull requests.",
+      "problem_statement": "Artificial Intelligence & Machine Learning",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "OpenAI API"
+      ],
+      "title": "TraceFix: Automated Runtime Error Healing Agent",
+      "track": "Artificial Intelligence & Machine Learning",
+      "why_it_could_win": "Demonstrates genuinely complex engineering by closing the loop from exception capture to automated code repair, echoing the IBM Bob Dev Day Hackathon winner."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:965357458"
+      ],
+      "pitch": "A lightweight governance proxy for LLM applications that monitors token usage, intercepts prompt injections, and logs ethical compliance telemetry in real-time.",
+      "problem_statement": "Cybersecurity & Blockchain",
+      "stack": [
+        "Go",
+        "FastAPI",
+        "Redis",
+        "React"
+      ],
+      "title": "EthicalGuard: Open-Source AI Telemetry & Guardrails",
+      "track": "Cybersecurity & Blockchain",
+      "why_it_could_win": "Combines cybersecurity with AI governance, a high-value domain for judges looking for robust enterprise-ready solutions."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1169394966"
+      ],
+      "pitch": "A drag-and-drop canvas for composing prompt-driven micro-agents and piping unstructured data outputs into structured web components instantly.",
+      "problem_statement": "Web & Mobile App Development",
+      "stack": [
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "Node.js"
+      ],
+      "title": "PromptCircuit: Visual Vibe Coding Workflow Builder",
+      "track": "Web & Mobile App Development",
+      "why_it_could_win": "Appeals directly to the 'Vibe Coding' trend mentioned in the event description, offering an intuitive live demo that judges can test instantly in their browsers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
