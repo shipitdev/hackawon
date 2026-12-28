@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-28T10:10:14.459508+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "unique-data",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1877801",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "An NLP system that analyzes thousands of customer support transcripts, extracts latent friction drivers, and builds an auditable chain of evidence to answer why customers churn or complain.",
+      "problem_statement": "Build an AI system that makes sense of thousands of daily customer conversations, knowing why they happened and giving answers people can trust.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "OpenAI",
+        "FastAPI",
+        "React"
+      ],
+      "title": "VeritasChat: Root-Cause Customer Conversation Intelligence",
+      "track": "Natural Language Processing",
+      "why_it_could_win": "Directly hits the core hackathon theme of moving past what happened to finding the 'why' in conversations, while emphasizing trust and audibility similar to DataVeritas data integrity scoring."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "A multi-agent LLM pipeline that ingests messy customer service ticket logs, clusters underlying product failure modes using vector embeddings, and generates verified root-cause executive briefs.",
+      "problem_statement": "Build an AI system that makes sense of thousands of daily customer conversations, knowing why they happened and giving answers people can trust.",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "Qdrant",
+        "Gemini API",
+        "Next.js"
+      ],
+      "title": "AgenticRoot: Autonomous Multi-Agent Support Log Diagnostician",
+      "track": "Large Language Models",
+      "why_it_could_win": "Leverages advanced multi-agent orchestration patterns proven in hackathons like SEAL to handle complex, noisy text data datasets."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1266090747",
+        "github:1171690684"
+      ],
+      "pitch": "A data-profiling dashboard for unstructured customer communications that detects underlying intent shifts, flags algorithmic bias in automated classification, and visualizes sentiment drivers.",
+      "problem_statement": "Build an AI system that makes sense of thousands of daily customer conversations, knowing why they happened and giving answers people can trust.",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Scikit-learn",
+        "Streamlit",
+        "Transformers"
+      ],
+      "title": "TrustTrace: Explainable Conversational Sentiment & Intent Profiler",
+      "track": "Data Science",
+      "why_it_could_win": "Combines robust data profiling with bias detection and explainability features that build high judge trust."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1264341850",
+        "github:1200926140"
+      ],
+      "pitch": "An end-to-end pipeline that ingests recorded customer support phone calls, transcribes them with local open models, and surfaces verified causal insights through a searchable semantic interface.",
+      "problem_statement": "Build an AI system that makes sense of thousands of daily customer conversations, knowing why they happened and giving answers people can trust.",
+      "stack": [
+        "TypeScript",
+        "Whisper",
+        "Qwen",
+        "PostgreSQL",
+        "TailwindCSS"
+      ],
+      "title": "AudioInsight: Voice-to-Action Conversational Intelligence Pipeline",
+      "track": "Artificial Intelligence",
+      "why_it_could_win": "Demonstrates heavy full-stack and pipeline engineering using open models to process raw audio data into structured business intelligence."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "A metacognitive benchmarking tool that evaluates how well customer support LLMs reason over multi-turn conversation logs, ensuring diagnostic consistency before answers are delivered to enterprise stakeholders.",
+      "problem_statement": "Build an AI system that makes sense of thousands of daily customer conversations, knowing why they happened and giving answers people can trust.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Hugging Face",
+        "FastAPI",
+        "Streamlit"
+      ],
+      "title": "MetaConversations: 3-Turn Metacognitive Evaluator for Support LLMs",
+      "track": "Artificial Intelligence",
+      "why_it_could_win": "Adapts award-winning metacognitive benchmark architectures to solve the problem of trust and accuracy in enterprise conversational analytics."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

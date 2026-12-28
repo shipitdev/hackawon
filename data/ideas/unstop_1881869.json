@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-28T10:10:50.098777+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1881869",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A mobile-first natural language image editing app that combines segmentation masks with conversational instructions for precise mobile photo manipulation.",
+      "problem_statement": "Design a mobile-first AI editor that understands natural-language instructions and makes precise edits on a phone while keeping the user in control.",
+      "stack": [
+        "React Native",
+        "FastAPI",
+        "PyTorch",
+        "Segment Anything Model"
+      ],
+      "title": "PromptCanvas Mobile",
+      "track": "Applied AI",
+      "why_it_could_win": "Directly targets the core challenge description by focusing heavily on mobile UI workflow and user control over automated mask generations."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [],
+      "pitch": "An AI image editor designed around a timeline and history tree, allowing users to roll back or modify specific natural-language editing steps independently.",
+      "problem_statement": "Bridge the gap between a natural-language prompt and the final edited image while keeping the user in control.",
+      "stack": [
+        "Flutter",
+        "Python",
+        "Stable Diffusion Inpainting",
+        "OpenCV"
+      ],
+      "title": "LayerPrompt",
+      "track": "Image Processing",
+      "why_it_could_win": "Solves the exact user-control pain point by treating natural-language prompts as non-destructive adjustment layers rather than blind style transfers."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A mobile web app featuring localized region selection via tap-and-describe, letting users point at objects in photos and give conversational removal or modification commands.",
+      "problem_statement": "Understand natural-language instructions and make precise edits on a phone while keeping the user in control.",
+      "stack": [
+        "Next.js",
+        "TailwindCSS",
+        "Hugging Face Inference API",
+        "ONNX Runtime"
+      ],
+      "title": "SnapFix AI",
+      "track": "Product Design",
+      "why_it_could_win": "Addresses mobile constraints effectively by prioritizing touch-based region anchoring combined with concise prompt execution."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [],
+      "pitch": "An interactive mobile image editing companion that suggests micro-adjustments and lighting tweaks via chat bubbles, executing edits via pretrained pretrained diffusion models.",
+      "problem_statement": "Bridge the gap between a natural-language prompt and the final edited image.",
+      "stack": [
+        "React",
+        "Node.js",
+        "Transformers.js",
+        "Tailwind CSS"
+      ],
+      "title": "InpaintChat",
+      "track": "Applied AI",
+      "why_it_could_win": "Demonstrates clear separation between conversational intent parsing and fast local execution using pre-trained model APIs, avoiding training from scratch."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [],
+      "pitch": "A mobile editing interface marrying touch gestures (lasso and swipe) with text prompts to constrain AI edits to exact visual boundaries.",
+      "problem_statement": "Make precise edits on a phone while keeping the user in control.",
+      "stack": [
+        "React Native",
+        "Expo",
+        "Python",
+        "ControlNet"
+      ],
+      "title": "GesturePrompt Editor",
+      "track": "Product Design",
+      "why_it_could_win": "Wins on superior UX design for mobile devices, aligning with the hackathon's heavy emphasis on product design and user control."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

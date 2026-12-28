@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-28T10:10:01.412962+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain",
+      "polish"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1865987",
+  "ideas": [
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "Engineering lifecycle intelligence platform capturing institutional memory and internal design docs automatically before developers leave.",
+      "problem_statement": "Real, unsolved engineering problems instead of generic wrappers",
+      "stack": [
+        "FastAPI",
+        "Chroma",
+        "LangGraph",
+        "Python",
+        "React"
+      ],
+      "title": "EngiVault",
+      "track": "",
+      "why_it_could_win": "Targets direct pain points for engineering managers and CTOs acting as judges, mirroring the architecture of past winners that solve real development lifecycle bottlenecks."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "Offline AI code reviewer running entirely on local hardware and NPUs to enforce repository safety, style guides, and vulnerability detection without cloud costs.",
+      "problem_statement": "Real, unsolved engineering problems instead of generic wrappers",
+      "stack": [
+        "Python",
+        "ONNX Runtime",
+        "Flask",
+        "Transformers"
+      ],
+      "title": "NPU CodeSherpa",
+      "track": "",
+      "why_it_could_win": "Demonstrates deep systems understanding and hardware efficiency, aligning with high-value engineering criteria emphasized by technical judges."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "Autonomous data engineering incident response platform with evidence gates, automated root-cause root diagnosis, and verified git patch generation.",
+      "problem_statement": "Real, unsolved engineering problems instead of generic wrappers",
+      "stack": [
+        "Python",
+        "Claude API",
+        "DataHub",
+        "FastAPI"
+      ],
+      "title": "DataIncidentGuard",
+      "track": "",
+      "why_it_could_win": "Solves complex data pipeline reliability issues which appeal to enterprise-focused judges looking for production-ready engineering solutions."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "Dependency-aware Kanban board featuring a strict DAG scheduling engine, cycle rejection, delay propagation, and critical-path detection for complex multi-team sprints.",
+      "problem_statement": "Real, unsolved engineering problems instead of generic wrappers",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "NetworkX",
+        "React",
+        "Docker"
+      ],
+      "title": "TaskFlow DAG Engine",
+      "track": "",
+      "why_it_could_win": "Combines graph algorithms with practical developer tooling, showing algorithmic depth that stands out in technical evaluations."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1199751414"
+      ],
+      "pitch": "Federated Model Context Protocol (MCP) server integration on Kubernetes clusters for automated diagnostic agents inspecting cluster health and creating corrective ArgoCD manifests.",
+      "problem_statement": "Real, unsolved engineering problems instead of generic wrappers",
+      "stack": [
+        "Python",
+        "Kubernetes",
+        "ArgoCD",
+        "MCP",
+        "Docker"
+      ],
+      "title": "GitOps Clinic Agent",
+      "track": "",
+      "why_it_could_win": "Leverages cutting-edge agent communication protocols and infrastructure automation, making it immensely attractive to DevOps-savvy engineering judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

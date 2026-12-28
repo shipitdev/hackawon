@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-28T10:11:52.098800+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1894842",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1366845488"
+      ],
+      "pitch": "An ESP32-powered mobile robot equipped with computer vision to inspect fields and estimate harvest loss instantly.",
+      "problem_statement": "Robotics & Automation",
+      "stack": [
+        "Python",
+        "ESP32",
+        "OpenCV",
+        "Arduino",
+        "YOLO"
+      ],
+      "title": "RoboHarvest Agro-Bot: Real-Time Crop Loss and Yield Optimization System",
+      "track": "Robotics & Automation",
+      "why_it_could_win": "Combines physical mechanical hardware with functional computer vision telemetry, following the winning blueprint of agro-robotics hacks that demonstrate live utility."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "A closed-loop sensor rig using accelerometers and fast machine learning on edge devices to predict industrial motor failures.",
+      "problem_statement": "Machine Design & Mechanism",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "FastAPI",
+        "ESP32",
+        "TimescaleDB"
+      ],
+      "title": "Smart-Vibe: IoT Mechanical Vibration & Anomaly Diagnostics Unit",
+      "track": "Machine Design & Mechanism",
+      "why_it_could_win": "Leverages hard engineering anomaly detection combined with physical sensors, mirroring the winning closed-loop IoT diagnostic approach."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1423023064"
+      ],
+      "pitch": "A deterministic resource governor and 3D digital twin simulating fluid thermal dynamics for renewable microgrids.",
+      "problem_statement": "Thermal & Energy Systems",
+      "stack": [
+        "Python",
+        "Arduino",
+        "Constraint Solver",
+        "NumPy"
+      ],
+      "title": "ThermoTwin: Digital Twin and Constraint-Solver for Hybrid Thermal Energy Loops",
+      "track": "Thermal & Energy Systems",
+      "why_it_could_win": "Brings rigorous mathematical constraint-solving and digital twinning which deeply impresses mechanical and energy system judges."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1141364034"
+      ],
+      "pitch": "A physical verification mechanism combining conductive ink signatures and microcontroller scanners to authenticate recycled materials.",
+      "problem_statement": "Sustainable Energy and Materials",
+      "stack": [
+        "Python",
+        "ESP32",
+        "Google Cloud",
+        "Custom Analog Sensors"
+      ],
+      "title": "EcoSign: Hardware-Secured Traceability Tag for Sustainable Materials",
+      "track": "Sustainable Energy and Materials",
+      "why_it_could_win": "Directly incorporates an unusual physical build with anti-counterfeiting hardware signatures that stand out among software-only projects."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1010199928"
+      ],
+      "pitch": "A scaled automobile dynamometer test bench using edge computing to optimize regenerative braking efficiency in real time.",
+      "problem_statement": "Automobile Innovation",
+      "stack": [
+        "Python",
+        "Raspberry Pi",
+        "TensorFlow Lite",
+        "C++"
+      ],
+      "title": "AeroBrake: Edge-AI Controlled Regenerative Braking Test Bench",
+      "track": "Automobile Innovation",
+      "why_it_could_win": "Features an active hardware setup with live data telemetry that proves functional merit under real mechanical constraints."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

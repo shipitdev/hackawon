@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-28T10:10:22.180460+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1877961",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "A high-performance out-of-order RISC-V core implementing Tomasulo's algorithm in Verilog HDL for low-latency integer math.",
+      "problem_statement": "CHIPATHON – Digital Design: Dive into digital hardware design, processor architecture, and RTL development using Verilog HDL focusing on RISC-V.",
+      "stack": [
+        "Verilog",
+        "RISC-V",
+        "GTKWave",
+        "Yosys",
+        "Icarus Verilog"
+      ],
+      "title": "RV32IM Custom Out-of-Order Coprocessor",
+      "track": "CHIPATHON",
+      "why_it_could_win": "Demonstrates genuinely hard engineering by tackling microarchitecture design, mirroring a proven winning approach from advanced hardware hackathons."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "Real-time harmonic distortion and power factor anomaly detector built for the Vicharak Shrike Lite platform.",
+      "problem_statement": "BLINK_LED – Hands-on Hardware Workshop: Introducing participants to FPGA-based hardware development through the Vicharak Shrike Lite platform.",
+      "stack": [
+        "Verilog",
+        "Vicharak Shrike Lite",
+        "Python",
+        "FPGA Toolchain"
+      ],
+      "title": "FPGA-Based Smart Grid Power Quality Analyzer",
+      "track": "BLINK_LED",
+      "why_it_could_win": "Leverages the specific workshop hardware platform (Vicharak Shrike Lite) to deliver a working physical demonstration of real-time industrial telemetry."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A precision analog circuit for carrier recovery and frequency demodulation optimized for noisy communication channels.",
+      "problem_statement": "LIVEWIRE – Analog Electronics: Explore the world of analog electronics and communication systems, putting circuit design and signal processing to the test.",
+      "stack": [
+        "LTspice",
+        "Breadboard",
+        "Operational Amplifiers",
+        "Oscilloscope"
+      ],
+      "title": "Analog Phase-Locked Loop Demodulator",
+      "track": "LIVEWIRE",
+      "why_it_could_win": "Focuses on rigorous analog fundamentals, signal processing math, and a live hardware oscilloscope bench demo."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1274691349"
+      ],
+      "pitch": "A lightweight custom matrix multiplier coprocessor attached to a RV32I soft core for edge inference.",
+      "problem_statement": "CHIPATHON – Digital Design: Dive into digital hardware design, processor architecture, and RTL development using Verilog HDL focusing on RISC-V.",
+      "stack": [
+        "Verilog",
+        "RISC-V",
+        "C++",
+        "Vivado"
+      ],
+      "title": "Hardware-Accelerated RISC-V Neural Net Accelerator",
+      "track": "CHIPATHON",
+      "why_it_could_win": "Combines processor architecture with trending edge AI hardware acceleration, appealing directly to digital design judges looking for scalability."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1144331507"
+      ],
+      "pitch": "An analog-frontend filter coupled with an envelope detector to trigger offline hardware alerts for structural stress.",
+      "problem_statement": "LIVEWIRE – Analog Electronics: Explore the world of analog electronics and communication systems, putting circuit design and signal processing to the test.",
+      "stack": [
+        "Analog Filters",
+        "Active Rectifiers",
+        "Microcontrollers",
+        "PCB Design"
+      ],
+      "title": "Low-Power Acoustic Sensor Node for Anomaly Detection",
+      "track": "LIVEWIRE",
+      "why_it_could_win": "Features an unusual physical build combining discrete analog filters with real-world sensor payloads that stand out in hardware judging."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

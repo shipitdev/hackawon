@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-28T10:12:00.348238+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1895289",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1370167028"
+      ],
+      "pitch": "A computer vision system that monitors human-robot collaborative workstations in real-time to prevent musculoskeletal strain and safety hazards.",
+      "problem_statement": "Industry 5.0 envisions close collaboration between humans and robots on manufacturing floors, but current safety systems only stop robots on collision rather than predicting ergonomic fatigue or unsafe repetitive stress over long shifts.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "Flask",
+        "TensorFlow"
+      ],
+      "title": "Industry 5.0 Human-Robot Co-Worker Ergonomic Monitor",
+      "track": "",
+      "why_it_could_win": "Directly targets the Industry 5.0 and Emerging Technologies theme requested by ADMIEZO Solutions, demonstrating a concrete manufacturing use case for job offers."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "An autonomous multi-agent system that analyzes IoT sensor and operational log streams to flag regulatory and ISO standard compliance violations in real-time.",
+      "problem_statement": "Emerging smart factories generate massive unstructured operational logs that human compliance officers cannot manually audit until after fines or failures occur.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Pandas",
+        "Groq"
+      ],
+      "title": "Agentic Compliance Auditor for Automated Industrial Logs",
+      "track": "",
+      "why_it_could_win": "Employs an agentic workflow which is highly favored by judges looking for advanced intelligence implementations rather than basic wrappers."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A lightweight predictive analytics dashboard that forecasts microgrid energy consumption peaks and dynamically routes renewable energy sources.",
+      "problem_statement": "Decentralized renewable energy grids face intermittency issues that standard centralized cloud schedulers fail to resolve quickly enough at the local edge level.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Python",
+        "LightGBM",
+        "TailwindCSS"
+      ],
+      "title": "Edge-AI Smart Grid Load Balancer Simulator",
+      "track": "",
+      "why_it_could_win": "Focuses on hard engineering and optimization in the sustainability and Industry 5.0 domain, aligning with R&D work opportunities."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A local RAG engine that ingests scientific whitepapers and automatically extracts structured synthesis matrices, gap analyses, and experiment designs.",
+      "problem_statement": "R&D teams waste hundreds of hours manually reading and synthesizing overlapping academic literature before starting new prototyping cycles.",
+      "stack": [
+        "Python",
+        "ChromaDB",
+        "FastAPI",
+        "Streamlit",
+        "LlamaIndex"
+      ],
+      "title": "Autonomous Research Synthesis Engine for R&D Teams",
+      "track": "",
+      "why_it_could_win": "Solves an immediate operational pain point for technical evaluators and hiring managers who review complex literature daily."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "An edge application that detects deepfakes and manipulated audio-video streams in corporate video calls using frame-level artifact analysis.",
+      "problem_statement": "Synthetic identity fraud and AI-generated deepfake video calls are rapidly escalating threats against enterprise remote hiring and onboarding processes.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "FastAPI",
+        "Next.js"
+      ],
+      "title": "Multi-Modal Forensic Voice and Video Authenticator",
+      "track": "",
+      "why_it_could_win": "Demonstrates live camera feed processing and immediate threat detection, ensuring an impressive and verifiable live demo."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

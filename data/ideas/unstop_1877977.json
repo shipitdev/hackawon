@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-28T10:10:32.260944+00:00",
+  "grounding": {
+    "domains": [
+      "data",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1877977",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A dedicated, rule-compliant image processing desktop application for stacking and calibrating raw astrophotography frames without AI.",
+      "problem_statement": "Process around 7 datasets containing raw astrophotography images, submit final processed images and extra details, and give a presentation on the processing steps and extracted information.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "PyQt",
+        "NumPy",
+        "Astropy"
+      ],
+      "title": "AstroStack: Precision Astrophotography Calibration Pipeline",
+      "track": "",
+      "why_it_could_win": "Strict adherence to the 'no AI for image processing' rule while delivering an exceptional graphical user interface for aligning, stacking, and stretching raw FITS/RAW files will win over judges looking for true technical mastery over machine learning shortcuts."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "An image analysis suite built to extract scientific metrics, star density maps, and celestial coordinates from processed raw astronomical data.",
+      "problem_statement": "Process around 7 datasets containing raw astrophotography images, submit final processed images and extra details, and give a presentation on the processing steps and extracted information.",
+      "stack": [
+        "Python",
+        "SciPy",
+        "Photutils",
+        "Matplotlib",
+        "Streamlit"
+      ],
+      "title": "NebulaMetrics: Automated Feature Extraction Toolkit for Raw Astro Images",
+      "track": "",
+      "why_it_could_win": "Directly targets the requirement to extract information from the data by implementing astrometric plate solving and photometric analysis instead of just making pretty pictures."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "A specialized workbench allowing astronomers and judges to side-by-side compare noise reduction, gradient removal, and color calibration across all 7 provided datasets.",
+      "problem_statement": "Process around 7 datasets containing raw astrophotography images, submit final processed images and extra details, and give a presentation on the processing steps and extracted information.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "DeepSky Inspector: Multi-Dataset Calibration & Comparison Workbench",
+      "track": "",
+      "why_it_could_win": "Focuses on presentation quality and comparative analysis, ensuring the team's final submission and presentation stand out with rigorous documentation of processing parameters."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [],
+      "pitch": "A robust command-line and GUI utility executing traditional algorithmic image processing (wavelet transforms, median stacking, histogram equalization) tailored for raw astronomy datasets.",
+      "problem_statement": "Process around 7 datasets containing raw astrophotography images, submit final processed images and extra details, and give a presentation on the processing steps and extracted information.",
+      "stack": [
+        "C++",
+        "OpenCV",
+        "Qt",
+        "Python"
+      ],
+      "title": "SpectraScope: Traditional Algorithm Suite for Deep Sky Processing",
+      "track": "",
+      "why_it_could_win": "Emphasizes hard engineering and traditional signal processing mathematics, avoiding any risk of disqualification from prohibited AI usage while showcasing deep domain knowledge."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:435231380"
+      ],
+      "pitch": "An integrated notebook environment that logs every step of the astrophotography calibration pipeline and instantly generates presentation-ready visualization slides.",
+      "problem_statement": "Process around 7 datasets containing raw astrophotography images, submit final processed images and extra details, and give a presentation on the processing steps and extracted information.",
+      "stack": [
+        "Python",
+        "Jupyter",
+        "Marimo",
+        "Plotly"
+      ],
+      "title": "AstroNote: Interactive Presentation & Processing Journal",
+      "track": "",
+      "why_it_could_win": "Solves the mandatory presentation aspect brilliantly by automating the generation of visual logs, charts, and step-by-step processing proof required by the judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

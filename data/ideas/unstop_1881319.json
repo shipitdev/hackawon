@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-28T10:10:40.803020+00:00",
+  "grounding": {
+    "domains": [
+      "hardware",
+      "security",
+      "civic"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1881319",
+  "ideas": [
+    {
+      "build_hours": 22,
+      "inspired_by": [],
+      "pitch": "A software suite that parses, reconstructs, and visualizes drone telemetry logs and flight controller dumps for post-incident forensic investigation.",
+      "problem_statement": "Drone forensics and digital investigation of crashed or seized UAVs",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "FastAPI",
+        "React",
+        "Leaflet.js"
+      ],
+      "title": "SkyTrace Flight Forensics",
+      "track": "",
+      "why_it_could_win": "Targeted directly at the organizing university's core forensic domain (National Forensic Sciences University), fitting the exact focus of drone forensics and cyber-investigation."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1284625256"
+      ],
+      "pitch": "A software-defined simulation dashboard that detects GPS spoofing and RF jamming anomalies in drone telemetry streams in real-time.",
+      "problem_statement": "Drone cybersecurity and counter-UAS electronic warfare forensics",
+      "stack": [
+        "Python",
+        "Node.js",
+        "WebSockets",
+        "TailwindCSS"
+      ],
+      "title": "AeroJam Shield",
+      "track": "",
+      "why_it_could_win": "Mirrors the engineering complexity and defense-tech relevance of award-winning projects like Aegis-Edge, appealing directly to security-focused judges."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An automated triage tool that extracts, decrypts, and analyzes onboard flash storage dumps and metadata logs from seized commercial drones.",
+      "problem_statement": "Digital forensics and evidence extraction from seized UAV hardware",
+      "stack": [
+        "Python",
+        "Flask",
+        "Electron",
+        "SQLite"
+      ],
+      "title": "UAV BlackBox Extractor",
+      "track": "",
+      "why_it_could_win": "Combines digital forensics with practical investigative workflow tools, ensuring an immediately demonstrable and working proof-of-concept for examiners."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An ad-hoc LoRa and Wi-Fi mesh communication protocol simulator for maintaining command-and-control with drones during localized communication blackouts.",
+      "problem_statement": "Secure drone communication and disaster response networking",
+      "stack": [
+        "TypeScript",
+        "C++",
+        "ESP-NOW",
+        "React"
+      ],
+      "title": "MeshSky Emergency Bridge",
+      "track": "",
+      "why_it_could_win": "Adapts the proven distributed-systems mesh architecture seen in winning disaster-response hackathon projects to the specific context of aerial operations."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A compliance and forensic auditing tool that verifies whether a drone's executed flight path violated restricted airspace or privacy boundaries.",
+      "problem_statement": "Drone regulatory compliance, geofencing enforcement, and airspace forensics",
+      "stack": [
+        "Python",
+        "GeoPandas",
+        "Streamlit",
+        "PostGIS"
+      ],
+      "title": "GeoFence Verifier",
+      "track": "",
+      "why_it_could_win": "Provides a clear software utility that legal, forensic, and aviation authorities can immediately test and evaluate during judging."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

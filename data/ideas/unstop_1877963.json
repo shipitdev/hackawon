@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-28T10:10:27.291511+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "sustainability"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1877963",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "A pipeline leveraging Sentinel-1 Synthetic Aperture Radar (SAR) data to see through monsoon cloud cover, mapping hidden surface-water dynamics and reservoir levels in real-time.",
+      "problem_statement": "Monsoon Memory",
+      "stack": [
+        "Python",
+        "Google Earth Engine",
+        "Rasterio",
+        "FastAPI",
+        "React"
+      ],
+      "title": "CloudGap SAR: Monsoon Surface Water Dynamics",
+      "track": "Monsoon Memory",
+      "why_it_could_win": "Addresses the explicit need to handle cloud cover limitations in monsoon regions using radar data, providing immediate actionable insights for water management that align with scientific reasoning criteria."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:923146379"
+      ],
+      "pitch": "An environmental time-series forecasting tool that predicts reservoir drawdown rates and drought anomalies weeks in advance using historical satellite observations.",
+      "problem_statement": "Monsoon Memory",
+      "stack": [
+        "Python",
+        "Jupyter Notebook",
+        "XGBoost",
+        "Pandas",
+        "Plotly"
+      ],
+      "title": "DroughtCast: Regional Water Extent & Anomaly Forecasting",
+      "track": "Monsoon Memory",
+      "why_it_could_win": "Combines predictive modeling with time-series environmental data, scoring high on model generalization and practical problem-solving for water resource planning."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:927292639",
+        "github:935702069"
+      ],
+      "pitch": "A computer vision platform that processes multispectral satellite imagery (Sentinel-2) to accurately compute Normalized Burn Ratio (NBR) and map immediate wildfire severity zones.",
+      "problem_statement": "After the Shock",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "GeoPandas",
+        "Leaflet.js",
+        "Flask"
+      ],
+      "title": "BurnScale: Multispectral Wildfire Severity Mapping",
+      "track": "After the Shock",
+      "why_it_could_win": "Directly targets the core challenge of burn severity mapping with a reproducible ML pipeline, utilizing proven geospatial segmentation techniques similar to successful infrastructure inspection models."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:935702069"
+      ],
+      "pitch": "A predictive model analyzing historical vegetation indices (NDVI/EVI) to forecast post-fire ecosystem recovery timelines and identify vulnerable non-regenerating sectors.",
+      "problem_statement": "After the Shock",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "Streamlit",
+        "Earth Engine API"
+      ],
+      "title": "EcoRecovery: Post-Fire Ecosystem Trajectory Predictor",
+      "track": "After the Shock",
+      "why_it_could_win": "Focuses on long-term ecological impact and recovery forecasting, demonstrating the deep scientific reasoning and innovative modeling expected by the judging panel."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1234067949",
+        "github:1079913400"
+      ],
+      "pitch": "A unified dashboard combining optical and radar imagery to continuously monitor water body surface extents regardless of weather conditions, giving authorities early flood and drought indicators.",
+      "problem_statement": "Monsoon Memory",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Python",
+        "GeoTIFF.js",
+        "Node.js"
+      ],
+      "title": "AquaWatch-SAR: Multi-Sensor Reservoir Intelligence",
+      "track": "Monsoon Memory",
+      "why_it_could_win": "Leverages interactive visualizations coupled with robust geospatial data processing, a winning combination for hackathons emphasizing practical demonstration of remote sensing insights."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
