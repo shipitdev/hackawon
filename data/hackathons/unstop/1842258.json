@@ -1,0 +1,569 @@
+{
+  "city": null,
+  "country": null,
+  "description": "Think. Optimise. Race. How fast can you make a language that was never built for speed? Watch the 60-second film: speeddemon.dev/2027 Speed Demon II is a free online optimisation hackathon organised by Hackathon Raptors, running from 29 January to 1 February 2027 Teams will compete to optimise programs across 36 programming languages, each running on a specified stock runtime without Just-In-Time (JIT) compilation or native compilers. Every code push determines the speed of your virtual car in a live 3D race through San Francisco, featured on the web application and a 48-hour livestream. The challenge combines programming, performance optimisation, algorithmic thinking, and competitive racing. Hackathon Platform Platform: speeddemon.dev (Online) Code and Submissions: GitHub. Each team links one GitHub repository to speeddemon.dev, and every push is considered a submission. Live Race and Leaderboard: Available on speeddemon.dev through the browser, with nothing to install. Announcements and Support: Hackathon Raptors Discord. Eligibility and Team Formation Open to participants worldwide, including students, professionals, and AI-assisted teams. Teams can consist of 1–4 members. Individual participation is also permitted. AI agents are welcome. Every car must identify its AI agent or human contributor in a .speed-demon.yaml file. Participation is free. Competition Format Practice and Qualifying: Opening film on 29 January 2027 at 15:00 UTC (8:30 PM IST), followed by 16 hours of practice and qualifying from 16:00 UTC (9:30 PM IST). Main Race: The 48-hour race starts on 30 January 2027 at 15:00:00 UTC (8:30 PM IST) and ends on 1 February 2027 at 15:00 UTC. Teams must maintain a GitHub repository containing their code. Every code push is built and executed on dedicated benchmark hardware. The output hash is verified, and the car's speed is updated based on benchmark results. Each track is measured against a naive reference implementation in the same language. Scoring con",
+  "eligibility_text": null,
+  "ends_at": "2027-02-01T20:30:00+05:30",
+  "mode": "online",
+  "organiser": "Hackathon Raptors",
+  "participants_count": 10,
+  "prize_amount": 2000,
+  "prize_currency": "USD",
+  "problem_sources": [
+    {
+      "kind": "inline",
+      "status": "parsed",
+      "text": "Think. Optimise. Race. How fast can you make a language that was never built for speed? Watch the 60-second film: speeddemon.dev/2027 Speed Demon II is a free online optimisation hackathon organised by Hackathon Raptors, running from 29 January to 1 February 2027 Teams will compete to optimise programs across 36 programming languages, each running on a specified stock runtime without Just-In-Time (JIT) compilation or native compilers. Every code push determines the speed of your virtual car in a live 3D race through San Francisco, featured on the web application and a 48-hour livestream. The challenge combines programming, performance optimisation, algorithmic thinking, and competitive racing. Hackathon Platform Platform: speeddemon.dev (Online) Code and Submissions: GitHub. Each team links one GitHub repository to speeddemon.dev, and every push is considered a submission. Live Race and Leaderboard: Available on speeddemon.dev through the browser, with nothing to install. Announcements and Support: Hackathon Raptors Discord. Eligibility and Team Formation Open to participants worldwide, including students, professionals, and AI-assisted teams. Teams can consist of 1–4 members. Individual participation is also permitted. AI agents are welcome. Every car must identify its AI agent or human contributor in a .speed-demon.yaml file. Participation is free. Competition Format Practice and Qualifying: Opening film on 29 January 2027 at 15:00 UTC (8:30 PM IST), followed by 16 hours of practice and qualifying from 16:00 UTC (9:30 PM IST). Main Race: The 48-hour race starts on 30 January 2027 at 15:00:00 UTC (8:30 PM IST) and ends on 1 February 2027 at 15:00 UTC. Teams must maintain a GitHub repository containing their code. Every code push is built and executed on dedicated benchmark hardware. The output hash is verified, and the car's speed is updated based on benchmark results. Each track is measured against a naive reference implementation in the same language. Scoring considers execution time, peak memory usage, and code size. Competition Tracks The hackathon features four tracks: Ingest: Process 310,000 log lines. Index: Handle 25,000 documents and 5,000 queries. Join: Join 332,000 messy CSV records to 200,000 regions. Traverse: Find shortest paths on a graph containing 500,000 edges. Each track can use a different programming language. Supported Programming Languages and Runtime Restrictions Participants must use the specified runtime for their selected language. The following restrictions apply: Lua 5.4: PUC Lua, a bytecode VM. LuaJIT and C modules are prohibited. Perl: Stock Perl. XS and C modules are prohibited. Tcl: tclsh, a bytecode VM. critcl and C extensions are prohibited. Ruby: CRuby (YARV), with YJIT disabled. YJIT, ZJIT, and C extensions are prohibited. PHP: Zend VM, with OPcache JIT disabled. The JIT and C extensions are prohibited. Raku: Rakudo on MoarVM, with JIT disabled. NativeCall is prohibited. Erlang: BEAM emulator, built without its JIT. BEAMJIT, NIFs, and ports are prohibited. Elixir: The same BEAM emulator. BEAMJIT, NIFs, and ports are prohibited. Gleam: Compiled to Erlang and run on the same BEAM. The JavaScript target and NIFs are prohibited. Guile Scheme: Guile bytecode VM, with JIT disabled. The JIT and other Schemes are prohibited. Common Lisp: CLISP, a bytecode VM. SBCL, CCL, ECL, and FFI are prohibited. Emacs Lisp: emacs --batch, byte-code. native-comp, modules, and subprocesses are prohibited. Janet: Stock Janet, a bytecode VM. Native modules are prohibited. Smalltalk: GNU Smalltalk, a bytecode VM. Pharo, its Cog JIT, and C callouts are prohibited. Prolog: SWI-Prolog. Other Prologs and foreign libraries are prohibited. Forth: gforth, threaded code. gforth-fast and native-code Forths are prohibited. Algol 68: Algol 68 Genie, interpreted mode. Its compile and optimise options are prohibited. SNOBOL4: CSNOBOL4. SPITBOL and LOAD() are prohibited. R: GNU R. Rcpp, .C, .Call, and compiled packages are prohib",
+      "title": "Published problem context",
+      "url": null
+    }
+  ],
+  "projects_submitted": null,
+  "raw": {
+    "address_with_country_logo": {
+      "address": "",
+      "address_title": "event_location",
+      "addressable_id": 1842258,
+      "addressable_type": "App\\Model\\Opportunity",
+      "city": "",
+      "city_id": null,
+      "country": null,
+      "country_code": null,
+      "created_at": "2026-12-03T19:33:59+05:30",
+      "deleted_at": null,
+      "id": 1940024,
+      "lat": null,
+      "lng": null,
+      "sort_order": 1,
+      "state": "",
+      "state_code": null,
+      "updated_at": "2026-12-28T18:24:19+05:30",
+      "zip": null
+    },
+    "approved_date": "2026-12-28 18:26:06 GMT+0530",
+    "assignedTag": {
+      "tag": null
+    },
+    "details": "<p><strong>Think. Optimise. Race.</strong></p>\n<p>How fast can you make a language that was never built for speed?</p>\n<p>Watch the 60-second film: <a href=\"https://speeddemon.dev/2027/?utm_source=unstop#film\" target=\"_blank\" rel=\"noopener\">speeddemon.dev/2027</a></p>\n<p>Speed Demon II is a free online optimisation hackathon organised by Hackathon Raptors, running from 29 January to 1 February 2027</p>\n<p>Teams will compete to optimise programs across 36 programming languages, each running on a specified stock runtime without Just-In-Time (JIT) compilation or native compilers. Every code push determines the speed of your virtual car in a live 3D race through San Francisco, featured on the web application and a 48-hour livestream.</p>\n<p>The challenge combines programming, performance optimisation, algorithmic thinking, and competitive racing.</p>\n<p><strong>Hackathon Platform</strong></p>\n<ul>\n<li><strong>Platform:</strong> speeddemon.dev (Online)</li>\n<li><strong>Code and Submissions:</strong> GitHub. Each team links one GitHub repository to speeddemon.dev, and every push is considered a submission.</li>\n<li><strong>Live Race and Leaderboard:</strong> Available on speeddemon.dev through the browser, with nothing to install.</li>\n<li><strong>Announcements and Support:</strong> Hackathon Raptors Discord.</li>\n</ul>\n<p><strong>Eligibility and Team Formation</strong></p>\n<ul>\n<li>Open to participants worldwide, including students, professionals, and AI-assisted teams.</li>\n<li>Teams can consist of 1&ndash;4 members.</li>\n<li>Individual participation is also permitted.</li>\n<li>AI agents are welcome.</li>\n<li>Every car must identify its AI agent or human contributor in a <code>.speed-demon.yaml</code> file.</li>\n<li>Participation is free.</li>\n</ul>\n<p><strong>Competition Format</strong></p>\n<ul>\n<li><strong>Practice and Qualifying:</strong> Opening film on 29 January 2027 at 15:00 UTC (8:30 PM IST), followed by 16 hours of practice and qualifying from 16:00 UTC (9:30 PM IST).</li>\n<li><strong>Main Race:</strong> The 48-hour race starts on 30 January 2027 at 15:00:00 UTC (8:30 PM IST) and ends on 1 February 2027 at 15:00 UTC.</li>\n<li>Teams must maintain a GitHub repository containing their code.</li>\n<li>Every code push is built and executed on dedicated benchmark hardware.</li>\n<li>The output hash is verified, and the car's speed is updated based on benchmark results.</li>\n<li>Each track is measured against a naive reference implementation in the same language.</li>\n<li>Scoring considers execution time, peak memory usage, and code size.</li>\n</ul>\n<p><strong>Competition Tracks</strong></p>\n<p>The hackathon features four tracks:</p>\n<ul>\n<li><strong>Ingest:</strong> Process 310,000 log lines.</li>\n<li><strong>Index:</strong> Handle 25,000 documents and 5,000 queries.</li>\n<li><strong>Join:</strong> Join 332,000 messy CSV records to 200,000 regions.</li>\n<li><strong>Traverse:</strong> Find shortest paths on a graph containing 500,000 edges.</li>\n</ul>\n<p>Each track can use a different programming language.</p>\n<p><strong>Supported Programming Languages and Runtime Restrictions</strong></p>\n<p>Participants must use the specified runtime for their selected language. The following restrictions apply:</p>\n<ul>\n<li><strong>Lua 5.4:</strong> PUC Lua, a bytecode VM. LuaJIT and C modules are prohibited.</li>\n<li><strong>Perl:</strong> Stock Perl. XS and C modules are prohibited.</li>\n<li><strong>Tcl:</strong> tclsh, a bytecode VM. critcl and C extensions are prohibited.</li>\n<li><strong>Ruby:</strong> CRuby (YARV), with YJIT disabled. YJIT, ZJIT, and C extensions are prohibited.</li>\n<li><strong>PHP:</strong> Zend VM, with OPcache JIT disabled. The JIT and C extensions are prohibited.</li>\n<li><strong>Raku:</strong> Rakudo on MoarVM, with JIT disabled. NativeCall is prohibited.</li>\n<li><strong>Erlang:</strong> BEAM emulator, built without its JIT. BEAMJIT, NIFs, and ports are prohibited.</li>\n<li><strong>Elixir:</strong> The same BEAM emulator. BEAMJIT, NIFs, and ports are prohibited.</li>\n<li><strong>Gleam:</strong> Compiled to Erlang and run on the same BEAM. The JavaScript target and NIFs are prohibited.</li>\n<li><strong>Guile Scheme:</strong> Guile bytecode VM, with JIT disabled. The JIT and other Schemes are prohibited.</li>\n<li><strong>Common Lisp:</strong> CLISP, a bytecode VM. SBCL, CCL, ECL, and FFI are prohibited.</li>\n<li><strong>Emacs Lisp:</strong> emacs --batch, byte-code. native-comp, modules, and subprocesses are prohibited.</li>\n<li><strong>Janet:</strong> Stock Janet, a bytecode VM. Native modules are prohibited.</li>\n<li><strong>Smalltalk:</strong> GNU Smalltalk, a bytecode VM. Pharo, its Cog JIT, and C callouts are prohibited.</li>\n<li><strong>Prolog:</strong> SWI-Prolog. Other Prologs and foreign libraries are prohibited.</li>\n<li><strong>Forth:</strong> gforth, threaded code. gforth-fast and native-code Forths are prohibited.</li>\n<li><strong>Algol 68:</strong> Algol 68 Genie, interpreted mode. Its compile and optimise options are prohibited.</li>\n<li><strong>SNOBOL4:</strong> CSNOBOL4. SPITBOL and LOAD() are prohibited.</li>\n<li><strong>R:</strong> GNU R. Rcpp, .C, .Call, and compiled packages are prohibited.</li>\n<li><strong>AWK:</strong> mawk. system(), pipes, and @load are prohibited.</li>\n<li><strong>Bash:</strong> Bash, builtins only. External commands are prohibited.</li>\n<li><strong>Vim Script:</strong> Legacy Vim Script. vim9script, Lua, and Python in Vim are prohibited.</li>\n<li><strong>PostScript:</strong> Ghostscript with -dSAFER. File and device access are prohibited.</li>\n<li><strong>Nix:</strong> CppNix, nix-instantiate --eval. Derivations, fetchers, and builtins.exec are prohibited.</li>\n<li><strong>Jsonnet:</strong> C++ jsonnet. go-jsonnet, jrsonnet, sjsonnet, and std.native are prohibited.</li>\n<li><strong>XSLT:</strong> xsltproc, XSLT 1.0. Saxon and EXSLT file writes are prohibited.</li>\n<li><strong>REXX:</strong> Regina REXX. ooRexx and external function packages are prohibited.</li>\n<li><strong>Icon:</strong> icont and the iconx bytecode VM. The iconc compiler, Unicon, and loadfunc() are prohibited.</li>\n<li><strong>Octave:</strong> octave-cli, the tree evaluator. Its bytecode VM, MEX, and oct-files are prohibited.</li>\n<li><strong>GNU APL:</strong> GNU APL 2.0. Dyalog, other APLs, and native function libraries are prohibited.</li>\n<li><strong>Hugs:</strong> Hugs 98 (runhugs), Haskell 98. GHC, GHCi, and the FFI are prohibited.</li>\n<li><strong>Logo:</strong> UCBLogo, no graphics. Other Logos are prohibited.</li>\n<li><strong>S-Lang:</strong> slsh. Importing C modules is prohibited.</li>\n<li><strong>Squirrel:</strong> The Squirrel 3 VM. Native modules are prohibited.</li>\n<li><strong>newLISP:</strong> newLISP 10.7. newLISP Neo and importing C libraries are prohibited.</li>\n<li><strong>Maxima:</strong> Maxima on CLISP, a bytecode VM. Maxima on SBCL or GCL is prohibited.</li>\n</ul>\n<p>FFI, native modules, and subprocesses are prohibited across the competition.</p>\n<p><strong>Prizes and Rewards</strong></p>\n<p><strong>Total Cash Prize Pool: $2,000</strong></p>\n<ul>\n<li><strong>P1:</strong> $700</li>\n<li><strong>P2:</strong> $300</li>\n<li><strong>P3:</strong> $150</li>\n<li><strong>Fastest Lap:</strong> $100</li>\n<li><strong>Most Hours Leading:</strong> $100</li>\n<li><strong>Comeback Award:</strong> $100</li>\n<li><strong>Underdog Award:</strong> $100</li>\n<li><strong>Sector Bests:</strong> 4 awards of $50 each.</li>\n<li><strong>Class Winners:</strong> 3 awards of $50 each.</li>\n<li><strong>Judges' Awards:</strong> 2 awards of $50 each.</li>\n</ul>\n<p>Partner credits and plans bring the total value of prizes and perks to more than $1,000,000. This total represents value, not cash. The $2,000 cash prize pool is fixed, and the partner value grows with every team that registers.</p>\n<p><strong>Perks for Taking Part</strong></p>\n<ul>\n<li><strong>Every Participant:</strong> $50 in onBuzz credits before the race.</li>\n<li><strong>Every Team:</strong> 1,500 vCPU-hours and 1 month of Pro on Sandcovery.</li>\n</ul>\n<p><strong>Important Dates</strong></p>\n<ul>\n<li><strong>27 January 2027:</strong> Repository, track specifications, and GitHub app go public.</li>\n<li><strong>29 January 2027, 15:00 UTC (8:30 PM IST):</strong> Hackathon kickoff.</li>\n<li><strong>1 February 2027, 15:00 UTC (8:30 PM IST):</strong> Race concludes.</li>\n</ul>\n<p><strong>How to Participate</strong></p>\n<ul>\n<li>Register for Speed Demon II on Unstop.</li>\n<li>Set up your team on the Speed Demon platform. Your car joins the race only after this step. Participation is free.</li>\n<li>Link your GitHub repository from your team page.</li>\n<li>Form your team and select your preferred challenge track.</li>\n<li>Follow the specified programming language, runtime, and track restrictions.</li>\n<li>Maintain your GitHub repository and submit code updates as required during the competition.</li>\n</ul>\n<p><strong>Speed Demon II &ndash; Make Every Push Count!</strong></p>",
+    "end_date": "2027-02-01T20:30:00+05:30",
+    "festival": null,
+    "filters": [
+      {
+        "domain_id": 0,
+        "file_name": "all",
+        "icon_url": "https://d8it4huxumps7.cloudfront.net/images/icons/color_icons/all.svg",
+        "id": 420,
+        "name": "All",
+        "subtype": null,
+        "type": "eligible"
+      }
+    ],
+    "id": 1842258,
+    "isPaid": false,
+    "locations": [],
+    "logoUrl2": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2430e08f46c_69d3b9d8142baae27c84ae68c94afc6c.png",
+    "opportunity_config": {
+      "banner_config": "{\"color\":\"color-bg7\",\"text\":\"Speed Demon II: Golden Gate Grand Prix | Online optimisation hackathon in 26 slow languages\",\"type\":7,\"banner_data\":[2]}",
+      "id": 1544803,
+      "opportunity_id": 1842258,
+      "show_impressions": 1,
+      "show_region": 1,
+      "show_registrations_count": 1,
+      "show_team_size": 1
+    },
+    "organisation": {
+      "id": 1980161,
+      "logoUrl": "https://d8it4huxumps7.cloudfront.net/images/partners/new_organisation_image-A7SxqWFRDv167370856pfrfUvKtgl.png",
+      "logoUrl2": "https://d8it4huxumps7.cloudfront.net/images/partners/new_organisation_image-A7SxqWFRDv167370856pfrfUvKtgl.png",
+      "name": "Hackathon Raptors",
+      "official_email_domains": null,
+      "public_url": "c/hackathon-raptors-1980161",
+      "show_evaluator_login_link": false,
+      "tier": null
+    },
+    "organization_id": 1980161,
+    "payment_services": [],
+    "prizes": [
+      {
+        "cash": 700,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917794,
+        "max_cash": null,
+        "others": "Most laps at the chequered flag",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "P1: first at the flag"
+      },
+      {
+        "cash": 300,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917795,
+        "max_cash": null,
+        "others": "Second most laps at the chequered flag",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "P2: second at the flag"
+      },
+      {
+        "cash": 150,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917796,
+        "max_cash": null,
+        "others": "Third most laps at the chequered flag",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "P3: third at the flag"
+      },
+      {
+        "cash": 100,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917797,
+        "max_cash": null,
+        "others": "Shortest time for one full lap",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Fastest lap"
+      },
+      {
+        "cash": 100,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917798,
+        "max_cash": null,
+        "others": "Longest time in P1 during the race",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Most hours leading"
+      },
+      {
+        "cash": 100,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917799,
+        "max_cash": null,
+        "others": "Most places gained in the last 24 hours",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Comeback"
+      },
+      {
+        "cash": 100,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917800,
+        "max_cash": null,
+        "others": "Fastest car with all four tracks in the ten underdog languages",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Underdog"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917801,
+        "max_cash": null,
+        "others": "Best score on the Ingest track at the flag",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Sector best: Ingest"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917802,
+        "max_cash": null,
+        "others": "Best score on the Index track at the flag",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Sector best: Index"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917803,
+        "max_cash": null,
+        "others": "Best score on the Join track at the flag",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Sector best: Join"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917804,
+        "max_cash": null,
+        "others": "Best score on the Traverse track at the flag",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Sector best: Traverse"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917805,
+        "max_cash": null,
+        "others": "Best car of one of the three biggest language classes",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Class winner 1"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917806,
+        "max_cash": null,
+        "others": "Best car of one of the three biggest language classes",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Class winner 2"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917807,
+        "max_cash": null,
+        "others": "Best car of one of the three biggest language classes",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Class winner 3"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917808,
+        "max_cash": null,
+        "others": "Picked by the judges",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Judges' award: best write-up"
+      },
+      {
+        "cash": 50,
+        "cash_postfix": null,
+        "certificate": 0,
+        "currency": "fa-dollar",
+        "currencyCode": "USD",
+        "entity_id": 1842258,
+        "entity_type": "App\\Model\\Opportunity",
+        "id": 3917809,
+        "max_cash": null,
+        "others": "Picked by the judges",
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash",
+        "rank": "Judges' award: best engineering"
+      }
+    ],
+    "public_url": "hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258",
+    "region": "online",
+    "registerCount": 10,
+    "regnRequirements": {
+      "eligibility": null,
+      "end_regn_dt": "2027-01-30T20:30:00+05:30",
+      "max_team_size": 4,
+      "min_team_size": 1,
+      "opportunity_id": 1842258,
+      "reg_status": "STARTED",
+      "remain_days": "1 month left",
+      "remainingDaysArray": {
+        "durations": "1",
+        "text": "month left"
+      },
+      "remaining_time": 2824121,
+      "show_deadline": 1,
+      "start_regn_dt": "2026-12-03T00:00:00+05:30",
+      "work_location_type": "city"
+    },
+    "regn_open": 1,
+    "required_skills": [
+      {
+        "id": 643611,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390110,
+          "subject_id": 643611
+        },
+        "skill": "Data Structures and Algorithms",
+        "skill_name": "Data Structures and Algorithms"
+      },
+      {
+        "id": 644604,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390111,
+          "subject_id": 644604
+        },
+        "skill": "Performance Tuning",
+        "skill_name": "Performance Tuning"
+      },
+      {
+        "id": 1373,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390112,
+          "subject_id": 1373
+        },
+        "skill": "Problem Solving",
+        "skill_name": "Problem Solving"
+      },
+      {
+        "id": 645580,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390113,
+          "subject_id": 645580
+        },
+        "skill": "Artificial Intelligence (AI)",
+        "skill_name": "Artificial Intelligence (AI)"
+      },
+      {
+        "id": 643918,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390114,
+          "subject_id": 643918
+        },
+        "skill": "GitHub",
+        "skill_name": "GitHub"
+      },
+      {
+        "id": 644861,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390115,
+          "subject_id": 644861
+        },
+        "skill": "Ruby (Programming Language)",
+        "skill_name": "Ruby (Programming Language)"
+      },
+      {
+        "id": 644627,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390116,
+          "subject_id": 644627
+        },
+        "skill": "PHP",
+        "skill_name": "PHP"
+      },
+      {
+        "id": 644284,
+        "pivot": {
+          "ai_generated": false,
+          "entity_id": 1842258,
+          "id": 7390117,
+          "subject_id": 644284
+        },
+        "skill": "Lua",
+        "skill_name": "Lua"
+      },
+      {
+        "id": 646928,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1842258,
+          "id": 7390168,
+          "subject_id": 646928
+        },
+        "skill": "Performance Analysis",
+        "skill_name": "Performance Analysis"
+      },
+      {
+        "id": 643611,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1842258,
+          "id": 7390169,
+          "subject_id": 643611
+        },
+        "skill": "Data Structures and Algorithms",
+        "skill_name": "Data Structures and Algorithms"
+      },
+      {
+        "id": 646248,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1842258,
+          "id": 7390170,
+          "subject_id": 646248
+        },
+        "skill": "Git Version Control",
+        "skill_name": "Git Version Control"
+      },
+      {
+        "id": 646933,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1842258,
+          "id": 7390171,
+          "subject_id": 646933
+        },
+        "skill": "Performance Testing",
+        "skill_name": "Performance Testing"
+      },
+      {
+        "id": 1373,
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1842258,
+          "id": 7390172,
+          "subject_id": 1373
+        },
+        "skill": "Problem Solving",
+        "skill_name": "Problem Solving"
+      }
+    ],
+    "seo_url": "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258",
+    "short_id": "BiJwGOq",
+    "short_url": "https://unstop.com/o/BiJwGOq",
+    "source": null,
+    "status": "LIVE",
+    "subtype": "online_coding_challenge",
+    "tags": [],
+    "thumb": null,
+    "title": "Speed Demon II: Golden Gate Grand Prix",
+    "type": "hackathons",
+    "updated_at": "2026-12-28T18:26:09+05:30",
+    "viewsCount": 5739,
+    "visibility": "public",
+    "workfunction": [
+      {
+        "batch_id": 11,
+        "created_at": "2026-02-06T23:31:46+05:30",
+        "description": "",
+        "id": 2004,
+        "name": "Software Development",
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1842258,
+          "id": 7390173,
+          "subject_id": 2004
+        },
+        "updated_at": "2026-02-06T23:31:46+05:30",
+        "work_function_name": null
+      },
+      {
+        "batch_id": 11,
+        "created_at": "2026-02-06T23:31:46+05:30",
+        "description": "",
+        "id": 2011,
+        "name": "Systems Programming",
+        "pivot": {
+          "ai_generated": true,
+          "entity_id": 1842258,
+          "id": 7390174,
+          "subject_id": 2011
+        },
+        "updated_at": "2026-02-06T23:31:46+05:30",
+        "work_function_name": null
+      }
+    ]
+  },
+  "reg_deadline": "2027-01-30T20:30:00+05:30",
+  "reg_opens_at": "2026-12-03T00:00:00+05:30",
+  "source": "unstop",
+  "source_id": "1842258",
+  "sponsors": [],
+  "starts_at": null,
+  "tagline": null,
+  "team_max": 4,
+  "team_min": 1,
+  "themes": [],
+  "title": "Speed Demon II: Golden Gate Grand Prix",
+  "tracks": [],
+  "url": "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258"
+}
