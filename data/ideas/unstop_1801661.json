@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-29T09:53:06.662205+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1801661",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:938030912",
+        "github:1181028879"
+      ],
+      "pitch": "An intelligent browser extension that integrates directly with AutoPilotMeeting.in to auto-generate follow-up GitHub issues and Jira tickets from extracted meeting action items.",
+      "problem_statement": "SynapseForge 2026: Autonomous AI & Code Sprint is a national-level challenge designed to test modern programming, generative AI, and intelligent application development presented by AutoPilotMeeting.in.",
+      "stack": [
+        "TypeScript",
+        "TailwindCSS",
+        "FastAPI",
+        "OpenAI API"
+      ],
+      "title": "AutoPilotMeeting Enhancer",
+      "track": "",
+      "why_it_could_win": "Directly incorporates the platform of the presenting sponsor (AutoPilotMeeting.in), making it extremely appealing to the judging panel who look for practical applicability and platform extension."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1169394966",
+        "github:1255987686"
+      ],
+      "pitch": "An autonomous AI code-review agent that acts as a pull-request participant, auto-fixing stylistic bugs and generating comprehensive documentation directly inside GitHub.",
+      "problem_statement": "SynapseForge 2026: Autonomous AI & Code Sprint is a national-level challenge designed to test modern programming, generative AI, and intelligent application development.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "GitHub API",
+        "FastAPI"
+      ],
+      "title": "AgenticCode Reviewer",
+      "track": "",
+      "why_it_could_win": "Leverages agentic software development workflows which scored wins in similar hackathons, showcasing strong technical execution and code quality as required by the judging criteria."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1207207353"
+      ],
+      "pitch": "A local-first vector search and RAG engine that indexes historical meeting transcripts from AutoPilotMeeting.in exports to answer internal company onboarding questions.",
+      "problem_statement": "SynapseForge 2026: Autonomous AI & Code Sprint is a national-level challenge designed to test modern programming, generative AI, and intelligent application development.",
+      "stack": [
+        "Python",
+        "ChromaDB",
+        "FastAPI",
+        "Next.js"
+      ],
+      "title": "MeetingKnowledge RAG Vault",
+      "track": "",
+      "why_it_could_win": "Solves knowledge loss in teams, a pain point familiar to both judges and developers, hitting the Innovation & Problem Solving judging criteria with robust RAG implementation."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:819399001"
+      ],
+      "pitch": "An intelligent CLI and UI tool that analyzes code snippets for high computational overhead and automatically refactors them to reduce carbon footprint and execution time.",
+      "problem_statement": "SynapseForge 2026: Autonomous AI & Code Sprint is a national-level challenge designed to test modern programming, generative AI, and intelligent application development.",
+      "stack": [
+        "Python",
+        "AST Parser",
+        "Streamlit",
+        "OpenAI API"
+      ],
+      "title": "GreenAI Code Optimizer",
+      "track": "",
+      "why_it_could_win": "Stands out by focusing on AI optimization and sustainability, directly mirroring past successful projects that tackled unique technical domains."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1255987686",
+        "github:1138792186"
+      ],
+      "pitch": "An autonomous IT service desk agent configured to ingest unformatted user bug reports from meeting transcripts and automatically route, triage, and draft patches.",
+      "problem_statement": "SynapseForge 2026: Autonomous AI & Code Sprint is a national-level challenge designed to test modern programming, generative AI, and intelligent application development.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP SDK",
+        "TailwindCSS"
+      ],
+      "title": "Autonomous ITSM Agent Bridge",
+      "track": "",
+      "why_it_could_win": "Demonstrates complex autonomous workflow execution which appeals to technical judges looking for deep AI integration and working demonstrations."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

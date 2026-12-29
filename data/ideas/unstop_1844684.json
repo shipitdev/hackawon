@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-29T09:53:13.634860+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1844684",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A Dart-native microservice router that connects Flutter frontend clients directly to local and hosted LLMs via Serverpod protocols.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Dart",
+        "Serverpod",
+        "Flutter",
+        "Python",
+        "FastAPI"
+      ],
+      "title": "ServerpodDartAIBridge",
+      "track": "",
+      "why_it_could_win": "Deploying via Serverpod is mandatory for CodeStorm; a project that specifically solves Serverpod-to-LLM streaming will immediately catch judges' eyes for technical relevance."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "Engineering knowledge extraction and indexing tool built natively on Serverpod's backend database models to preserve developer documentation.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Dart",
+        "Serverpod",
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "title": "ServerpodKnowledgeSync",
+      "track": "",
+      "why_it_could_win": "Targets developer lifecycle pain points directly while fulfilling the mandatory Serverpod deployment constraint."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "An asynchronous event dispatcher and workflow orchestrator built on Serverpod endpoints for micro-SaaS applications.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Dart",
+        "Serverpod",
+        "Docker"
+      ],
+      "title": "ServerpodEventRouter",
+      "track": "",
+      "why_it_could_win": "Demonstrates advanced usage of Serverpod's built-in serialization and method call routing beyond simple CRUD operations."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [],
+      "pitch": "A local-first data caching and synchronization daemon built for Flutter and Serverpod to handle intermittent network connectivity.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Dart",
+        "Serverpod",
+        "SQLite"
+      ],
+      "title": "ServerpodOfflineSyncAgent",
+      "track": "",
+      "why_it_could_win": "Solves a persistent mobile engineering problem while showcasing deep integration with Serverpod entity serialization."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1329458499"
+      ],
+      "pitch": "Automated schema migration tracker and entity relationship visualizer for Serverpod projects.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Dart",
+        "Serverpod",
+        "React"
+      ],
+      "title": "ServerpodDataLineage",
+      "track": "",
+      "why_it_could_win": "Provides an essential utility tool for other developers using Serverpod, making it highly relatable and valuable to judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-29T09:54:57.133711+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1897608",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer vision mobile web app using MediaPipe to detect crop nutrient deficiencies on low-end smartphones.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "MediaPipe",
+        "OpenCV",
+        "XGBoost"
+      ],
+      "title": "LocalAgri-Vision",
+      "track": "",
+      "why_it_could_win": "Mirrors the exact technical execution of CricketVision_AI by adapting MediaPipe for resource-constrained edge devices, appealing to judges looking for practical real-world agricultural impact."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An automated compliance and asset tracker utilizing satellite and drone imagery feeds to monitor unauthorized campus construction.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "Leaflet.js",
+        "PyTorch"
+      ],
+      "title": "CampusAudit-AI",
+      "track": "",
+      "why_it_could_win": "Adapts the spatial compliance monitoring architecture of GeoNex-ATLAS into a hyper-local university setting that judges can immediately visualize and verify."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An AI-driven multilingual patient onboarding and review analyzer for local clinics to build immediate digital trust.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API",
+        "TailwindCSS"
+      ],
+      "title": "ClinicTrust-Local",
+      "track": "",
+      "why_it_could_win": "Replicates the rapid localized business value demonstrated by Global-Smile by packaging complex trust-building workflows into a simple API-driven interface."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "A personalized meal planning and waste reduction system optimized specifically for university hostel mess menus.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Pandas",
+        "TailwindCSS"
+      ],
+      "title": "MessNutri-Predictor",
+      "track": "",
+      "why_it_could_win": "Combines personal wellness analytics with operational utility, following the winning pattern of E-Foodiee-AI-Nutrition-Assistant scaled to solve a daily student pain point."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A lightweight graph-based anomaly detection tool designed to audit local student club transaction ledgers and spot fraudulent spending.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "NetworkX",
+        "React",
+        "LightGBM"
+      ],
+      "title": "GraphFraud-Campus",
+      "track": "",
+      "why_it_could_win": "Applies enterprise-grade graph intelligence on a compact scale, directly adopting the architectural rigor of Bito's AML risk detection platform."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

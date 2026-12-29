@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-29T09:55:12.456975+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1897756",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:938030912"
+      ],
+      "pitch": "A VS Code extension and companion web dashboard designed specifically for participants of long-form DSA challenges like Espresso, predicting burnout, managing streaks, and providing pattern-based hints instead of full code.",
+      "problem_statement": "Espresso is a 100-Day DSA Challenge requiring daily code submissions, where maintaining streaks, managing time, and avoiding burnout over 100 days is a massive mental hurdle for students.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "VS Code Extension API",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "title": "StreakGuard: Algorithmic Recovery and Anti-Burnout Companion for DSA Challenges",
+      "track": "",
+      "why_it_could_win": "Directly targets the core retention and habit-building pain point of the 100-day challenge organizers and participants, matching the developer-tool focus seen in successful productivity and code assistance extensions."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An interactive roadmap tool that maps problems from 100-day challenges to underlying algorithmic patterns, using spaced repetition to prompt students when they are likely to forget a crucial problem-solving technique.",
+      "problem_statement": "Students following a structured roadmap from arrays to dynamic programming over 100 days often struggle to retain pattern recognition across disparate daily problems.",
+      "stack": [
+        "React",
+        "D3.js",
+        "Python",
+        "NetworkX",
+        "SQLite"
+      ],
+      "title": "PatternMap: Interactive DSA Knowledge Graph and Spaced Repetition Visualizer",
+      "track": "",
+      "why_it_could_win": "Solves a genuine cognitive overload problem for students grinding placements, presenting data structures in an interconnected web rather than an overwhelming flat list."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A lightweight automated differential analysis tool tailored for challenge organizers to instantly scan daily code submissions across multiple languages for logical and structural plagiarism.",
+      "problem_statement": "All submissions must be your own work during the 100-day challenge, creating a heavy moderation burden for organizers to verify originality across hundreds of daily entries.",
+      "stack": [
+        "Python",
+        "AST Parser",
+        "FastAPI",
+        "TailwindCSS"
+      ],
+      "title": "PeerTrace: Plagiarism and Code Similarity Sentinel for Daily DSA Submissions",
+      "track": "",
+      "why_it_could_win": "Directly relieves an administrative pain point for the Microsoft Innovations Club organizers managing the nationwide leaderboard."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [],
+      "pitch": "A minimalist, real-time collaborative workspace built for solo participants to temporarily pair-up or run dry-run simulations and test-case visualizers on tricky daily DSA questions.",
+      "problem_statement": "Individual participation only is enforced for the challenge, which can lead to isolation and frustration when students get stuck on a single difficult problem mid-streak.",
+      "stack": [
+        "Next.js",
+        "WebSockets",
+        "Monaco Editor",
+        "Docker API"
+      ],
+      "title": "DuetCode: Synchronous Pair Programming and Logic Breakdown Sandbox",
+      "track": "",
+      "why_it_could_win": "Addresses the loneliness and drop-off rate of long solo challenges by enabling safe, rule-compliant peer brainstorming and execution visualization."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:670456402"
+      ],
+      "pitch": "A developer tool that takes complex algorithm prompts or student code and instantly generates step-by-step memory layouts, pointer movements, and recursion tree animations.",
+      "problem_statement": "Mastering patterns from arrays to dynamic programming requires deep mental visualization of memory states, which beginners and placement aspirants frequently struggle to grasp.",
+      "stack": [
+        "Python",
+        "React Flow",
+        "Semantic Kernel",
+        "FastAPI"
+      ],
+      "title": "PromptDSA: Natural Language to Data Structure Execution Visualizer",
+      "track": "",
+      "why_it_could_win": "Brings hard engineering visual feedback to learning data structures, appealing to judges looking for tools that dramatically accelerate technical comprehension."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

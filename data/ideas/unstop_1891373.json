@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-29T09:53:58.457719+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1891373",
+  "ideas": [
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An intelligent cloud infrastructure guardrail that detects misconfigurations in AWS/Azure and automatically generates and applies zero-day mitigation scripts using LLMs.",
+      "problem_statement": "AI with Cloud / AI with Cyber",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "TypeScript",
+        "Next.js",
+        "AWS SDK",
+        "LangChain"
+      ],
+      "title": "CloudGuard AI: Automated Cloud Security Posture Remediation",
+      "track": "AI with Cloud",
+      "why_it_could_win": "Combines two core hackathon themes (AI with Cloud and AI with Cyber) into a single, high-value enterprise solution that appeals directly to judges from Microsoft and EY."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An edge AI system that runs lightweight anomaly detection models on Raspberry Pi devices to spot unauthorized IoT connections and corporate espionage attempts in real-time.",
+      "problem_statement": "AI with Cyber / AI with IoT",
+      "stack": [
+        "Python",
+        "PyTorch Mobile",
+        "MQTT",
+        "React",
+        "Node.js"
+      ],
+      "title": "PhishNet IoT: Edge-Based Network Intrusion and Rogue Device Detector",
+      "track": "AI with IoT",
+      "why_it_could_win": "Bridging AI with IoT and Cyber is rare at university hackathons; having a physical or simulated edge component grabs immediate attention from judging panels."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "An offline-first IoT field station dashboard that uses computer vision and lightweight time-series forecasting to predict localized crop yield loss and pest outbreaks before they spread.",
+      "problem_statement": "AI with IoT / AI with Cloud",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "TensorFlow Lite",
+        "Flask",
+        "TailwindCSS"
+      ],
+      "title": "AgriSense-Edge: Multimodal Crop Disease and Soil Stress Forecaster",
+      "track": "AI with IoT",
+      "why_it_could_win": "Focuses on real-world agricultural impact in India, directly aligning with the real-world relevance criteria emphasized by GLA University and summit organizers."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "A cloud-native telemetry analyzer that uses reinforcement learning to dynamically forecast traffic spikes and optimize microservice resource allocation in real-time.",
+      "problem_statement": "AI with Cloud",
+      "stack": [
+        "Go",
+        "Python",
+        "Kubernetes API",
+        "Prometheus",
+        "Next.js"
+      ],
+      "title": "CloudCost Sentinel: Intelligent Kubernetes Cluster Right-Sizer",
+      "track": "AI with Cloud",
+      "why_it_could_win": "Directly targets enterprise cost-cutting pain points—a key metric for industry judges from companies like EY and Microsoft looking for commercial viability."
+    },
+    {
+      "build_hours": 25,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A cybersecurity middleware that continuously verifies user identity through keystroke dynamics and mouse movement patterns processed by a neural network.",
+      "problem_statement": "AI with Cyber",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "FastAPI",
+        "TypeScript",
+        "Chrome Extension"
+      ],
+      "title": "ZeroTrust IAM AI: Behavioral Biometric Continuous Authentication",
+      "track": "AI with Cyber",
+      "why_it_could_win": "Demonstrates genuine technical depth by moving beyond static passwords into biometric behavioral analysis, ticking the technical excellence judging requirement."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

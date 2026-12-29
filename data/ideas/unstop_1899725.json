@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-29T09:55:58.738612+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "sponsor-tech",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1899725",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1331302398"
+      ],
+      "pitch": "A strict individual practice environment mirroring online assessments with live performance analytics.",
+      "problem_statement": "Put your problem-solving and coding skills to the test in Code Club’s exclusive Online Assessment! This fast-paced challenge mirrors real-world tech hiring rounds...",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "Pydantic"
+      ],
+      "title": "DSA Mock Interview Companion",
+      "track": "",
+      "why_it_could_win": "Targets the exact placement readiness theme and student anxieties about technical hiring rounds."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1504158336"
+      ],
+      "pitch": "A lightweight web shell tracking tab-switches and window focus to help students self-audit their adherence to online assessment rules.",
+      "problem_statement": "Rules Individual Effort: This is a strictly individual assessment... No Tab Switching: Avoid switching tabs, minimising the browser, or opening external IDEs/websites.",
+      "stack": [
+        "Python",
+        "JavaScript"
+      ],
+      "title": "ProctorGuard Assessment Shell",
+      "track": "",
+      "why_it_could_win": "Directly tackles the strict rules and proctoring constraints highlighted in the assessment guidelines."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [],
+      "pitch": "A local leaderboard and submission analytics tool that tracks penalty counts and submission speed for competitive coding practice.",
+      "problem_statement": "Tie-Breaker: In case of a tie in scores, the participant with the faster submission time and fewer wrong-submission penalties will rank higher.",
+      "stack": [
+        "Python",
+        "FastAPI"
+      ],
+      "title": "Leaderboard Velocity Tracker",
+      "track": "",
+      "why_it_could_win": "Addresses the specific tie-breaker mechanics that judges and organizers care about for competitive coding rounds."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A coding sandbox that runs custom hidden test cases and displays partial-score distribution to mirror strict automated grading engines.",
+      "problem_statement": "Partial Grading: Points are awarded based on the number of hidden test cases passed.",
+      "stack": [
+        "Python",
+        "Docker"
+      ],
+      "title": "Algorithmic Partial-Grading Sandbox",
+      "track": "",
+      "why_it_could_win": "Solves the pain point of opaque automated judge feedback during high-stakes hiring assessments."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A quick syntax reference and conversion tool supporting C, C++, Java, and Python for rapid logic prototyping during timed tests.",
+      "problem_statement": "Allowed Languages: C, C++, Java, Python (adjust based on your platform).",
+      "stack": [
+        "Python",
+        "JavaScript"
+      ],
+      "title": "Multi-Language Snippet Converter",
+      "track": "",
+      "why_it_could_win": "Helps students optimize their choice of allowed languages under strict time pressure."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-29T09:53:09.718825+00:00",
+  "grounding": {
+    "domains": [
+      "devtools",
+      "arvr",
+      "gaming"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1842258",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:432760864"
+      ],
+      "pitch": "A continuous optimization assistant that automatically benchmarks code pushes and simulates SF race car speeds locally before pushing to GitHub.",
+      "problem_statement": "How fast can you make a language that was never built for speed across 36 programming languages without JIT?",
+      "stack": [
+        "TypeScript",
+        "GitHub Actions",
+        "Node.js"
+      ],
+      "title": "GitVelocity CI Bot",
+      "track": "",
+      "why_it_could_win": "Addresses the core mechanic of the hackathon—rapid feedback loops on every GitHub push to maximize car speed on the leaderboard."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An AI-assisted code profiling agent tuned for non-JIT stock runtimes to automatically detect and refactor performance bottlenecks in interpreted languages.",
+      "problem_statement": "How fast can you make a language that was never built for speed across 36 programming languages without JIT?",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph"
+      ],
+      "title": "InterpreterProfiler Agent",
+      "track": "",
+      "why_it_could_win": "Leverages AI-assisted development rules to aggressively optimize slow runtime code for maximum algorithmic throughput."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A unified local test runner and translation dashboard that lets developers test execution speed across multiple target languages simultaneously.",
+      "problem_statement": "How fast can you make a language that was never built for speed across 36 programming languages without JIT?",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Docker"
+      ],
+      "title": "PolyGlot Speed Harness",
+      "track": "",
+      "why_it_could_win": "Directly tackles the multi-language performance challenge by giving developers an organized test harness before pushing code."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:182363623"
+      ],
+      "pitch": "A real-time browser overlay and telemetry analyzer tracking the virtual San Francisco 3D race and pinpointing exact performance regressions from commit diffs.",
+      "problem_statement": "How fast can you make a language that was never built for speed across 36 programming languages without JIT?",
+      "stack": [
+        "TypeScript",
+        "Three.js",
+        "WebSockets"
+      ],
+      "title": "SF Circuit Telemetry Overlay",
+      "track": "",
+      "why_it_could_win": "Enhances the live race experience by correlating specific code commits directly to car telemetry and track positions."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1282252864"
+      ],
+      "pitch": "A specialized code refactoring tool that converts high-level algorithmic constructs into hyper-optimized, low-allocation equivalents for stock runtimes.",
+      "problem_statement": "How fast can you make a language that was never built for speed across 36 programming languages without JIT?",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "AST Parsers"
+      ],
+      "title": "Algorithm Refactor Copilot",
+      "track": "",
+      "why_it_could_win": "Wins by solving the algorithmic thinking and performance optimization requirements inherent to beating stock interpreter limits."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
