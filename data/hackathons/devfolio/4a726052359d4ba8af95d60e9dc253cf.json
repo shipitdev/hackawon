@@ -6,7 +6,7 @@
   "ends_at": "2027-01-31T04:00:00Z",
   "mode": "in_person",
   "organiser": null,
-  "participants_count": 1318,
+  "participants_count": 1379,
   "prize_amount": null,
   "prize_currency": null,
   "problem_sources": [
@@ -135,6 +135,11 @@
         "answer": "No. Makeathon 9.0 is a team-only hackathon, and every team needs 2 to 4 members.\n\nDevfolio **may let you apply** on your own, but solo applications will **only be considered for review once you're part of a complete team**. You also won't be able to submit a project unless your team meets the minimum size.",
         "question": "Can I participate solo?",
         "uuid": "c91737045a1d4540b0eb9f467af263fa"
+      },
+      {
+        "answer": "There are no predefined problem statements for the selected track. Participants are required to identify a real-world problem relevant to their chosen track and develop a problem statement along with an innovative solution of their own.",
+        "question": "Are there any problem statements ?",
+        "uuid": "44bed8523da94eba91a51873e5073dc8"
       }
     ],
     "hackathon_setting": {
@@ -167,7 +172,7 @@
     "judges": [],
     "location": "Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India",
     "name": "Makeathon 9.0",
-    "participants_count": 1318,
+    "participants_count": 1379,
     "participants_details": [
       {
         "first_name": "Harsh",
@@ -276,6 +281,20 @@
         "name": "Best Hack Award",
         "parent_prize_uuid": null,
         "uuid": "bd2ae6dc8da843aeab7988b4b275f881"
+      },
+      {
+        "desc": "",
+        "is_sponsor_prize": false,
+        "name": "Crossroom Winner",
+        "parent_prize_uuid": null,
+        "uuid": "96f757cc96264ec1b6550ad67862475c"
+      },
+      {
+        "desc": "",
+        "is_sponsor_prize": false,
+        "name": "Crossroom Runner-Up",
+        "parent_prize_uuid": null,
+        "uuid": "12e989d59bca46d6b2a9db83ed1c35c8"
       }
     ],
     "projects_submitted": 0,
@@ -405,6 +424,20 @@
             "name": "Adaption Labs",
             "position": 1,
             "uuid": "9ab56949f4304965b4adc4c4b67691aa"
+          },
+          {
+            "about": null,
+            "company": {
+              "domain": "https://crossroom.dev/",
+              "logo": null,
+              "name": "Crossroom",
+              "uuid": "b8bbc1c5483047e8b650561412acaeda",
+              "verified": false
+            },
+            "logo": "https://assets.devfolio.co/hackathons/4a726052359d4ba8af95d60e9dc253cf/sponsors/fc497d1e80314adb82ccaf761d8fe4f5/912.png",
+            "name": "Crossroom",
+            "position": 2,
+            "uuid": "fc497d1e80314adb82ccaf761d8fe4f5"
           }
         ],
         "uuid": "be31f68e0e97449c9e1ae657d4f22b8a",
@@ -510,6 +543,7 @@
     "Give My Certificate",
     "Major League Hacking",
     "Adaption Labs",
+    "Crossroom",
     "eventopia.in",
     "Mania Juices",
     "Bonn"
@@ -532,7 +566,9 @@
     "DIY Robo Kit",
     "TBD",
     "Innovation Award",
-    "Best Hack Award"
+    "Best Hack Award",
+    "Crossroom Winner",
+    "Crossroom Runner-Up"
   ],
   "url": "https://makeathon-9.devfolio.co/"
 }
