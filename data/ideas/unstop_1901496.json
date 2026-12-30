@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-30T09:45:19.929269+00:00",
+  "grounding": {
+    "domains": [
+      "security"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "polish",
+      "unique-data"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1901496",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1141364034"
+      ],
+      "pitch": "A hardware-secured physical token authenticator using analog signatures and ESP32 microcontrollers to combat supply chain tampering in critical infrastructure.",
+      "problem_statement": "Hardware Security",
+      "stack": [
+        "Python",
+        "C++",
+        "ESP32",
+        "Google Cloud",
+        "Vertex AI"
+      ],
+      "title": "AegisNode",
+      "track": "Hardware Security",
+      "why_it_could_win": "Aligns with national cybersecurity initiatives and leverages the proven hardware security success pattern of Trust-Tag by demonstrating a physical, tangible prototype that judges can touch and test."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1188643990"
+      ],
+      "pitch": "A zero-knowledge, biometric-secured local file vault using client-side encryption for secure government and enterprise document storage.",
+      "problem_statement": "Governance, Operations and Privacy",
+      "stack": [
+        "Dart",
+        "Flutter",
+        "Rust",
+        "AES-GCM",
+        "SQLite"
+      ],
+      "title": "ZeroVault",
+      "track": "Governance, Operations and Privacy",
+      "why_it_could_win": "Taps into strict government privacy and compliance mandates in India (like DPDP), utilizing the military-grade zero-knowledge privacy-first architecture proven by CyberVault."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An AI-powered anti-money laundering and risk detection platform combining graph intelligence and explainable gradient boosting for real-time transaction monitoring.",
+      "problem_statement": "Fintech Security",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "LightGBM",
+        "NetworkX",
+        "FastAPI"
+      ],
+      "title": "FinGuard AML",
+      "track": "Fintech Security",
+      "why_it_could_win": "Directly targets financial fraud prevention—a top priority for national regulatory bodies—by combining graph intelligence and explainability as seen in the Bito hackathon winner."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1069255350"
+      ],
+      "pitch": "A multi-agent autonomous framework for real-time network attack simulation, anomaly detection, and automated incident response.",
+      "problem_statement": "Computer and Network Security",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "Scapy",
+        "FastAPI",
+        "React"
+      ],
+      "title": "NetSim Multi-Agent",
+      "track": "Computer and Network Security",
+      "why_it_could_win": "Combines cutting-edge multi-agent orchestration with high-utility network security monitoring, following the winning architecture of GraphGuard."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1415869268"
+      ],
+      "pitch": "A privacy-preserving customer service and operations chatbot featuring real-time PII masking and local tokenization to prevent data leakage.",
+      "problem_statement": "Systems and Software Security",
+      "stack": [
+        "Python",
+        "Transformers",
+        "spaCy",
+        "Streamlit",
+        "FastAPI"
+      ],
+      "title": "PrivMask Chat",
+      "track": "Systems and Software Security",
+      "why_it_could_win": "Solves enterprise data exfiltration risks by handling sensitive data locally with robust PII masking, matching the architectural patterns of the TCS-Retail-Sentiment-Chatbot winner."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

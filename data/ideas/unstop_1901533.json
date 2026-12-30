@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-30T09:45:26.898790+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1901533",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1226951926",
+        "github:1181028879"
+      ],
+      "pitch": "An autonomous AI agent that intercepts GitHub pull requests, performs deep multi-file security and logic audits, and commits direct test fixes using local reasoning tools.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "GitHub API",
+        "Qwen"
+      ],
+      "title": "AgentGit: Multi-Agent PR Review & Refactor Pipeline",
+      "track": "",
+      "why_it_could_win": "Directly targets the core hackathon focus on building independent agentic systems that execute practical tasks, leveraging patterns from debugging agents that automate developer workflows."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879",
+        "github:1207207353"
+      ],
+      "pitch": "An autonomous documentation agent that reads a codebase, builds an internal knowledge graph, and answers complex system architecture queries with automatic hallucination checks.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Chroma",
+        "FastAPI",
+        "Embeddings",
+        "LangGraph"
+      ],
+      "title": "DocuFlow: Self-Correcting Technical RAG & Architecture Guide",
+      "track": "",
+      "why_it_could_win": "Solves knowledge loss and documentation gaps—a pain point familiar to every developer and judge—using robust retrieval tools."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1334000568"
+      ],
+      "pitch": "A lightweight semantic routing agent that classifies incoming user tasks and routes them to the cheapest or most capable specialized sub-agent based on query complexity.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Superlinked",
+        "Qwen",
+        "FastAPI"
+      ],
+      "title": "RouteAgent: Training-Free Dynamic Semantic Router for LLMs",
+      "track": "",
+      "why_it_could_win": "Employs training-free kNN routing over an exemplar index, directly mirroring winning optimization strategies from recent agentic infrastructure hackathons."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1255987686"
+      ],
+      "pitch": "An agentic service desk that ingests raw helpdesk tickets, queries internal knowledge bases, executes permission-safe diagnostic scripts, and drafts approval requests without SaaS per-seat fees.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "SharePoint API"
+      ],
+      "title": "ITSM-AutoAgent: Autonomous Enterprise Ticket Triage & Resolution",
+      "track": "",
+      "why_it_could_win": "Addresses real-world operational bottlenecks with a fully working prototype demonstrating autonomous decision-making and tool execution."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1214808895"
+      ],
+      "pitch": "A middleware agent that intercepts LLM reasoning traces, applies a reinforcement-learning inspired verification loop, and prunes redundant reasoning steps to lower latency and token cost.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "OpenAI API",
+        "PyTorch"
+      ],
+      "title": "ReasonBoost: Lightweight Runtime Chain-of-Thought Optimizer",
+      "track": "",
+      "why_it_could_win": "Tackles hard engineering challenges around agentic efficiency and reasoning overhead, appealing directly to technical judges looking for deep AI system design."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

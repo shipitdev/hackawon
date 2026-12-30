@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-12-30T09:45:32.374304+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "sponsor-tech",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1901536",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1331302398"
+      ],
+      "pitch": "A terminal-based or minimal GUI practice environment that tests data structure and algorithm solutions against hidden test cases offline to help students prepare for campus hiring rounds.",
+      "problem_statement": "This fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite"
+      ],
+      "title": "DSA Drill & Practice Sandbox with Local Verification",
+      "track": "",
+      "why_it_could_win": "Directly targets the core pain of students trying to build placement readiness before hiring drives begin without relying on restricted online platforms."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "A lightweight web app for tracking solving speed, accuracy penalties, and tie-breaker metrics across curated logic and aptitude question banks.",
+      "problem_statement": "This fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions.",
+      "stack": [
+        "JavaScript",
+        "React",
+        "TailwindCSS"
+      ],
+      "title": "Aptitude Timer & Speed Benchmark Dashboard",
+      "track": "",
+      "why_it_could_win": "Helps students benchmark their speed and sharpen accuracy just like the competition organizers test during campus rounds."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1504158336"
+      ],
+      "pitch": "A solo practice browser harness that simulates strict assessment rules such as tab-switch warnings and auto-submissions for unauthorized focus loss.",
+      "problem_statement": "Avoid switching tabs, minimising the browser, or opening external IDEs/websites. Multiple tab switches may trigger auto-submission.",
+      "stack": [
+        "JavaScript",
+        "Electron",
+        "Node.js"
+      ],
+      "title": "Mock Assessment Lockdown Simulator",
+      "track": "",
+      "why_it_could_win": "Solves a problem the student organisers and participants feel themselves by training students to handle high-pressure online assessment constraints."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "An individual performance aggregator that ranks students by solving speed, correct test-case percentages, and penalty points for campus drives.",
+      "problem_statement": "Compete against peers on the campus leaderboard. Step up, prove your potential, and build placement readiness before internship and hiring drives begin.",
+      "stack": [
+        "Python",
+        "Flask",
+        "PostgreSQL"
+      ],
+      "title": "Campus Leaderboard & Placement Readiness Tracker",
+      "track": "",
+      "why_it_could_win": "Directly aligns with the goal of building placement readiness and provides a campus leaderboard to boost peer competition."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [],
+      "pitch": "A lightweight standalone execution engine that runs student source code files against edge-case test suites and calculates partial grading scores instantly.",
+      "problem_statement": "Points are awarded based on the number of hidden test cases passed.",
+      "stack": [
+        "Python",
+        "Docker",
+        "FastAPI"
+      ],
+      "title": "Hidden Test Case Differential Grader",
+      "track": "",
+      "why_it_could_win": "Focuses on the exact scoring mechanism of the hackathon, providing transparent partial grading feedback to individual student developers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-30T09:43:29.858668+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1856112",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "A training platform specifically tuned to conquer Round 1 (Erratix) of Bug2Gold with automated static analysis and flash explanations.",
+      "problem_statement": "Round 1 – Erratix: spot the errors, fix the mistakes, and choose the correct output! test your debugging skills through challenging mcqs.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "AST"
+      ],
+      "title": "Erratix MCQ Solver & Explainer",
+      "track": "",
+      "why_it_could_win": "Targets a pain familiar to developers, students or organisers in the room by focusing directly on the first competitive round of this specific event."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [],
+      "pitch": "An interactive practice tool that parses source code snippets, strips critical lines to create fill-in-the-blanks challenges, and validates them against expected outputs.",
+      "problem_statement": "Round 2 – Code Clash: complete the missing pieces of code by filling in the blanks to achieve the expected output. every line matters!",
+      "stack": [
+        "Python",
+        "React",
+        "Docker"
+      ],
+      "title": "Code Clash Fill-In-The-Blanks Engine",
+      "track": "",
+      "why_it_could_win": "Directly simulates the exact mechanics of Round 2, giving participants an edge in practicing precise syntax completion."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "A helper tool for Round 3 that takes a target text output and uses constraint satisfaction and synthesis techniques to suggest the simplest source code producing it.",
+      "problem_statement": "Round 3 – Reverse Coding: given an output, write the code that produces it. think backwards, code smart, and prove your programming skills!",
+      "stack": [
+        "Python",
+        "Z3-Solver",
+        "Streamlit"
+      ],
+      "title": "ReverseCoder Assistant",
+      "track": "",
+      "why_it_could_win": "Solves a technically difficult logic challenge by automating backwards reasoning from execution outputs."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "A unified debugging workspace that traces runtime and compile-time errors in C, Java, and Python to instantly highlight the exact line needing correction.",
+      "problem_statement": "Languages: C Java Python Who Can Participate?: All coding enthusiasts who are ready to challenge their logical thinking and programming skills.",
+      "stack": [
+        "Python",
+        "C",
+        "Java",
+        "Flask"
+      ],
+      "title": "Bug2Gold Multi-Language Error Trace Visualizer",
+      "track": "",
+      "why_it_could_win": "Demo that actually worked live, showing instant multi-language error tracing across all three supported hackathon languages."
+    },
+    {
+      "build_hours": 12,
+      "inspired_by": [],
+      "pitch": "A dashboard tool that tracks Unstop registrations and matches them with mandatory Google Form completions for seamless participant management.",
+      "problem_statement": "Important Registration Notice: Participants are required to complete an additional registration through the form provided below, even after registering on unstop.",
+      "stack": [
+        "Python",
+        "Google Sheets API",
+        "Streamlit"
+      ],
+      "title": "RegCheck: Bug2Gold Double-Registration Tracker",
+      "track": "",
+      "why_it_could_win": "Solves an administrative pain point directly experienced by the event organizers and participants during the contest."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

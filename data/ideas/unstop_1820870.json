@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-30T09:43:13.206002+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "sponsor-tech",
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1820870",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [],
+      "pitch": "A serverless web application built on AWS that generates personalized cloud learning roadmaps for students verifying their AWS Builder Center account.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS Lambda",
+        "Amazon DynamoDB",
+        "AWS Amplify",
+        "Python",
+        "React"
+      ],
+      "title": "CloudPath AWS Student Roadmap Generator",
+      "track": "",
+      "why_it_could_win": "Directly aligns with the AWS Winter League's student verification and builder center registration journey by providing an interactive resource for participants."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:754481130"
+      ],
+      "pitch": "A lightweight serverless web dashboard that ingests, parses, and surfaces actionable insights from AWS CloudWatch logs for student developers.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS Lambda",
+        "Amazon S3",
+        "Amazon CloudWatch",
+        "TailwindCSS",
+        "Node.js"
+      ],
+      "title": "Serverless AWS Log Inspector",
+      "track": "",
+      "why_it_could_win": "Leverages core AWS infrastructure services and targets a pain familiar to cloud developers trying to debug student-scale deployments."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [],
+      "pitch": "A single-page web application hosted on AWS Amplify that calculates real-time cost estimations based on selected cloud architecture components.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS Amplify",
+        "Amazon API Gateway",
+        "AWS Lambda",
+        "JavaScript"
+      ],
+      "title": "AWS StackCost Estimator",
+      "track": "",
+      "why_it_could_win": "Solves an immediate, practical problem for students building cloud applications on tight credits or free tiers."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [],
+      "pitch": "A portfolio website enabling AWS Winter League participants to document, showcase, and share their project build logs with the developer community.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS S3",
+        "Amazon CloudFront",
+        "AWS DynamoDB",
+        "React"
+      ],
+      "title": "CloudJourney Share Hub",
+      "track": "",
+      "why_it_could_win": "Directly facilitates the community engagement and project journey sharing requirement highlighted in the main challenge."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "A web-based interactive tool that parses AWS IAM policy JSON and renders a visual node graph of permissions and resource access.",
+      "problem_statement": "Main Challenge — building a website using AWS services and sharing your project journey",
+      "stack": [
+        "AWS Lambda",
+        "React Flow",
+        "AWS S3",
+        "Python"
+      ],
+      "title": "AWS IAM Visualizer",
+      "track": "",
+      "why_it_could_win": "Provides genuinely hard engineering that simplifies a notoriously difficult aspect of AWS cloud security for beginners."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

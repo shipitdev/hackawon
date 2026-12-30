@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-30T09:45:06.008304+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "civic"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "working-demo",
+      "polish",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1899209",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "A decentralized emergency offline communication mesh network utilizing WebRTC and Bluetooth Low Energy for severe doomsday scenarios when cellular towers fail.",
+      "problem_statement": "Theme: DOOMSDAY - Web/App domain focusing on resilient communication infrastructure.",
+      "stack": [
+        "React",
+        "WebRTC",
+        "TailwindCSS",
+        "Service Workers"
+      ],
+      "title": "BunkerMesh",
+      "track": "Web/App",
+      "why_it_could_win": "Addresses the DOOMSDAY theme directly with a working local hardware-free networking demo that can be tested live across team phones."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:818729421"
+      ],
+      "pitch": "An empathetic voice-first AI emergency dispatcher and resource allocation assistant designed for catastrophic grid collapse scenarios.",
+      "problem_statement": "Theme: DOOMSDAY - AI-ML domain addressing resource scarcity and rapid prioritization under extreme pressure.",
+      "stack": [
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "OpenAI Whisper",
+        "Web Speech API"
+      ],
+      "title": "CrisisTriage AI",
+      "track": "AI-ML",
+      "why_it_could_win": "Replicates the winning formula of DispatchAI with a live voice-interactive demo handling automated emergency triage."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1194555365",
+        "github:1346526259"
+      ],
+      "pitch": "A community-driven hyper-local barter and surplus distribution ledger for tracking food, medicine, and clean water during survival scenarios.",
+      "problem_statement": "Theme: DOOMSDAY - Social Cause domain tackling equitable resource distribution and community resilience.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Supabase",
+        "Mapbox GL"
+      ],
+      "title": "RationGrid",
+      "track": "Social Cause",
+      "why_it_could_win": "Focuses on measurable social impact with clear real-world utility for community survival logistics."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:720008810",
+        "github:1346526259"
+      ],
+      "pitch": "An AI-powered real-time mapping app that aggregates structural integrity reports, radiation levels, and crowd capacity for doomsday fallout shelters.",
+      "problem_statement": "Theme: DOOMSDAY - Web/App domain providing critical life-saving logistics during sudden crises.",
+      "stack": [
+        "React Native",
+        "Node.js",
+        "MongoDB",
+        "Leaflet"
+      ],
+      "title": "ShelterScout",
+      "track": "Web/App",
+      "why_it_could_win": "Combines a slick map-based dashboard with live crowd-sourced status updates, ensuring high visual polish for judges."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "An AI-ML anomaly detection pipeline that analyzes syndromic symptom reports from local users to predict and warn against fast-spreading outbreak vectors.",
+      "problem_statement": "Theme: DOOMSDAY - AI-ML domain focusing on predictive health outbreak management.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "title": "BioHazard Sentinel",
+      "track": "AI-ML",
+      "why_it_could_win": "Leverages proven patterns from healthcare awareness tools while directly answering the doomsday pandemic scenario."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

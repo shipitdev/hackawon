@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-30T09:45:40.821171+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "impact",
+      "judge-pain",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1902420",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A lightweight offline-first audio summarizer and flashcard generator tailored for rural Indian students with limited internet connectivity.",
+      "problem_statement": "Education and Learning: Lack of accessible study tools for students in low-connectivity areas.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Transformers",
+        "React"
+      ],
+      "title": "EduScribe Local",
+      "track": "Education and Learning",
+      "why_it_could_win": "Addresses a deeply felt regional pain point in India regarding educational accessibility and works entirely offline, ensuring a bulletproof live demo."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1075630497"
+      ],
+      "pitch": "A mobile-first image classification tool that detects early-stage crop diseases and recommends localized organic remedies in regional languages.",
+      "problem_statement": "Agriculture and Rural: Early detection of crop diseases to prevent agricultural yield loss.",
+      "stack": [
+        "Dart",
+        "Flutter",
+        "Python",
+        "PyTorch"
+      ],
+      "title": "CropShield AI",
+      "track": "Agriculture and Rural",
+      "why_it_could_win": "Leverages a proven hackathon-winning architecture combining image classification with hyper-local utility, appealing to social impact judges."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:950564513"
+      ],
+      "pitch": "A digital token and queue management system designed for overburdened rural primary health centers to streamline patient intake.",
+      "problem_statement": "Healthcare and Well-being: Managing patient wait times and administrative flow in rural clinics.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Supabase"
+      ],
+      "title": "ArogyaQueue",
+      "track": "Healthcare and Well-being",
+      "why_it_could_win": "Solves an administrative bottleneck familiar to anyone who has visited a public clinic in India, scoring high on practical applicability."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1346526259"
+      ],
+      "pitch": "A gamified waste segregation tracker that uses computer vision to verify recyclable items tossed into campus bins and awards redeemable credits.",
+      "problem_statement": "Environment and Sustainability: Improving dry waste segregation rates in institutional campuses.",
+      "stack": [
+        "JavaScript",
+        "OpenCV",
+        "Node.js",
+        "TailwindCSS"
+      ],
+      "title": "EcoSort Campus",
+      "track": "Environment and Sustainability",
+      "why_it_could_win": "Combines environmental impact with behavioral gamification, mirroring successful civic tech projects that judges favor."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1492272585"
+      ],
+      "pitch": "An automated resume-to-micro-internship matching pipeline that connects fresh graduates with local businesses for verified skill projects.",
+      "problem_statement": "Technology and Digital Innovation: Bridging the employability gap for fresh graduates and entry-level job seekers.",
+      "stack": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "React"
+      ],
+      "title": "SkillBridge Matcher",
+      "track": "Technology and Digital Innovation",
+      "why_it_could_win": "Targets the immediate career anxiety of students and freshers participating in the challenge, making the value proposition instantly resonant."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

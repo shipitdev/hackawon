@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-30T09:46:26.789340+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "judge-pain",
+      "polish",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1903120",
+  "ideas": [
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An AI-powered automated code repair and root-cause tracing assistant tailored for the Bug Hunt and Debugging Challenge rounds.",
+      "problem_statement": "Round 1: Bug Hunt (9:30 AM – 11:00 AM) Identify and fix programming errors and logical bugs & Round 3: Debugging Challenge (2:00 PM – 3:30 PM) Perform end-to-end debugging and optimise code for better execution efficiency.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Tree-sitter",
+        "LangChain"
+      ],
+      "title": "DebugLens",
+      "track": "",
+      "why_it_could_win": "Directly aligns with the judging criteria of bug detection accuracy and execution efficiency by providing rapid, structured repair plans during time-pressured offline rounds."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A static security analysis and secure coding practice evaluator designed to spot vulnerabilities in untrusted source files instantly.",
+      "problem_statement": "Round 2: Code Auditor (11:30 AM – 1:00 PM) Examine code for security vulnerabilities and evaluate secure coding practices.",
+      "stack": [
+        "Python",
+        "AST",
+        "Docker",
+        "Click"
+      ],
+      "title": "SecureAudit CLI",
+      "track": "",
+      "why_it_could_win": "Directly targets the security vulnerability identification criterion of Round 2 with automated pattern matching and secure alternative code generation."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1391289010"
+      ],
+      "pitch": "An execution profiler and dependency-aware optimization engine that detects performance bottlenecks and cyclomatic complexity in candidate code.",
+      "problem_statement": "Round 3: Debugging Challenge (2:00 PM – 3:30 PM) Perform end-to-end debugging and optimise code for better execution efficiency.",
+      "stack": [
+        "Python",
+        "Graphviz",
+        "cProfile",
+        "FastAPI"
+      ],
+      "title": "OptiGraph",
+      "track": "",
+      "why_it_could_win": "Solves the exact code optimisation and execution efficiency criteria evaluated in the final practical round using hard graph algorithms and runtime profiling."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A codebase intelligence tool that parses repositories to automatically generate architecture diagrams, documentation, and security flaw reports.",
+      "problem_statement": "Round 2: Code Auditor (11:30 AM – 1:00 PM) Examine code for security vulnerabilities and evaluate secure coding practices.",
+      "stack": [
+        "Python",
+        "Markdown",
+        "FastAPI",
+        "OpenAI API"
+      ],
+      "title": "RepoDoc Auditor",
+      "track": "",
+      "why_it_could_win": "Matches the proven pattern of winning code analysis tools by delivering clear, professional reports that impress judges evaluating code auditing quality."
+    },
+    {
+      "build_hours": 14,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An offline-capable test generator and regression test runner that validates bug fixes in real time during competitive debugging events.",
+      "problem_statement": "Round 1: Bug Hunt (9:30 AM – 11:00 AM) Identify and fix programming errors and logical bugs.",
+      "stack": [
+        "Python",
+        "Pytest",
+        "AST",
+        "Rich"
+      ],
+      "title": "PatchPilot",
+      "track": "",
+      "why_it_could_win": "Provides high bug detection accuracy by generating immediate unit tests for patched code, fulfilling the core expectation of robust offline debugging tools."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-30T09:43:51.103255+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1863062",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A hardware-software hybrid platform that monitors local agricultural soil conditions via IoT and logs supply chain logistics directly to a lightweight blockchain to prevent fraud in local mandi transactions.",
+      "problem_statement": "AgriTech and Blockchain domain challenge under HACKNOVA",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Node.js",
+        "Solidity",
+        "React"
+      ],
+      "title": "AgriCrop-IoT Block: Blockchain-Secured Crop Yield & Supply Chain Ledger",
+      "track": "AgriTech",
+      "why_it_could_win": "Combines physical IoT sensors with verifiable data logging, directly mirroring winning architectures that use hardware and blockchain for real-world supply verification."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated risk-scoring platform for healthcare claims that spots fraudulent medical billing patterns using graph intelligence and explainable gradient boosting.",
+      "problem_statement": "Healthcare Technology and FinTech domain challenge under HACKNOVA",
+      "stack": [
+        "Python",
+        "LightGBM",
+        "NetworkX",
+        "FastAPI",
+        "TypeScript"
+      ],
+      "title": "MedGraph AML: Healthcare Fraud & Insurance Claim Risk Detector",
+      "track": "Healthcare Technology",
+      "why_it_could_win": "Adopts the sophisticated graph intelligence and explainable ML framework that won top honors in financial and risk-detection hackathon tracks."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer vision platform that ingests student-athlete running videos, computes joint angles via pose estimation, and flags injury risks using confidence-gated classifiers.",
+      "problem_statement": "Healthcare Technology and Emerging Technologies domain challenge under HACKNOVA",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "XGBoost",
+        "Streamlit"
+      ],
+      "title": "BioStride AI: Biomechanical Gait & Injury Prevention Analyzer",
+      "track": "Healthcare Technology",
+      "why_it_could_win": "Leverages a proven pose-estimation and gradient-boosting architecture that captured 1st prize at technical sports-biomechanics hackathons."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "An intelligent student-facing campus assistant that aggregates university energy-consumption data and provides actionable sustainability steps via orchestrated RAG agents.",
+      "problem_statement": "Education Technology and AI/ML domain challenge under HACKNOVA",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "title": "GreenNova Multi-Agent Campus Sustainability & Support Platform",
+      "track": "Education Technology",
+      "why_it_could_win": "Utilizes a specialized multi-agent LangGraph workflow designed for targeted student engagement, aligning with winning sustainability support tools."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "A localized web application for dental clinics that converts prospective patient inquiries into verified trust reports using specialized multi-modal medical intake forms.",
+      "problem_statement": "Healthcare Technology and Web Development domain challenge under HACKNOVA",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API",
+        "TailwindCSS"
+      ],
+      "title": "ClinicalTrust AI: Prosthodontic Patient Acquisition & Educational Engine",
+      "track": "Healthcare Technology",
+      "why_it_could_win": "Replicates a proven rapid-sprint winning formula focused on turning high-touch healthcare verticals into conversion-optimized digital workflows."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
