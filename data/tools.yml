@@ -225,3 +225,11 @@ tools:
     caveat: "Sending to arbitrary addresses needs a verified domain; test mode is limited to your own."
     free: true
     checked: 2026-09-12
+
+  - name: Zipline
+    url: https://zipline.fast
+    category: dev-tools
+    what_you_get: "12,000 free vCPU-minutes a month for GitHub Actions jobs, no card. That is 6,000 minutes on the 2 vCPU machine."
+    caveat: "Linux x86-64 only: no macOS, Windows, Arm or GPU. When the free minutes run out, jobs wait until you add a card."
+    free: true
+    checked: 2026-12-28
