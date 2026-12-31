@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-31T09:45:40.309899+00:00",
+  "grounding": {
+    "domains": [
+      "fintech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "technical-depth",
+      "unique-data",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1906319",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1350419063",
+        "github:1434989874"
+      ],
+      "pitch": "A Python-based execution bot designed to slice large buy/sell orders dynamically using volume-weighted average price (VWAP) slicing with volatility-triggered emergency pauses.",
+      "problem_statement": "Participants build a Python bot tasked with executing a large buy and sell order at the lowest possible cost.",
+      "stack": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Matplotlib"
+      ],
+      "title": "VWAP-Guardian: Adaptive Iceberg Execution Bot",
+      "track": "Algorithmic Trading / Coding / Quantitative Finance",
+      "why_it_could_win": "Solves the specific core optimization constraint of market impact minimization by dynamically sizing order slices against real-time liquidity shocks, aligning with the core judging criteria of mathematical intuition and clean code."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1350419063"
+      ],
+      "pitch": "An algorithmic execution engine that calculates hidden book depth and detects sudden liquidity dry-ups, instantly throttling order routing to prevent self-inflicted slippage.",
+      "problem_statement": "Participants build a Python bot tasked with executing a large buy and sell order at the lowest possible cost.",
+      "stack": [
+        "Python",
+        "SciPy",
+        "Asyncio"
+      ],
+      "title": "LiquidityDrain-Sentinel: Adversarial Order-Book Protector",
+      "track": "Algorithmic Trading / Coding / Quantitative Finance",
+      "why_it_could_win": "Directly tackles the danger of carrying exposure when liquidity dries up mid-session, adopting the deterministic risk-gate pattern seen in top quant hackathon winners."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1220411239"
+      ],
+      "pitch": "A lightweight Q-learning agent implemented in Python that learns optimal order-splitting policies under simulated high-impact market regimes.",
+      "problem_statement": "Participants build a Python bot tasked with executing a large buy and sell order at the lowest possible cost.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Gymnasium"
+      ],
+      "title": "AlphaSlice: Reinforcement Learning Execution Agent",
+      "track": "Algorithmic Trading / Coding / Quantitative Finance",
+      "why_it_could_win": "Leverages genuine algorithmic complexity within the strict language constraints of Python, offering a sophisticated counter-strategy to simple heuristics used by other teams."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1183964401",
+        "github:1402128410"
+      ],
+      "pitch": "A modular Python trading framework featuring live execution visualization, slippage tracking, and automated performance logs to debug execution cost metrics in real time.",
+      "problem_statement": "Participants build a Python bot tasked with executing a large buy and sell order at the lowest possible cost.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "TWA-Metrics: Time-Weighted Average Execution Dashboard",
+      "track": "Algorithmic Trading / Coding / Quantitative Finance",
+      "why_it_could_win": "Demonstrates the winning pattern of a fully working live-demonstrable artifact with clear visual feedback, making it easier for judges to evaluate code efficiency."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1434989874"
+      ],
+      "pitch": "A high-performance C++ execution core wrapped in Python bindings to minimize runtime latency and execute sub-millisecond order slices during volatile historical runs.",
+      "problem_statement": "Participants build a Python bot tasked with executing a large buy and sell order at the lowest possible cost.",
+      "stack": [
+        "C++",
+        "Python",
+        "Pybind11"
+      ],
+      "title": "SpreadGuard-C++ Engine wrapped in Python",
+      "track": "Algorithmic Trading / Coding / Quantitative Finance",
+      "why_it_could_win": "Combines raw computational performance with Python compliance, following the exact strategy of the solo 1st place winner at the QRT hackathon."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-31T09:44:05.694921+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "unique-data",
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1845929",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1228328106",
+        "github:435231380"
+      ],
+      "pitch": "A rigorous end-to-end Kaggle-style pipeline combining gradient boosting with advanced feature engineering to maximize private test set scores for Pulse Quest.",
+      "problem_statement": "Develop and deploy machine learning models to solve specific tasks and submit a .csv file of predictions tested against a private test dataset.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "LightGBM",
+        "Pandas",
+        "Scikit-Learn",
+        "Jupyter Notebook"
+      ],
+      "title": "TabularBoost Pro",
+      "track": "",
+      "why_it_could_win": "Targeting the top 3 leaderboard spots directly via optimized XGBoost/LightGBM ensembles with rigorous cross-validation to prevent overfitting on the private test dataset."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "An automated model selection and hyperparameter tuning framework designed to rapidly experiment across multiple algorithms and generate valid submission notebooks.",
+      "problem_statement": "Participants are required to submit a .ipynb notebook that was used to experiment, train, and/or fine-tune the model used for leaderboard results.",
+      "stack": [
+        "Python",
+        "Optuna",
+        "Scikit-Learn",
+        "CatBoost",
+        "Jupyter Notebook"
+      ],
+      "title": "AutoML Pipeline & Meta-Ensemble",
+      "track": "",
+      "why_it_could_win": "Fulfills the strict notebook submission requirement with clean, well-documented code that automates model stacking, ensuring reliable performance on unseen private data."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "A machine learning pipeline paired with SHAP-based feature attribution to explain individual predictions in the submission file, proving model transparency.",
+      "problem_statement": "Develop and deploy machine learning models to solve specific tasks and demonstrate proficiency in data analysis, model building, and deployment.",
+      "stack": [
+        "Python",
+        "SHAP",
+        "XGBoost",
+        "Matplotlib",
+        "Jupyter Notebook"
+      ],
+      "title": "Explainable Predictive Engine",
+      "track": "",
+      "why_it_could_win": "Combines high predictive accuracy with interpretability tools, ensuring that judges reviewing the .ipynb notebook can clearly understand feature importances."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:435231380"
+      ],
+      "pitch": "A custom feature generation and automated cleaning module tailored for tabular competition datasets to boost baseline model performance instantly.",
+      "problem_statement": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges.",
+      "stack": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-Learn",
+        "Jupyter Notebook"
+      ],
+      "title": "Rapid Feature Engineering Toolkit",
+      "track": "",
+      "why_it_could_win": "Focuses on rigorous data preprocessing and clever feature extraction, which is typically the deciding factor in winning tight Kaggle-style leaderboards."
+    },
+    {
+      "build_hours": 25,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "A strict out-of-fold validation framework designed to catch data leakage and ensure local cross-validation scores mirror the private leaderboard accurately.",
+      "problem_statement": "The top 3 submissions with the highest score on the private test dataset will be rewarded in this machine learning competition.",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "Pandas",
+        "Jupyter Notebook"
+      ],
+      "title": "Robust Validation & Leakage Shield",
+      "track": "",
+      "why_it_could_win": "Prevents over-optimizing on the public leaderboard, safeguarding against drops on the private test dataset which frequently disqualifies top teams."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

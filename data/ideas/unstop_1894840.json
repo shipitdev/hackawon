@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-31T09:44:49.460091+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "civic"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "impact",
+      "unique-data",
+      "technical-depth"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1894840",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1161237076"
+      ],
+      "pitch": "A localized browser extension and SMS parsing utility that detects regional phishing scams in Hindi and Chhattisgarhi.",
+      "problem_statement": "Cybersecurity and Cybercrime Prevention",
+      "stack": [
+        "JavaScript",
+        "Python",
+        "FastAPI",
+        "TailwindCSS"
+      ],
+      "title": "Chhatisgarh CyberShield Phishing Interceptor",
+      "track": "Cybersecurity and Cybercrime Prevention",
+      "why_it_could_win": "Collaborating directly with Durg Police means they will judge entries based on immediate local utility; a live demo intercepting a fake electricity bill SMS scam will score high with law enforcement."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An ESP32 and BLE mesh-based panic button system that routes encrypted SOS signals phone-to-phone when cellular networks are jammed or unavailable.",
+      "problem_statement": "Women's Safety and Public Safety",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Flutter",
+        "BLE"
+      ],
+      "title": "Awaaz: Offline Panic Mesh Network for Women's Safety",
+      "track": "Women's Safety and Public Safety",
+      "why_it_could_win": "Directly mirrors a proven competition-winning architecture by moving off the cloud to ensure functionality in remote areas or dead zones during public events."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:690893685"
+      ],
+      "pitch": "A computer vision and simulated IoT pipeline that detects approaching ambulances via audio signatures and automatically triggers green light corridors.",
+      "problem_statement": "Smart Traffic Management",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "React",
+        "Node.js"
+      ],
+      "title": "SmartSignal: Adaptive Traffic Light Corridors for Emergency Vehicles",
+      "track": "Smart Traffic Management",
+      "why_it_could_win": "Combines audio classification with a real-time React dashboard visualization, matching the winning formula of the GunShotDetector project."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1194555365"
+      ],
+      "pitch": "A mobile web app crowdsourcing poorly lit streets and unsafe junctions in Durg, routing late-night commuters through patrolled and well-lit zones.",
+      "problem_statement": "Women's Safety and Public Safety",
+      "stack": [
+        "TypeScript",
+        "Leaflet.js",
+        "Express",
+        "PostgreSQL"
+      ],
+      "title": "SafeRoute Durg: Heatmap of Public Lighting and Crime Reports",
+      "track": "Women's Safety and Public Safety",
+      "why_it_could_win": "Appeals directly to the Durg Police collaboration by offering a preventative mapping tool that beat-officers can use to allocate night patrols."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "A graph-based analytics tool for local law enforcement to upload transaction CSVs and instantly visualize suspected bank mule accounts.",
+      "problem_statement": "Cybersecurity and Cybercrime Prevention",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "MuleGuard: Automated UPI Fraud Ring Detection",
+      "track": "Cybersecurity and Cybercrime Prevention",
+      "why_it_could_win": "Police departments struggle immensely with tracking digital money trails; an intuitive graph visualization of mule accounts provides instant prosecutorial value."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

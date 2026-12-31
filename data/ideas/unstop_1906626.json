@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-31T09:46:12.966925+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1906626",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1461274664",
+        "github:1010199928"
+      ],
+      "pitch": "A desktop-sized robotic arm equipped with an ESP32-CAM and OpenCV color/shape classification to sort defective industrial components autonomously.",
+      "problem_statement": "Industrial Robotics and Autonomous Robotics domain at Robotic Innovation Challenge",
+      "stack": [
+        "Python",
+        "C++",
+        "OpenCV",
+        "Arduino",
+        "ESP32-CAM",
+        "Stepper Motors"
+      ],
+      "title": "Vision-Guided Industrial Sorting and Defect-Detection Arm",
+      "track": "Industrial Robotics",
+      "why_it_could_win": "Targeting the 25% working prototype and 20% technical complexity criteria, a physical picking-and-sorting arm with live camera feed provides an immediate, eye-catching physical demo."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1259981732",
+        "github:1474478943"
+      ],
+      "pitch": "An autonomous chassis that navigates a mock hazardous floor grid, detects obstacles using ultrasonic sensors, and logs coordinates via an onboard microcontroller.",
+      "problem_statement": "Autonomous Robotics domain at Robotic Innovation Challenge",
+      "stack": [
+        "C++",
+        "Arduino IDE",
+        "Ultrasonic Sensors",
+        "IR Sensors",
+        "L298N Motor Driver"
+      ],
+      "title": "Autonomous Line-Following Hazard-Mapping Rover",
+      "track": "Autonomous Robotics",
+      "why_it_could_win": "Combines a reliable physical chassis with sensor integration, satisfying the working prototype requirement perfectly within a 48-hour timeline."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A lightweight quadcopter prototype carrying an MQ-series gas sensor module that transmits real-time environmental hazard metrics to an emergency dashboard.",
+      "problem_statement": "Aerial Robotics domain at Robotic Innovation Challenge",
+      "stack": [
+        "Betaflight",
+        "C++",
+        "ESP8266",
+        "MQ-2 Sensor",
+        "Python"
+      ],
+      "title": "IoT-Enabled Air Quality and Gas Leakage Response Drone",
+      "track": "Aerial Robotics",
+      "why_it_could_win": "Aerial robotics combined with real-time IoT telemetry scoring strongly on practical applications and novelty against ground-only competitors."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1259981732"
+      ],
+      "pitch": "A compact, high-torque combat robot featuring wedge armor, edge-detection floor sensors, and a high-speed driving profile for arena clearance.",
+      "problem_statement": "Combat Robotics domain at Robotic Innovation Challenge",
+      "stack": [
+        "C++",
+        "Arduino",
+        "DC Geared Motors",
+        "TCRT5000 Sensors"
+      ],
+      "title": "Tactical Mini-Sumo Combat Robot with Edge Obstacle Defense",
+      "track": "Combat Robotics",
+      "why_it_could_win": "Combat robotics allows for an exhilarating live prototype demonstration round, directly capturing judge interest and scoring high on working prototype robustness."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1010199928",
+        "github:1259981732"
+      ],
+      "pitch": "A mobile robot bin that navigates via obstacle avoidance, receives objects, and uses embedded machine learning classifiers to sort metallic versus organic waste.",
+      "problem_statement": "Autonomous Robotics and Industrial Robotics domain at Robotic Innovation Challenge",
+      "stack": [
+        "Python",
+        "TensorFlow Lite",
+        "Raspberry Pi",
+        "Ultrasonic Sensors",
+        "Servos"
+      ],
+      "title": "Autonomous Smart Segregating Waste Bin Robot",
+      "track": "Autonomous Robotics",
+      "why_it_could_win": "Solves a real-world municipal problem with a clear practical application, scoring heavily on both practical application and technical complexity."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

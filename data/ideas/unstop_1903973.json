@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-31T09:45:01.480892+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "healthtech"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "impact",
+      "judge-pain"
+    ],
+    "problem_source_count": 2,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1903973",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1353074073",
+        "github:1289086869"
+      ],
+      "pitch": "An enterprise-grade multi-agent AI system that audits medical prior-authorization denials for Indian insurance frameworks by cross-referencing hospital data against specific insurer clinical guidelines.",
+      "problem_statement": "Healthcare track: Addressing automated healthcare administrative workflows and insurance adjudication challenges.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Gemini API",
+        "Streamlit",
+        "LangChain"
+      ],
+      "title": "ArogyaAudit: Multi-Agent Insurance Claim & Prior-Auth Auditor",
+      "track": "Healthcare",
+      "why_it_could_win": "Leverages the proven multi-agent architecture of GitHub entry 1353074073, targeting a massive administrative pain point familiar to both doctors and patients in India."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1185527998"
+      ],
+      "pitch": "A localized patient triage platform featuring simulated rPPG heart rate sensing via webcams and instant multi-language translation tailored for rural Indian clinics.",
+      "problem_statement": "Healthcare track: Improving clinical-grade preliminary diagnosis access in low-resource environments.",
+      "stack": [
+        "JavaScript",
+        "Next.js",
+        "OpenCV.js",
+        "TailwindCSS",
+        "Gemini Flash"
+      ],
+      "title": "VaidyaTriage: Clinical-Grade Multilingual Health Triage Assistant",
+      "track": "Healthcare",
+      "why_it_could_win": "Directly builds on the success of GitHub entry 1185527998, focusing on high-impact localization and clinical triage which heavily appeals to academic and institutional judges from IITI DRISHTI CPS."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "An XGBoost-powered predictive dashboard built to forecast patient 30-day hospital readmission rates, equipped with SHAP values for strict clinical interpretability.",
+      "problem_statement": "Healthcare track: Utilizing predictive AI for proactive patient care management in hospitals.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Streamlit",
+        "Scikit-Learn"
+      ],
+      "title": "ReadmitX-India: Explainable Clinical Readmission Predictor",
+      "track": "Healthcare",
+      "why_it_could_win": "Replicates the winning formula of GitHub entry 1228328106 by emphasizing rigorous model explainability (SHAP), which is critical for medical trust and academic evaluation."
+    },
+    {
+      "build_hours": 35,
+      "inspired_by": [
+        "github:1062657310"
+      ],
+      "pitch": "An instant retrieval-augmented generation engine that provides clinicians with verified evidence-based medical protocols matched specifically to cyber-physical healthcare monitoring devices.",
+      "problem_statement": "Healthcare track: Bridging edge computing and clinical decision support systems.",
+      "stack": [
+        "TypeScript",
+        "Elasticsearch",
+        "Next.js",
+        "OpenAI API",
+        "Vector DB"
+      ],
+      "title": "CPS-Protocol Engine: Evidence-Based Clinical Guidelines Retriever",
+      "track": "Healthcare",
+      "why_it_could_win": "Directly aligns with the collaborative focus of IITI DRISHTI CPS Foundation (Cyber-Physical Systems) by connecting physical health monitors with instant protocol retrieval, mirroring GitHub entry 1062657310."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1199751414"
+      ],
+      "pitch": "An industry-focused multi-agent coordinator that dynamically reroutes localized industrial shipments under real-time weather and infrastructure constraints.",
+      "problem_statement": "Broader industry problems track: Optimizing complex industrial supply chain workflows using edge AI.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "CrewAI",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "title": "EdgeLogistics AI: Multi-Modal Supply Chain Constraint Solver",
+      "track": "broader industry problems",
+      "why_it_could_win": "Addresses the broader industry track with an autonomous agent architecture that showcases real-time decision-making, highly valued in industrial automation challenges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
