@@ -1,0 +1,113 @@
+{
+  "generated_at": "2027-01-01T10:03:41.825751+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1746232",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1275874285",
+        "github:1241231621"
+      ],
+      "pitch": "A localized telemedicine and low-bandwidth AI diagnostic triage platform designed for rural clinics in Telangana.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "SQLite"
+      ],
+      "title": "Telangana Rural Tele-Triage & Offline Diagnostics",
+      "track": "HealthTech",
+      "why_it_could_win": "Directly hits the HealthTech theme with a high-impact regional use-case, emphasizing offline-first edge capabilities that appeal to judges looking for real-world deployment value."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1213911408",
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered multilingual health assistant supporting Telugu and English for instant symptom pre-assessment and nearest hospital routing.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "LangGraph",
+        "Gemini API"
+      ],
+      "title": "Arogya-RAG: Regional Language Health Assistant",
+      "track": "HealthTech",
+      "why_it_could_win": "Localizes healthcare access by supporting regional languages like Telugu, scoring high on social impact and inclusivity for a Telangana state qualifier."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A streamlined consent-driven electronic health record management system ensuring secure sharing between patients and rural medical practitioners.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "title": "MediChain: Secure Prescription & Health Record Vault",
+      "track": "HealthTech",
+      "why_it_could_win": "Solves data fragmentation in healthcare clinics with an easy-to-demo permissioning flow that impresses judges with robust security and data privacy considerations."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A hardware-integrated dashboard simulating ESP32-based vital sign sensors to alert emergency contacts and doctors when anomalies occur.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "C++",
+        "ESP32",
+        "MQTT",
+        "TypeScript",
+        "Next.js"
+      ],
+      "title": "VitalsEdge: IoT-Enabled Remote Patient Monitoring",
+      "track": "HealthTech",
+      "why_it_could_win": "Combines hardware simulation with software dashboards, mirroring winning physical-build patterns that stand out in software-heavy hackathons."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1275874285"
+      ],
+      "pitch": "A rapid diagnostic image screening tool providing preliminary confidence scores for common localized skin and X-ray anomalies.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "FastAPI",
+        "TypeScript",
+        "TailwindCSS"
+      ],
+      "title": "Aasha-Vision: AI-Assisted Clinical Image Screener",
+      "track": "HealthTech",
+      "why_it_could_win": "Focuses strictly on diagnostic efficiency, providing a polished and functional live demo of computer vision classification tailored for primary health centers."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

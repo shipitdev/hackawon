@@ -1,0 +1,110 @@
+{
+  "generated_at": "2027-01-01T10:04:47.246343+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "impact",
+      "sponsor-tech",
+      "unusual-hardware"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1899652",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1170846981"
+      ],
+      "pitch": "A multilingual voice-first diagnostic intake and health awareness tool designed for rural areas with low digital literacy.",
+      "problem_statement": "Real-world solutions for societal upliftment and localized access to healthcare information under Viksit Bharat.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Whisper API",
+        "IndicTrans"
+      ],
+      "title": "BhashaArogya Rural Health AI",
+      "track": "",
+      "why_it_could_win": "Directly aligns with the theme of Viksit Bharat by addressing grassroots healthcare access, heavily inspired by the SAGACITY rural health win pattern."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "An affordable ESP32-based hardware node that monitors soil moisture, local carbon/methane off-gassing, and triggers automated irrigation and SMS alerts.",
+      "problem_statement": "Agricultural sustainability and technological enablement of rural farming communities.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Arduino",
+        "Node.js",
+        "TailwindCSS"
+      ],
+      "title": "AgriSENSE IOT Carbon & Soil Monitor",
+      "track": "",
+      "why_it_could_win": "Leverages an unusual physical build pattern similar to ESP32 environmental monitors, providing tangible hardware value to agricultural judges."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A lightweight ledger using local data-hashing to track grassroots government scheme allocations and prevent fund leakage at the village level.",
+      "problem_statement": "Transparency and governance improvement in public welfare distribution schemes.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "SQLite",
+        "Ethers.js"
+      ],
+      "title": "PanchayatPaisa Transparent Fund Tracker",
+      "track": "",
+      "why_it_could_win": "Applies verifiable data logging to real government governance bottlenecks, ticking the box for concrete social impact."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1200926140"
+      ],
+      "pitch": "An automated hyperlocal matching platform connecting blue-collar workers and vocational graduates with small-scale industries based on micro-skills.",
+      "problem_statement": "Employment generation and skill development tracking for local economic growth.",
+      "stack": [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "title": "SkillSetu MSME Job Matcher",
+      "track": "",
+      "why_it_could_win": "Focuses on economic metrics and employment, fitting the broader Viksit Bharat vision of domestic manufacturing and workforce enablement."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1195808191"
+      ],
+      "pitch": "A computer vision platform that processes satellite or drone imagery to quantify neighborhood green cover changes and report urban deforestation.",
+      "problem_statement": "Environmental monitoring and sustainable urban planning for developing smart cities.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "Flask",
+        "Leaflet.js"
+      ],
+      "title": "VrikshData Urban Green Cover Analyzer",
+      "track": "",
+      "why_it_could_win": "Combines computer vision with environmental analytics, echoing the hard technical execution seen in winning classification and spatial AI hacks."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

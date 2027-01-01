@@ -1,0 +1,103 @@
+{
+  "generated_at": "2027-01-01T10:05:24.205742+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1906593",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1010199928"
+      ],
+      "pitch": "A physical working model featuring computer vision integrated with an Arduino-powered conveyor belt to classify and sort dry, wet, and metallic waste in real time.",
+      "problem_statement": "Internet of Things (IoT) and Artificial Intelligence exhibition category",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Arduino",
+        "C++"
+      ],
+      "title": "SmartBin AI: Automated IoT Garbage Segregation",
+      "track": "Internet of Things (IoT)",
+      "why_it_could_win": "Physical working models that judges can touch, test, and watch operate live always score exceptionally well in live exhibition formats compared to pure software."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "A local knowledge management platform that captures departing developer insights and answers onboarding questions using LangGraph and FastAPI.",
+      "problem_statement": "Software Development exhibition category",
+      "stack": [
+        "FastAPI",
+        "LangGraph",
+        "Python",
+        "Chroma"
+      ],
+      "title": "DevKnowledge: Engineering Team Lifecycle Intelligence",
+      "track": "Software Development",
+      "why_it_could_win": "Targets a direct pain point familiar to technical faculty and engineering judges who frequently manage student project handovers and team transitions."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1161237076"
+      ],
+      "pitch": "An embedded hardware prototype worn by construction workers that detects toxic gas levels, hazardous falls, and lack of safety gear, instantly alerting a central dashboard.",
+      "problem_statement": "Embedded Systems and Non-IoT Hardware Innovations exhibition category",
+      "stack": [
+        "ESP32",
+        "MicroPython",
+        "React",
+        "Node.js"
+      ],
+      "title": "SafeSite: IoT Helmet and Hazard Detector",
+      "track": "Embedded Systems",
+      "why_it_could_win": "Combines robust embedded hardware sensors with a live safety dashboard, fitting the exhibition's hardware-heavy evaluation criteria."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1353074073"
+      ],
+      "pitch": "A multi-agent AI system that evaluates medical insurance prior-authorization documents for clinical necessity and highlights potential biases or inconsistencies.",
+      "problem_statement": "Artificial Intelligence (AI) exhibition category",
+      "stack": [
+        "Python",
+        "Gemini API",
+        "Google GenAI SDK",
+        "Streamlit"
+      ],
+      "title": "MedClaim AI: Automated Healthcare Prior Authorization Auditor",
+      "track": "Artificial Intelligence (AI)",
+      "why_it_could_win": "Demonstrates advanced multi-agent orchestration that goes beyond basic prompt-response wrappers, impressing expert juries looking for genuine AI utility."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [],
+      "pitch": "An IoT-driven soil moisture and NPK sensor node that communicates via ESP-NOW to dynamically trigger irrigation pumps based on live crop data.",
+      "problem_statement": "Internet of Things (IoT) exhibition category",
+      "stack": [
+        "Arduino",
+        "ESP32",
+        "MQTT",
+        "Node-RED"
+      ],
+      "title": "AgriSense: Soil Health and Automated Irrigation Node",
+      "track": "Internet of Things (IoT)",
+      "why_it_could_win": "Addresses an economically vital domain for India, giving the expert jury an immediately relatable and socially impactful working model."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

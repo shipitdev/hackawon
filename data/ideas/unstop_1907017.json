@@ -1,0 +1,103 @@
+{
+  "generated_at": "2027-01-01T10:05:36.215356+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "web3"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "sponsor-tech",
+      "technical-depth"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1907017",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1188682384"
+      ],
+      "pitch": "An automated symbolic execution and fuzzing pipeline specifically tailored for finding randomized integer vulnerabilities in QuillCTF smart contracts.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Solidity",
+        "Slither",
+        "Mythril"
+      ],
+      "title": "QuillAutoSolve Agent",
+      "track": "",
+      "why_it_could_win": "Solves the core difficulty of QuillCTF—analyzing dynamic, player-specific random variables in Solidity code within tight time limits—using hard engineering approaches similar to winning systems."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:489929946"
+      ],
+      "pitch": "A tool that parses the user's customized QuillCTF contract instance, computes the state delta against standard reference templates, and spits out a Foundry test exploit script.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Foundry",
+        "Solidity",
+        "ethers.js"
+      ],
+      "title": "ContractDiff Exploit Generator",
+      "track": "",
+      "why_it_could_win": "QuillCTF gives every player different amounts in the contracts, making copy-pasting answers impossible. This tool automates the math adaptation per player instance."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:776580131"
+      ],
+      "pitch": "A lightweight invariant testing suite pre-configured with common Solidity vulnerability patterns like reentrancy, integer overflow under player-specific balances, and access control bypasses.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Rust",
+        "Solidity",
+        "Echidna"
+      ],
+      "title": "Invariants Inspector for QuillCTF",
+      "track": "",
+      "why_it_could_win": "Focuses strictly on the exact vulnerability classes tested by QuillAudits, maximizing the likelihood of catching the single bug hidden in each of the ten contracts."
+    },
+    {
+      "build_hours": 12,
+      "inspired_by": [],
+      "pitch": "An automated report generator that logs the debugging steps, bytecode trace, and Foundry exploit code for each solved contract to instantly format a top-tier winner write-up.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "TypeScript",
+        "Markdown",
+        "Node.js"
+      ],
+      "title": "QuillCTF Writeup Bot",
+      "track": "",
+      "why_it_could_win": "Top 10 players are required to submit write-ups, which heavily factor into winning and securing the interview prize with QuillAudits. Automating this ensures pristine submission quality."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1188682384"
+      ],
+      "pitch": "An offline Abstract Syntax Tree (AST) analyzer that ingests the target Solidity source code and instantly flags suspicious arithmetic or state modification patterns unique to QuillCTF challenges.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "JavaScript",
+        "Solidity AST",
+        "Regex"
+      ],
+      "title": "Solidity AST Vulnerability Pattern Matcher",
+      "track": "",
+      "why_it_could_win": "Allows a solo developer to bypass manual reading fatigue during a 24-48 hour window by programmatically isolating the single bug in each contract."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

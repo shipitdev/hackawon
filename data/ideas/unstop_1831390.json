@@ -1,0 +1,105 @@
+{
+  "generated_at": "2027-01-01T10:03:59.258876+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1831390",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621",
+        "github:1275874285"
+      ],
+      "pitch": "An offline-capable AI diagnostic triage tool designed for rural healthcare workers in Jharkhand to perform preliminary health screenings without reliable internet.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TensorFlow.js",
+        "SQLite"
+      ],
+      "title": "ArogyaNet: Offline-First Rural Telemedicine & Diagnostic Triage",
+      "track": "HealthTech",
+      "why_it_could_win": "Directly tackles a regional healthcare accessibility challenge in Jharkhand using localized multilingual edge models, which appeals heavily to state-level judges looking for real-world impact."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A regionally adapted mental health platform offering anonymous guidance and conversational support in regional languages like Sadri and Ho.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Hugging Face Transformers"
+      ],
+      "title": "TribalMind: Multilingual Mental Health & Well-being Support",
+      "track": "HealthTech",
+      "why_it_could_win": "Addresses an underserved demographic by incorporating indigenous language support, fulfilling the judging criteria of creativity and overall impact."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [],
+      "pitch": "A lightweight tracking system ensuring anti-malarial and essential vaccines reach rural primary health centers without cold-chain tampering.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "React",
+        "PostgreSQL",
+        "QR Code SDK"
+      ],
+      "title": "MedChain Jharkhand: Supply Chain Integrity for Essential Drugs",
+      "track": "HealthTech",
+      "why_it_could_win": "Brings hard engineering problem-solving to logistics and public health supply chains, standing out from standard CRUD web apps."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An image-based botanical classification app that identifies medicinal plants native to Chota Nagpur plateau and provides verified traditional preparation guidelines.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Flask",
+        "TailwindCSS"
+      ],
+      "title": "AyushSutra: Ayurvedic & Traditional Herb Scanner",
+      "track": "HealthTech",
+      "why_it_could_win": "Leverages regional biodiversity context, providing a hyper-local angle that connects deeply with judges evaluating regional innovation."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [],
+      "pitch": "A real-time bed and ambulance coordination system for district hospitals in Jharkhand to streamline emergency patient routing.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Supabase",
+        "WebSockets"
+      ],
+      "title": "JharPulse: PHC Resource Allocation & Emergency Dispatch Dashboard",
+      "track": "HealthTech",
+      "why_it_could_win": "Focuses strictly on operational efficiency and live demonstrable workflow, matching winning patterns for flawless live demos."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

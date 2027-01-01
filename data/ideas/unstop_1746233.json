@@ -1,0 +1,113 @@
+{
+  "generated_at": "2027-01-01T10:03:45.928849+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1746233",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "An AI-powered offline-first diagnostic and patient triage platform for urban primary health centers in Delhi.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "TensorFlow Lite"
+      ],
+      "title": "ArogyaSync AI",
+      "track": "HealthTech",
+      "why_it_could_win": "Addresses local primary healthcare bottlenecks in Delhi using edge-optimized AI models that work even during low-bandwidth conditions, aligning with judges' preference for impact and technical execution."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943",
+        "github:1155558847"
+      ],
+      "pitch": "An IoT and AI-driven hyperlocal air quality and micro-emissions tracking system designed for Delhi's industrial clusters.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Python",
+        "React",
+        "Node.js"
+      ],
+      "title": "DelhiAeroMonitor",
+      "track": "HealthTech",
+      "why_it_could_win": "Combines physical sensor data with predictive health impact modeling, echoing the hardware-meets-software success pattern seen in top environmental monitoring projects."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1275874285"
+      ],
+      "pitch": "A culturally nuanced, multilingual mental health support and peer triage app tailored for college students in Delhi.",
+      "problem_statement": "HealthTech: Think about diagnostics, telemedicine platforms, mental health tools, patie",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "TailwindCSS",
+        "OpenAI API",
+        "PostgreSQL"
+      ],
+      "title": "MindBridge Delhi",
+      "track": "HealthTech",
+      "why_it_could_win": "Directly targets student stress and mental health in Delhi universities with localized Hinglish support and sentiment tracking, making the demo deeply relatable to local evaluators."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "A low-latency WebRTC telemedicine platform featuring automated clinical note generation and prescription parsing for resource-constrained clinics.",
+      "problem_statement": "HealthTech: Think about diagnostics, telemedicine platforms, mental health tools, patie",
+      "stack": [
+        "TypeScript",
+        "WebRTC",
+        "Node.js",
+        "Python",
+        "Whisper API"
+      ],
+      "title": "TelePulse Clinic",
+      "track": "HealthTech",
+      "why_it_could_win": "Features a working live demo of real-time video streaming combined with automated speech-to-text clinical summaries, winning points on live execution and practical utility."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A lightweight blockchain-based drug traceability and anti-counterfeiting verification system for local pharmacies in Delhi.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "Solidity",
+        "Hardhat",
+        "TypeScript",
+        "Next.js",
+        "Ethers.js"
+      ],
+      "title": "MediChain Verify",
+      "track": "HealthTech",
+      "why_it_could_win": "Solves the critical supply chain issue of spurious drugs using verifiable cryptographic logging, appealing to judges looking for robust systems architecture."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

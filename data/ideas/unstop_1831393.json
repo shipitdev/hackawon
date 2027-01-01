@@ -1,0 +1,113 @@
+{
+  "generated_at": "2027-01-01T10:04:04.157901+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1831393",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621",
+        "github:1275874285"
+      ],
+      "pitch": "An AI-powered offline-first triage and electronic health record system specifically tailored for rural Bihar clinics, featuring voice-to-text input in Maithili, Bhojpuri, and Hindi.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "SQLite",
+        "Whisper API",
+        "TailwindCSS"
+      ],
+      "title": "BiharSwasthya-AI: Multilingual Offline-First Triage & EHR",
+      "track": "HealthTech",
+      "why_it_could_win": "Addresses local infrastructural realities in Bihar (low bandwidth/offline usage) which directly appeals to the IIIT Bhubaneswar judging panel's evaluation of 'real-world impact' in the HealthTech track."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931",
+        "github:1087704265"
+      ],
+      "pitch": "A graph-intelligence platform aggregating anonymized symptom logs from primary health centers across Bihar to predict and isolate vector-borne disease outbreaks before they spread.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "NetworkX",
+        "React",
+        "PostgreSQL"
+      ],
+      "title": "ArogyaGraph: Rural Epidemic Outbreak Early Warning System",
+      "track": "HealthTech",
+      "why_it_could_win": "Combines public health utility with advanced graph intelligence, replicating the rigorous problem-solving approach seen in winning hackathon projects."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1241231621"
+      ],
+      "pitch": "A real-time matching and inventory tracking engine for emergency blood banks and oxygen cylinders across hospitals in tier-2/3 cities in Bihar.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "Socket.io",
+        "MongoDB"
+      ],
+      "title": "JeevanSetu: AI-Driven Blood & Oxygen Resource Balancer",
+      "track": "HealthTech",
+      "why_it_could_win": "Solves an acute, life-or-death regional logistical issue with an emphasis on a working, demonstrable dashboard that judges can test live."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1213911408",
+        "github:1275874285"
+      ],
+      "pitch": "A culturally contextualized mental health companion app providing guided coping mechanisms and escalation pathways tailored for university students in Bihar.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Streamlit",
+        "OpenAI API"
+      ],
+      "title": "Manas-Sahayak: Regional AI Mental Health Peer Support Net",
+      "track": "HealthTech",
+      "why_it_could_win": "Targets student mental wellness directly relevant to a collegiate audience, scoring high on empathy, creativity, and societal impact."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An image-classification and chemical property estimation tool for indigenous medicinal herbs found in Bihar, connecting traditional practitioners with verified digital quality sheets.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Flask",
+        "React Native"
+      ],
+      "title": "AyurScan: Local Medicinal Plant & Herbal Quality Verifier",
+      "track": "HealthTech",
+      "why_it_could_win": "Blends local heritage with modern computer vision, providing a unique angle that stands out in innovation and regional cultural relevance."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

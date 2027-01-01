@@ -1,0 +1,111 @@
+{
+  "generated_at": "2027-01-01T10:04:30.863866+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unique-data",
+      "impact"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1880095",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "A rapid automated feature engineering and model stacking pipeline specifically optimized for tabular black-box challenges.",
+      "problem_statement": "Neural Vault is a Machine Learning-based black-box predictive modelling competition where teams of two participants will be challenged to analyse an unfamiliar dataset and develop models capable of generating accurate predictions.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "LightGBM",
+        "Optuna",
+        "Pandas"
+      ],
+      "title": "BlackBox-AutoFE: Automated Feature Engineering and Blending Pipeline",
+      "track": "",
+      "why_it_could_win": "By automating the creation of interaction terms, target encoding, and out-of-fold stacking across LightGBM, XGBoost, and CatBoost, this tool minimizes human error and maximizes leaderboard score within a tight timeframe."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1228328106",
+        "github:1171690684"
+      ],
+      "pitch": "An automated model diagnostics tool that computes SHAP values and feature interactions to reverse-engineer black-box predictions.",
+      "problem_statement": "Neural Vault is a Machine Learning-based black-box predictive modelling competition where teams of two participants will be challenged to analyse an unfamiliar dataset and develop models capable of generating accurate predictions.",
+      "stack": [
+        "Python",
+        "SHAP",
+        "Streamlit",
+        "Scikit-Learn"
+      ],
+      "title": "TabularSHAP-Auditor: Explainable Black-Box Diagnostics",
+      "track": "",
+      "why_it_could_win": "Judges in predictive modeling comps often value not just raw score, but robust feature attribution and validation strategies to prove models aren't overfitting."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:1171690684"
+      ],
+      "pitch": "A rapid EDA and data profiling tool designed to detect target leakage, missing value patterns, and distribution shifts in unknown datasets.",
+      "problem_statement": "Neural Vault is a Machine Learning-based black-box predictive modelling competition where teams of two participants will be challenged to analyse an unfamiliar dataset and develop models capable of generating accurate predictions.",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Streamlit",
+        "Plotly"
+      ],
+      "title": "DataGuard-Profiler: Automated Data Integrity and Leakage Detector",
+      "track": "",
+      "why_it_could_win": "Catching data leakage or subtle inconsistencies early in an unfamiliar dataset guarantees better generalization on the hidden test set."
+    },
+    {
+      "build_hours": 16,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "A lightweight local web app that orchestrates hyperparameter optimization runs and visualizes convergence history and model blending weights.",
+      "problem_statement": "Neural Vault is a Machine Learning-based black-box predictive modelling competition where teams of two participants will be challenged to analyse an unfamiliar dataset and develop models capable of generating accurate predictions.",
+      "stack": [
+        "Python",
+        "Optuna",
+        "FastAPI",
+        "Streamlit"
+      ],
+      "title": "Optuna-Ensemble-Engine: Dynamic Hyperparameter Tuning Dashboard",
+      "track": "",
+      "why_it_could_win": "Provides a clean visual interface to manage multiple model iterations and quickly test ensemble blending weights for the live leaderboard."
+    },
+    {
+      "build_hours": 14,
+      "inspired_by": [
+        "github:1189359296"
+      ],
+      "pitch": "A rigorous validation framework designed to test model stability against adversarial perturbations and distribution drift before leaderboard submission.",
+      "problem_statement": "Neural Vault is a Machine Learning-based black-box predictive modelling competition where teams of two participants will be challenged to analyse an unfamiliar dataset and develop models capable of generating accurate predictions.",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "NumPy"
+      ],
+      "title": "RobustValidator: Out-of-Fold Validation and Stress Testing Suite",
+      "track": "",
+      "why_it_could_win": "Prevents teams from overfitting to local cross-validation splits, ensuring robust performance on the unseen final evaluation dataset."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

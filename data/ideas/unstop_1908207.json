@@ -1,0 +1,112 @@
+{
+  "generated_at": "2027-01-01T10:05:45.919696+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "judge-pain",
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1908207",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1226951926"
+      ],
+      "pitch": "An automated testing and evaluation platform that simulates malicious and edge-case API payloads against multi-agent systems to measure hallucination rates and prompt injection vulnerabilities.",
+      "problem_statement": "Track 3: AI Testing and Evaluation: Create solutions to test, debug, simulate and evaluate AI agent workflows.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Pytest",
+        "React"
+      ],
+      "title": "AgentTrace AI Workflow Simulator",
+      "track": "Track 3: AI Testing and Evaluation",
+      "why_it_could_win": "Judges in agentic hackathons care deeply about reliability and debugging, mirroring the success of debugging agents like bobthebuilder."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1423778544",
+        "github:1226951926"
+      ],
+      "pitch": "A multi-agent development coordinator where specialized coding agents collaborate on GitHub issues, write tests, run them, and open fully verified pull requests autonomously.",
+      "problem_statement": "Track 2: Multi-Agent Systems: Develop systems where multiple AI agents collaborate, communicate and coordinate to solve complex problems.",
+      "stack": [
+        "TypeScript",
+        "Claude-Code",
+        "LangGraph",
+        "GitHub API"
+      ],
+      "title": "DevTeam Swarm",
+      "track": "Track 2: Multi-Agent Systems",
+      "why_it_could_win": "Leverages agent-to-agent collaboration patterns that swept developer tool hackathons like YC Make Something Agents Want."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181028879"
+      ],
+      "pitch": "An autonomous agent that monitors engineering communication channels and codebases to dynamically maintain and update team lifecycle documentation before engineers transition out.",
+      "problem_statement": "Track 1: AI Agent Development: Build intelligent AI agents capable of reasoning, planning, interacting with tools and completing complex tasks autonomously.",
+      "stack": [
+        "Python",
+        "ChromaDB",
+        "FastAPI",
+        "LangChain"
+      ],
+      "title": "DocuAgent Knowledge Harvester",
+      "track": "Track 1: AI Agent Development",
+      "why_it_could_win": "Targets a universal developer pain point seen in winning knowledge-management platforms like devflow."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1282252864"
+      ],
+      "pitch": "A visual BPMN-orchestrated pre-deployment risk diagnosis tool that intercepts agent tool calls to enforce safety guardrails and human-in-the-loop approvals.",
+      "problem_statement": "Track 4: AI Developer Tools: Build tools, platforms or utilities that improve the development, debugging, testing and deployment of AI applications.",
+      "stack": [
+        "Python",
+        "BPMN Engine",
+        "Streamlit",
+        "AI Governance SDK"
+      ],
+      "title": "AgentGuard BPMN Risk Engine",
+      "track": "Track 4: AI Developer Tools",
+      "why_it_could_win": "Applies enterprise governance and human-in-the-loop workflows that win UiPath-style agent hackathons."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1199751414"
+      ],
+      "pitch": "A secure federated Model Context Protocol (MCP) server cluster that allows local clinical AI agents to query patient electronic health records with strict permission boundaries.",
+      "problem_statement": "Track 5: Open Innovation: Develop any original AI-powered application that addresses a real-world challenge in healthcare, education, finance, productivity, cybersecurity or other domains.",
+      "stack": [
+        "TypeScript",
+        "Model Context Protocol",
+        "Kubernetes",
+        "Fastify"
+      ],
+      "title": "MediAgent MCP Federation",
+      "track": "Track 5: Open Innovation",
+      "why_it_could_win": "Uses advanced federated server architectures similar to runner-up winners in specialized MCP and AI agent challenges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

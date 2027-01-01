@@ -1,0 +1,102 @@
+{
+  "generated_at": "2027-01-01T10:04:08.423478+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1854332",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "A hybrid LoRa and post-quantum cryptographic mesh network for offline disaster communication.",
+      "problem_statement": "Technology and Intelligent Systems: Artificial Intelligence and Machine Learning, Internet of Things (IoT), Quantum Cryptography",
+      "stack": [
+        "TypeScript",
+        "ESP32",
+        "LoRa",
+        "Rust"
+      ],
+      "title": "QuantumGuard Mesh",
+      "track": "Technology and Intelligent Systems",
+      "why_it_could_win": "Combines hardware IoT constraints with cutting-edge post-quantum cryptographic protocols, directly satisfying the niche themes of Quantum Cryptography and IoT."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated smart contract vulnerability scanner using graph intelligence and fine-tuned LLMs.",
+      "problem_statement": "Digital Security and Financial Innovation: Cybersecurity and Privacy, Blockchain and FinTech",
+      "stack": [
+        "Python",
+        "Solidity",
+        "NetworkX",
+        "FastAPI"
+      ],
+      "title": "ChainAudit AI",
+      "track": "Digital Security and Financial Innovation",
+      "why_it_could_win": "Addresses both cybersecurity and fintech simultaneously by leveraging graph intelligence to trace tainted smart contract execution flows, mirroring proven AML graph architectures."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1185527998"
+      ],
+      "pitch": "A clinical-grade emergency triage application featuring rPPG non-contact heart rate sensing and localized multilingual LLM support.",
+      "problem_statement": "Technology and Intelligent Systems: Artificial Intelligence and Machine Learning, Internet of Things (IoT)",
+      "stack": [
+        "JavaScript",
+        "OpenCV.js",
+        "WebRTC",
+        "TailwindCSS"
+      ],
+      "title": "VitalsSense Triage",
+      "track": "Technology and Intelligent Systems",
+      "why_it_could_win": "Demonstrates real-time computer vision and signal processing (rPPG) entirely in the browser, providing a high-impact, working live demo that heavily appeals to judges."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [],
+      "pitch": "An edge-AI soil and weather monitoring sensor network secured with lightweight quantum-resistant key exchange.",
+      "problem_statement": "Technology and Intelligent Systems: Internet of Things (IoT), Quantum Cryptography",
+      "stack": [
+        "C++",
+        "MQTT",
+        "Python",
+        "React"
+      ],
+      "title": "AgriQuantum IoT",
+      "track": "Technology and Intelligent Systems",
+      "why_it_could_win": "Bridges the gap between theoretical quantum security and practical rural IoT sensor deployment, filling a unique combination of published event themes."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [],
+      "pitch": "A zero-knowledge proof identity and payment verification gateway for decentralized finance applications.",
+      "problem_statement": "Digital Security and Financial Innovation: Blockchain and FinTech, Cybersecurity and Privacy",
+      "stack": [
+        "TypeScript",
+        "Circom",
+        "Ethers.js",
+        "Next.js"
+      ],
+      "title": "SecurePay Ledger",
+      "track": "Digital Security and Financial Innovation",
+      "why_it_could_win": "Solves privacy leaks in modern fintech transactions by embedding zero-knowledge proofs directly into smart contract verification steps."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,111 @@
+{
+  "generated_at": "2027-01-01T10:03:37.405625+00:00",
+  "grounding": {
+    "domains": [],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "unusual-hardware",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1746142",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1241231621",
+        "github:1275874285"
+      ],
+      "pitch": "An offline-first progressive web application providing localized symptom triaging and structured clinical summaries for low-connectivity rural health centers in Haryana.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "IndexedDB",
+        "TailwindCSS",
+        "Gemini API"
+      ],
+      "title": "ArogyaNet: Offline-First Rural Telemedicine & AI Triaging",
+      "track": "HealthTech",
+      "why_it_could_win": "Targeting the HealthTech track directly with a working offline model addresses real rural infrastructure constraints in Haryana, scoring high on local impact and practical deployment potential."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1213911408"
+      ],
+      "pitch": "A culturally adapted mental health peer support and AI guided screening platform supporting Hindi and Haryanvi dialects for college students.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "PostgreSQL",
+        "HuggingFace"
+      ],
+      "title": "ManasSetu: Regional Language Mental Health Support Platform",
+      "track": "HealthTech",
+      "why_it_could_win": "Focuses on the mental health subcategory of the HealthTech track, incorporating localized language considerations that resonate strongly with state-level judges."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1245565654"
+      ],
+      "pitch": "An OCR and vision-language model pipeline that ingests messy physical lab reports from rural clinics and outputs plain-language explanations in Hindi.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "TypeScript",
+        "Tesseract.js",
+        "Next.js",
+        "OpenAI API"
+      ],
+      "title": "NidanAI: Automated Rural Diagnostic Report Explainer",
+      "track": "HealthTech",
+      "why_it_could_win": "Directly tackles healthcare diagnostics efficiency with a live OCR-to-explanation demo that works reliably during judging."
+    },
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "A geospatial dashboard for district health officers to visualize localized disease outbreaks and allocate medical supplies efficiently across Haryana districts.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "TypeScript",
+        "Leaflet",
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "title": "PanchayatSwasthya: Community Health Resource Allocator",
+      "track": "HealthTech",
+      "why_it_could_win": "Combines GIS data visualization with public health administration utility, appealing to judges looking for large-scale systemic impact."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1474478943"
+      ],
+      "pitch": "A mobile web app utilizing computer vision to identify medicinal plants common to Northern India and map them against verified traditional health remedies.",
+      "problem_statement": "HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health.",
+      "stack": [
+        "Python",
+        "Flask",
+        "TensorFlow Lite",
+        "React Native"
+      ],
+      "title": "AyurScan: Indigenous Herb & Ailment Matching System",
+      "track": "HealthTech",
+      "why_it_could_win": "Leverages regional cultural context and plant biodiversity specific to Haryana, creating a highly memorable and localized pitch for state-level judges."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
