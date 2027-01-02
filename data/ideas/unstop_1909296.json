@@ -1,0 +1,95 @@
+{
+  "generated_at": "2027-01-02T09:31:17.456106+00:00",
+  "grounding": {
+    "domains": [
+      "devtools"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "judge-pain"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1909296",
+  "ideas": [
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A tactile training environment for blind coding competitions that simulates exact monitor-off typing constraints and muscle-memory training for C syntax.",
+      "problem_statement": "Solo Challenge: Type 30 lines of printed C code in 30 minutes with the monitor switched off.",
+      "stack": [
+        "Python",
+        "Tkinter",
+        "C"
+      ],
+      "title": "BlindC-Simulator",
+      "track": "",
+      "why_it_could_win": "Directly targets the unique mechanics of the blind coding challenge, addressing accuracy and muscle memory training without violating the rules."
+    },
+    {
+      "build_hours": 18,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "An offline syntax analyzer and error-pattern predictor that flags common C structural mistakes made during high-stress blind typing.",
+      "problem_statement": "Solo Challenge: Type 30 lines of printed C code in 30 minutes with the monitor switched off.",
+      "stack": [
+        "Python",
+        "Clang"
+      ],
+      "title": "SyntaxGuard-C",
+      "track": "",
+      "why_it_could_win": "Applies developer-tool expertise to the specific pain point of zero-feedback coding accuracy."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [],
+      "pitch": "A keystroke dynamics logger and cadence analyzer built for C syntax to evaluate rhythm and error clustering during non-visual typing.",
+      "problem_statement": "Solo Challenge: Type 30 lines of printed C code in 30 minutes with the monitor switched off.",
+      "stack": [
+        "Python",
+        "PyQt"
+      ],
+      "title": "BlindType-Metrics",
+      "track": "",
+      "why_it_could_win": "Solves a technical evaluation problem with novel metrics rather than a generic interface."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:1004582948"
+      ],
+      "pitch": "A command-line drill application designed to flash C code snippets and train rapid mental compilation before going blindfolded.",
+      "problem_statement": "Solo Challenge: Type 30 lines of printed C code in 30 minutes with the monitor switched off.",
+      "stack": [
+        "Python"
+      ],
+      "title": "C-BlindDrill",
+      "track": "",
+      "why_it_could_win": "Provides an immediate, practical prep tool that organizers and participants can use right at the venue."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1296916648"
+      ],
+      "pitch": "An entirely offline, lightweight static checker for C snippets that runs locally on minimal hardware without any internet or autocomplete dependencies.",
+      "problem_statement": "Solo Challenge: Type 30 lines of printed C code in 30 minutes with the monitor switched off.",
+      "stack": [
+        "C",
+        "Python"
+      ],
+      "title": "OfflineC-Debugger",
+      "track": "",
+      "why_it_could_win": "Adheres strictly to the no-AI, no-autocomplete, offline constraints emphasized in the challenge rules."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

@@ -1,0 +1,109 @@
+{
+  "generated_at": "2027-01-02T09:31:40.392198+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "sponsor-tech",
+      "unusual-hardware",
+      "technical-depth"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1909340",
+  "ideas": [
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "An automated crew task and resource scheduler designed for multi-crew space stations handling dynamic emergency overrides and power constraints.",
+      "problem_statement": "Autonomous Scheduling System for Multi-Crew Space Stations",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "OR-Tools",
+        "TailwindCSS"
+      ],
+      "title": "AstraSched: Multi-Crew Orbital Station Constraint-Solver",
+      "track": "",
+      "why_it_could_win": "Directly targets the core ISRO/IIT Delhi problem statement with a deterministic fallback engine and multi-agent resource allocation that judges can verify live."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "A localized anomaly detection and closed-loop diagnostic tool for space station life support systems operating under intermittent ground-station connectivity.",
+      "problem_statement": "Autonomous Scheduling System for Multi-Crew Space Stations",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Docker"
+      ],
+      "title": "OrbitGuard: Edge-AI Anomaly Detector for Life Support Telemetry",
+      "track": "",
+      "why_it_could_win": "Replicates the winning architecture of advanced multi-agent IoT diagnostics, showing judges how offline safety monitoring functions in deep space."
+    },
+    {
+      "build_hours": 26,
+      "inspired_by": [],
+      "pitch": "A graph-based scheduling tool that manages extravehicular activity (EVA) windows, airlock utilization, and crew sleep cycles without resource clashes.",
+      "problem_statement": "Autonomous Scheduling System for Multi-Crew Space Stations",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "Streamlit",
+        "PostgreSQL"
+      ],
+      "title": "CrewSync: Conflict-Free Habitat Payload and EVA Scheduler",
+      "track": "",
+      "why_it_could_win": "Solves a notoriously complex combinatorial optimization challenge that mission planners face daily, fitting the space-engineer evaluation rubric."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1273399666"
+      ],
+      "pitch": "An offline-first mesh networking protocol simulation for multi-module space stations to route emergency telemetry packets when hardwired data buses fail.",
+      "problem_statement": "Autonomous Scheduling System for Multi-Crew Space Stations",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "WebSockets",
+        "React"
+      ],
+      "title": "TelemetryMesh: Resilient Inter-Module Habitat Communication",
+      "track": "",
+      "why_it_could_win": "Leverages proven hardware-independent mesh routing concepts from winning disaster-response hacks, applying them directly to orbital habitat safety."
+    },
+    {
+      "build_hours": 28,
+      "inspired_by": [
+        "github:1284625256"
+      ],
+      "pitch": "A natural language interface for flight controllers to query schedule constraints and safely execute schedule modifications with verifiable constraint checks.",
+      "problem_statement": "Autonomous Scheduling System for Multi-Crew Space Stations",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "React"
+      ],
+      "title": "OrbitalOps: LLM-Assisted Mission Planner with Deterministic Guardrails",
+      "track": "",
+      "why_it_could_win": "Adopts the successful pattern of keeping complex AI off the critical safety path while using it for intuitive operational querying."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

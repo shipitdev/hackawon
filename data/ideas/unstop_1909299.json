@@ -1,0 +1,104 @@
+{
+  "generated_at": "2027-01-02T09:31:35.798495+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "arvr"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "working-demo"
+    ],
+    "problem_source_count": 0,
+    "status": "limited",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1909299",
+  "ideas": [
+    {
+      "build_hours": 18,
+      "inspired_by": [],
+      "pitch": "A terminal-side prompt optimizer and execution manager designed to systematically track token evolution and parameter shifts under extreme 25-minute constraints.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Rich",
+        "Click",
+        "OpenAI API"
+      ],
+      "title": "PromptCanvas CLI",
+      "track": "",
+      "why_it_could_win": "Addresses the specific 25-minute limit and 7-prompt cap by enforcing strict version control and visual delta tracking, ensuring high precision over manual copy-pasting."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:988515862"
+      ],
+      "pitch": "An immediate color-palette and structural geometry extractor that overlays structural guide-grids onto a hidden reference image via local heuristic estimation.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "NumPy",
+        "Tkinter"
+      ],
+      "title": "PaletteTrace",
+      "track": "",
+      "why_it_could_win": "Leans into the restriction of no manual editing by providing automated structural metrics and color distributions to inform rapid text prompt engineering."
+    },
+    {
+      "build_hours": 22,
+      "inspired_by": [
+        "github:1087704265"
+      ],
+      "pitch": "A visual diff engine that compares intermediate generated outputs against target structural outlines to calculate iterative similarity scores on the fly.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "Scikit-image",
+        "Streamlit"
+      ],
+      "title": "PromptDiff",
+      "track": "",
+      "why_it_could_win": "Uses quantitative scoring to help a solo participant decide whether to pivot their prompt or keep the current thread, maximizing the 7-prompt allowance."
+    },
+    {
+      "build_hours": 15,
+      "inspired_by": [
+        "github:988515862"
+      ],
+      "pitch": "A streamlined macro utility and prompt templating system that lets solo competitors instantly inject compositional tags, aspect ratios, and lighting modifiers.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "PyQt5",
+        "Pynput"
+      ],
+      "title": "EpochPrompt",
+      "track": "",
+      "why_it_could_win": "Eliminates typing latency during the intense 25-minute challenge window through lightning-fast hotkey expansions and state preservation."
+    },
+    {
+      "build_hours": 20,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A lightweight session history manager that logs every prompt sent, its corresponding seed, and generated output to prevent redundant prompt exploration.",
+      "problem_statement": "No published statement",
+      "stack": [
+        "Python",
+        "SQLite",
+        "FastAPI",
+        "TailwindCSS"
+      ],
+      "title": "PromptChain Memory",
+      "track": "",
+      "why_it_could_win": "Solves the core cognitive load issue of a 1-person team trying to remember 7 distinct prompt states and seeds under strict time limits."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

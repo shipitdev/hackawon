@@ -1,0 +1,109 @@
+{
+  "generated_at": "2027-01-02T09:30:42.405853+00:00",
+  "grounding": {
+    "domains": [
+      "security",
+      "ai-ml"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1903911",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1415869268"
+      ],
+      "pitch": "A privacy-preserving browser extension and dashboard that uses client-side machine learning to detect and redact personally identifiable information (PII) before users post on social media.",
+      "problem_statement": "Theme 1: Privacy & Security in Online Social Media. Protect people's data and identities on social media.",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "FastAPI",
+        "Transformers.js"
+      ],
+      "title": "SocialGuard AI",
+      "track": "Theme 1: Privacy & Security in Online Social Media",
+      "why_it_could_win": "Addresses Theme 1 directly and leverages a privacy-first PII masking mechanism similar to winning architectures."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "An automated verification pipeline that scans uploaded social media videos and images for deepfakes, surfacing explainable forensic artifacts for ordinary users.",
+      "problem_statement": "Theme 1: Privacy & Security in Online Social Media. Protect people's data and identities on social media.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Streamlit",
+        "OpenCV"
+      ],
+      "title": "DeepShield Media Detector",
+      "track": "Theme 1: Privacy & Security in Online Social Media",
+      "why_it_could_win": "Combines high-demand security utility with clear visual proof, appealing directly to judges looking for real-world cyber defense tools."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1415869268"
+      ],
+      "pitch": "An adaptive, multi-agent educational assistant tailored for under-resourced classrooms that generates customized learning paths and evaluates student sentiment to prevent dropouts.",
+      "problem_statement": "Theme 2: Artificial Intelligence & Machine Learning. Build AI tools for healthcare, finance or education.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "title": "EduScribe AI",
+      "track": "Theme 2: Artificial Intelligence & Machine Learning",
+      "why_it_could_win": "Fits Theme 2 precisely and applies multi-agent workflows to a high-impact social sector problem."
+    },
+    {
+      "build_hours": 42,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A graph-based machine learning tool that analyzes patient diagnostic pathways to highlight potential medication interaction risks and billing anomalies in healthcare settings.",
+      "problem_statement": "Theme 2: Artificial Intelligence & Machine Learning. Build AI tools for healthcare, finance or education.",
+      "stack": [
+        "Python",
+        "NetworkX",
+        "LightGBM",
+        "FastAPI"
+      ],
+      "title": "MedGraph Risk Engine",
+      "track": "Theme 2: Artificial Intelligence & Machine Learning",
+      "why_it_could_win": "Utilizes graph intelligence for explainable risk detection, mimicking proven architectures from major industry hackathons."
+    },
+    {
+      "build_hours": 38,
+      "inspired_by": [
+        "github:1181344931"
+      ],
+      "pitch": "A machine learning pipeline designed for financial micro-transactions that flags suspicious money-laundering patterns using graph intelligence and explainable feature attributions.",
+      "problem_statement": "Theme 2: Artificial Intelligence & Machine Learning. Build AI tools for healthcare, finance or education.",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "Streamlit",
+        "Docker"
+      ],
+      "title": "FinGuard AML Sentinel",
+      "track": "Theme 2: Artificial Intelligence & Machine Learning",
+      "why_it_could_win": "Directly targets the financial domain within Theme 2 using an enterprise-grade explainable risk detection pattern."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

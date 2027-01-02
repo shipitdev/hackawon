@@ -1,0 +1,114 @@
+{
+  "generated_at": "2027-01-02T09:30:38.393549+00:00",
+  "grounding": {
+    "domains": [
+      "hardware"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "working-demo",
+      "unusual-hardware",
+      "sponsor-tech"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1895527",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1366845488",
+        "github:1010199928"
+      ],
+      "pitch": "A low-cost agricultural rover utilizing an ESP32 and edge computer vision to scan fields and report harvest efficiency.",
+      "problem_statement": "Agricultural waste and inaccurate yield estimation during harvesting phases in Indian farming.",
+      "stack": [
+        "Python",
+        "C++",
+        "ESP32",
+        "OpenCV",
+        "React"
+      ],
+      "title": "AgroSense-ESP: Real-Time Crop Yield Loss and Pest Detection Rover",
+      "track": "Category 1: Robotics and Mechatronics",
+      "why_it_could_win": "Combines physical hardware and robotics with a live working demo, matching the proven winning pattern of practical agricultural IoT systems."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1273399666",
+        "github:1144331507"
+      ],
+      "pitch": "An off-grid disaster communication relay system using ESP32 nodes and LoRa to bridge communication gaps during network failures.",
+      "problem_statement": "Lack of reliable emergency communication infrastructure during natural disasters in remote or hilly regions.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "LoRa",
+        "JavaScript"
+      ],
+      "title": "MeshComms-India: Offline LoRa and BLE Emergency Bridge for Remote Terrains",
+      "track": "Category 1: Electronics and Communication Engineering",
+      "why_it_could_win": "Features an unusual physical hardware build that can be demonstrated live in the room without relying on an internet connection."
+    },
+    {
+      "build_hours": 24,
+      "inspired_by": [
+        "github:1179000073"
+      ],
+      "pitch": "An embedded C and Python analytics utility that ingests real-time solar generation values and battery storage metrics to calculate grid efficiency.",
+      "problem_statement": "Inefficient integration and monitoring of decentralized renewable energy sources in microgrids.",
+      "stack": [
+        "C",
+        "Python",
+        "Flask",
+        "Chart.js"
+      ],
+      "title": "EcoGrid-Analyzer: Renewable Energy Mix and Sustainability Scoring Engine",
+      "track": "Category 2: Chemical, Bio and Energy Engineering",
+      "why_it_could_win": "Directly targets sustainability metrics with concrete mathematical outputs, following the blueprint of previous top-prize sustainability software."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1069834761",
+        "github:1140260754"
+      ],
+      "pitch": "An accelerometer-equipped IoT hardware module that automatically transmits crash coordinates and telemetry over cellular/BLE upon impact.",
+      "problem_statement": "Delayed emergency response times following vehicular and industrial machinery accidents.",
+      "stack": [
+        "C++",
+        "Arduino",
+        "ESP8266",
+        "Node.js"
+      ],
+      "title": "AutoSOS-Industrial: Post-Accident Vehicle and Heavy Machinery Impact Detector",
+      "track": "Category 2: Mechanical, Aerospace and Industrial Engineering",
+      "why_it_could_win": "Delivers an end-to-end hardware-to-dashboard workflow with a tactile sensor demonstration that judges can trigger live."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1140260754",
+        "github:1341712439"
+      ],
+      "pitch": "A wearable biomedical sensor suite that performs local edge anomaly detection on patient vitals before securely transmitting telemetry to cloud dashboards.",
+      "problem_statement": "High latency and high cloud bandwidth dependency in continuous post-operative patient monitoring.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "ESP32",
+        "MQTT",
+        "React"
+      ],
+      "title": "BioTele-Guard: Edge-Computed Biomedical Post-Operative Telemetry System",
+      "track": "Category 1: Electrical Engineering",
+      "why_it_could_win": "Showcases high technical complexity in edge computing and biomedical engineering that stands out in a university project exhibition."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}

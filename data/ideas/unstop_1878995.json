@@ -1,0 +1,115 @@
+{
+  "generated_at": "2027-01-02T09:30:04.379114+00:00",
+  "grounding": {
+    "domains": [
+      "ai-ml",
+      "data"
+    ],
+    "exemplar_count": 8,
+    "patterns": [
+      "technical-depth",
+      "sponsor-tech",
+      "working-demo",
+      "unique-data"
+    ],
+    "problem_source_count": 1,
+    "status": "problem_grounded",
+    "thin": false
+  },
+  "hackathon_uid": "unstop:1878995",
+  "ideas": [
+    {
+      "build_hours": 36,
+      "inspired_by": [
+        "github:1155558847"
+      ],
+      "pitch": "An AI-powered satellite monitoring pipeline tailored for Northeast India to detect unauthorized land changes, deforestation, and industrial encroachment.",
+      "problem_statement": "NEURATHON 2027: Build real, impactful, and deployable AI solutions to solve regional real-world challenges.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "FastAPI",
+        "Next.js",
+        "Rasterio"
+      ],
+      "title": "EcoLens-Northeast: AI Satellite Monitoring for Regional Deforestation and Land Use Compliance",
+      "track": "",
+      "why_it_could_win": "Adapts successful satellite tracking architectures to a highly relevant regional geography in Northeast India, solving a localized geospatial problem."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1228328106"
+      ],
+      "pitch": "An XGBoost-powered patient readmission prediction system paired with SHAP values translated into local northeastern languages for rural healthcare workers.",
+      "problem_statement": "NEURATHON 2027: Build real, impactful, and deployable AI solutions to solve regional real-world challenges.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Streamlit",
+        "Pandas"
+      ],
+      "title": "MedExplain-Northeast: Clinical Readmission Predictor with Multilingual Regional Explainability",
+      "track": "",
+      "why_it_could_win": "Combines a proven clinical machine learning prediction pipeline with transparent explainability, directly addressing local healthcare gaps in remote areas."
+    },
+    {
+      "build_hours": 40,
+      "inspired_by": [
+        "github:1341712439"
+      ],
+      "pitch": "An autonomous multi-agent diagnostic platform utilizing Gemini and vector databases to monitor edge IoT sensors and flag anomalies in regional manufacturing facilities.",
+      "problem_statement": "NEURATHON 2027: Build real, impactful, and deployable AI solutions to solve regional real-world challenges.",
+      "stack": [
+        "TypeScript",
+        "LangGraph",
+        "Qdrant",
+        "Gemini API",
+        "TimescaleDB"
+      ],
+      "title": "LogiAudit-AI: Multi-Agent Edge Diagnostic Platform for Industrial Infrastructure",
+      "track": "",
+      "why_it_could_win": "Implements an advanced multi-agent diagnostic workflow using cutting-edge orchestration libraries, appealing to judges looking for complex agentic system designs."
+    },
+    {
+      "build_hours": 32,
+      "inspired_by": [
+        "github:1266090747"
+      ],
+      "pitch": "A developer-focused platform that detects, explains, and mitigates demographic bias in machine learning models used for regional financial and public resource distribution.",
+      "problem_statement": "NEURATHON 2027: Build real, impactful, and deployable AI solutions to solve regional real-world challenges.",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Scikit-learn",
+        "Fairlearn",
+        "React"
+      ],
+      "title": "FairRoute-AI: Algorithmic Bias Auditor for Local Credit and Resource Allocation Models",
+      "track": "",
+      "why_it_could_win": "Addresses the often-overlooked area of machine learning fairness and ethics, providing an immediate utility toolkit for regional tech deployments."
+    },
+    {
+      "build_hours": 30,
+      "inspired_by": [
+        "github:1264341850"
+      ],
+      "pitch": "A pipeline that converts raw agricultural weather data and pest advisories into engaging, narrated 9:16 vertical videos in local languages for farmers.",
+      "problem_statement": "NEURATHON 2027: Build real, impactful, and deployable AI solutions to solve regional real-world challenges.",
+      "stack": [
+        "Python",
+        "Whisper",
+        "Kokoro TTS",
+        "OpenCV",
+        "FastAPI"
+      ],
+      "title": "AgriVideo-Intel: Automated Multilingual Agricultural Advisory Video Pipeline",
+      "track": "",
+      "why_it_could_win": "Delivers an end-to-end automated content generation pipeline combining open-source voice synthesis and vision models into an immediately demonstrable product."
+    }
+  ],
+  "prompt_version": 2,
+  "provider": "gemini",
+  "taxonomy_version": 2
+}
